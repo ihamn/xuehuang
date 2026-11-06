@@ -1,4 +1,17 @@
-# 雪皇的后厨 · 千星奇域移植工具链
+# 雪皇的后厨 · 游戏原型与场景制作
+
+## 当前方向：电脑上用 AI 辅助 Blender 搭场景（2026-11-06）
+
+先读 **[Blender 电脑端交接](blender/README.md)**，再读 [场景任务书](blender/SCENE_BRIEF.md)。
+参考资料已经按 **[培训与设备](blender/references/training-and-equipment.md)**、
+**[后厨动线](blender/references/kitchen-workflow.md)**、
+**[装修与空间](blender/references/interior-design.md)** 分类；可检索清单见 [sources.csv](blender/references/sources.csv)。
+
+用户已明确反馈此前体素画面不好看；旧体素、尺寸与配色不作为新场景的定稿。
+本阶段以真实中国饮品店的空间、设备、材质和操作细节为依据，在 Blender 中建立可编辑场景。
+原生资产布局、Blender 视觉预览与千星实际导入分别验收，外部模型不能默认视为可导入千星。
+
+以下保留此前 2D / Lua 工具链的使用说明，供逻辑与特效参考。
 
 《雪皇的后厨：荒诞饮品模拟器》从网页（HTML/CSS/JS）移植到**原神千星奇域**（客户端 Lua + 客户端控件）的
 完整工具链与工作区。**这个仓的价值在"工具链"**：它能在**没有游戏编辑器**的情况下，本地把脚本真跑起来、
@@ -29,6 +42,7 @@ node tools/design-shot.mjs
 | `tools/` | **工具链**：跑脚本 / 出图 / 打包 / 静态检查 / 关卡存档透视 |
 | `tests/` | 网页原型的测试（HTML 版对照） |
 | `docs/` | 架构文档（**改东西前先读** `tech-architecture.md`） |
+| `blender/` | 当前场景制作入口、AI 交接、培训/动线/装修参考与资产清单 |
 | `preview/design/` | 设计稿（网页稿 + PNG）；`preview/sim/` 是模拟器实建图 |
 | `dist/` | 构建产物（单文件 Lua）+ 关卡存档备份 |
 | `screenshots/` | 素材库/编辑器/真机截图（素材号实测证据） |

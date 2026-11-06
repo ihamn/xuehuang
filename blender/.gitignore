@@ -1,0 +1,4 @@
+# Retain editable .blend files and renders; ignore only local caches/backups.
+assets-local/
+__pycache__/
+*.blend[1-9]
