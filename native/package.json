@@ -1,0 +1,19 @@
+{
+  "name": "xuehuang-native-shop",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "gsts --lang zh --noinject",
+    "typecheck": "tsc --noEmit",
+    "preview:build": "node tools/build-preview.mjs",
+    "test": "node --test test/tea.test.mjs",
+    "package": "node tools/package.mjs"
+  },
+  "dependencies": {
+    "genshin-ts": "0.2.3",
+    "luaparse": "0.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

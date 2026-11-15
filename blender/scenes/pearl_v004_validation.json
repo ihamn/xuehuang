@@ -1,0 +1,59 @@
+{
+  "reopen_ok": true,
+  "sphere_checks": [
+    {
+      "name": "Pearl_MainSphere_Lower_v004",
+      "radius": 25,
+      "diameter_xyz": [
+        50.0,
+        50.0,
+        50.0
+      ],
+      "center_z": 93.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "radius_max_error": 1.5258789538563633e-06,
+      "closed_shell": true
+    },
+    {
+      "name": "Pearl_MainSphere_Upper_v004",
+      "radius": 22.5,
+      "diameter_xyz": [
+        45.0,
+        45.0,
+        45.0
+      ],
+      "center_z": 272.5,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "radius_max_error": 1.3563368455038471e-06,
+      "closed_shell": true
+    },
+    {
+      "name": "Pearl_SpaceCapsule_v004",
+      "radius": 7,
+      "diameter_xyz": [
+        14.0,
+        14.0,
+        14.0
+      ],
+      "center_z": 342.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "radius_max_error": 4.087175522471398e-07,
+      "closed_shell": true
+    }
+  ],
+  "old_warped_lattice_removed": true,
+  "tower_top": 468.0000305175781,
+  "game_validation": false
+}

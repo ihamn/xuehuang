@@ -1,0 +1,11 @@
+{
+  "reopen_ok": true,
+  "no_label_mesh": true,
+  "polygon_conservation": true,
+  "all_zone_files_exist": true,
+  "work_loaded_zones": 19,
+  "outdoors_loaded_zones": 186,
+  "cancel_exit_and_return_ok": true,
+  "position_is_diagnostic_only": true,
+  "game_validation": false
+}

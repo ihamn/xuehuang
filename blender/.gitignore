@@ -2,3 +2,5 @@
 assets-local/
 __pycache__/
 *.blend[1-9]
+build_*.log
+verify_*.log

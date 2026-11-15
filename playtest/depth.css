@@ -1,0 +1,49 @@
+/* Longitudinal shop: compact task guide, explicit cup selection, uncluttered aisle. */
+[hidden]{display:none!important}
+header{gap:16px;z-index:5}
+header .brand{font-size:19px;letter-spacing:1px}
+#status{font-size:12px}
+#pause,#help{font-size:12px;padding:7px 11px}
+body[data-phase="business"] #panel{left:18px;right:auto;top:88px;bottom:auto;width:248px;max-height:calc(100vh - 240px);padding:18px;background:#132b37e8}
+body[data-phase="business"] #panel h2{font-size:22px;margin-bottom:10px}
+.step-count{font-size:12px;color:#b3c3ca}
+.next-step{font-size:15px;color:#eee4ce;line-height:1.6;min-height:45px;margin:14px 0}
+.small{font-size:12px;line-height:1.6;color:#aebfc6}
+.divider{height:1px;background:#9aafb733;margin:20px 0}
+#cup-tray{position:absolute;z-index:4;left:18px;right:18px;bottom:39px;display:flex;gap:8px;overflow-x:auto;padding:8px 2px;scrollbar-width:thin;scrollbar-color:#64818d #152832}
+.cup-card{flex:0 0 174px;text-align:left;padding:10px 12px;background:#162f3de8;border:1px solid #647c8766;border-radius:9px}
+.cup-card b{display:block;font-size:12px;color:#d2dde0}
+.cup-card span{display:block;font-size:11px;color:#c7b587;margin-top:4px}
+.cup-card small{display:block;font-size:10px;color:#8ea7b3}
+.cup-card.active{border-color:#e2c382;background:#244754;box-shadow:inset 0 2px #e2c382}
+.cup-card:disabled{opacity:.38}
+.world-tag.compact{width:auto;max-width:110px;padding:4px 6px;background:#18334099;border-color:#7f929c44;opacity:.44}
+.world-tag.compact b{font-size:10px;font-weight:400;white-space:nowrap}
+.world-tag.compact span,.world-tag.compact i{display:none}
+.world-tag.available{max-width:150px}
+#toast{z-index:10;bottom:153px}
+body[data-phase="business"] #directions{right:20px;bottom:144px;font-size:11px;max-width:58vw}
+@media(max-width:850px){
+  header{gap:9px;padding:12px}
+  header .brand{font-size:16px;flex:0 0 110px}
+  header .edition{font-size:10px}
+  body[data-phase="business"] #panel{left:12px;right:auto;top:87px;bottom:auto;width:214px;max-height:calc(100vh - 270px);padding:14px}
+  body[data-phase="business"] #panel h2{font-size:19px}
+  body[data-phase="business"] #panel .row{gap:5px;margin:10px 0}
+  body[data-phase="business"] #panel button{font-size:12px;padding:7px 9px}
+  .next-step{font-size:13px;margin:8px 0}
+  #cup-tray{left:12px;right:12px}
+  .cup-card{flex-basis:161px}
+  body[data-phase="business"] #directions{max-width:95vw;font-size:10px;bottom:140px}
+}
+
+/* First person: keep the middle and the carried cup clear. */
+#reticle{position:absolute;left:50%;top:50%;color:#eee8d4c0;font-size:26px;pointer-events:none;transform:translate(-50%,-50%)}
+body:not([data-phase="business"]) #reticle{display:none}
+body[data-phase="business"] #directions{left:50%;right:auto;bottom:170px;transform:translateX(-50%);max-width:60vw;padding:10px 18px;background:#142731dd;border:1px solid #afc0be40;border-radius:24px;font-size:13px;text-align:center;white-space:nowrap}
+body[data-phase="business"] #panel{width:224px;background:linear-gradient(145deg,#1c3039ee,#17262ed9);border:1px solid #a7b9bd38;box-shadow:0 12px 36px #0002}
+body[data-phase="business"] #panel h2{font-size:20px}
+.world-tag.available{opacity:.8;max-width:126px;background:#182b34d9;border-color:#d0bb8977}
+.world-tag.available span{display:none}
+
+.pressure{margin:12px 0;font-size:11px;color:#c9b98e;font-variant-numeric:tabular-nums}.pressure b{font-size:22px;font-weight:500;letter-spacing:.5px}

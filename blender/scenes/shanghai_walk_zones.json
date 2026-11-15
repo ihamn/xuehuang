@@ -1,0 +1,3552 @@
+{
+  "coordinates": "Shop-local; fictional street",
+  "work_radius": 50,
+  "zones": [
+    {
+      "id": "BASE_Shanghai-08-River",
+      "kind": "base",
+      "file": "assets-local\\shanghai\\walk-zones\\BASE_Shanghai-08-River.blend",
+      "bounds": [
+        [
+          246.153564453125,
+          -2225.08984375,
+          -20.403228759765625
+        ],
+        [
+          3284.042236328125,
+          789.8547973632812,
+          -0.40309926867485046
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "BASE_Shanghai-09-Floor",
+      "kind": "base",
+      "file": "assets-local\\shanghai\\walk-zones\\BASE_Shanghai-09-Floor.blend",
+      "bounds": [
+        [
+          -496.5584411621094,
+          -2310.696044921875,
+          -22.93071174621582
+        ],
+        [
+          3409.418212890625,
+          1733.5242919921875,
+          -2.9305381774902344
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-4_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-4_5.blend",
+      "bounds": [
+        [
+          2199.500244140625,
+          -873.07421875,
+          -0.20392464101314545
+        ],
+        [
+          2467.05615234375,
+          -492.3932800292969,
+          25.19915199279785
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-4_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-4_4.blend",
+      "bounds": [
+        [
+          2232.653076171875,
+          -1097.85498046875,
+          -0.20391608774662018
+        ],
+        [
+          2408.5966796875,
+          -824.2523193359375,
+          28.949247360229492
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-4_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-4_6.blend",
+      "bounds": [
+        [
+          2125.171875,
+          -585.8404541015625,
+          -0.2009993940591812
+        ],
+        [
+          2397.3359375,
+          -267.5523376464844,
+          158.2255401611328
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-5_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-5_5.blend",
+      "bounds": [
+        [
+          1970.036865234375,
+          -847.39892578125,
+          -0.20099730789661407
+        ],
+        [
+          2244.991943359375,
+          -553.767333984375,
+          216.95034790039062
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-5_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-5_6.blend",
+      "bounds": [
+        [
+          1960.7069091796875,
+          -579.0557861328125,
+          -0.2009979486465454
+        ],
+        [
+          2250.158935546875,
+          -304.5849304199219,
+          207.79994201660156
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-9_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-9_4.blend",
+      "bounds": [
+        [
+          1033.1292724609375,
+          -1066.071533203125,
+          -0.07084184885025024
+        ],
+        [
+          1297.7576904296875,
+          -768.5039672851562,
+          226.50852966308594
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-9_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-9_5.blend",
+      "bounds": [
+        [
+          779.9271850585938,
+          -989.7841186523438,
+          -0.42829129099845886
+        ],
+        [
+          1255.8797607421875,
+          -198.76947021484375,
+          226.2989959716797
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-8_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-8_4.blend",
+      "bounds": [
+        [
+          1197.9022216796875,
+          -1064.8968505859375,
+          -0.07085216790437698
+        ],
+        [
+          1451.0035400390625,
+          -763.95556640625,
+          204.9198760986328
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-9_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-9_6.blend",
+      "bounds": [
+        [
+          857.6640625,
+          -570.871337890625,
+          -0.42814013361930847
+        ],
+        [
+          1264.806884765625,
+          -223.36196899414062,
+          219.8370819091797
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-10_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-10_6.blend",
+      "bounds": [
+        [
+          739.431396484375,
+          -528.6990966796875,
+          -0.04324198141694069
+        ],
+        [
+          1011.4827880859375,
+          -277.4313049316406,
+          52.97455596923828
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-4_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-4_3.blend",
+      "bounds": [
+        [
+          2232.412841796875,
+          -1098.228759765625,
+          0.14924421906471252
+        ],
+        [
+          2300.2890625,
+          -1080.0257568359375,
+          24.449247360229492
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-5_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-5_3.blend",
+      "bounds": [
+        [
+          2006.94677734375,
+          -1142.7572021484375,
+          0.14924423396587372
+        ],
+        [
+          2244.6591796875,
+          -1073.45947265625,
+          18.859970092773438
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-5_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-5_4.blend",
+      "bounds": [
+        [
+          1963.518310546875,
+          -1161.5511474609375,
+          1.5820742191863246e-05
+        ],
+        [
+          2355.8427734375,
+          -779.3636474609375,
+          140.00001525878906
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-7_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-7_3.blend",
+      "bounds": [
+        [
+          1459.6531982421875,
+          -1224.77685546875,
+          2.7513211534824222e-05
+        ],
+        [
+          1722.3138427734375,
+          -1040.216064453125,
+          138.9561309814453
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-6_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-6_3.blend",
+      "bounds": [
+        [
+          1739.3084716796875,
+          -1200.520263671875,
+          2.6313902708352543e-05
+        ],
+        [
+          1990.119140625,
+          -1018.3788452148438,
+          138.95611572265625
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-8_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-8_6.blend",
+      "bounds": [
+        [
+          1196.29931640625,
+          -632.7542724609375,
+          -4.705418109893799
+        ],
+        [
+          1895.79541015625,
+          -262.8142395019531,
+          230.6355743408203
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-8_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-8_5.blend",
+      "bounds": [
+        [
+          1170.22412109375,
+          -772.3987426757812,
+          -0.00042232428677380085
+        ],
+        [
+          1470.843505859375,
+          -373.09088134765625,
+          80.00001525878906
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-6_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-6_6.blend",
+      "bounds": [
+        [
+          1552.791259765625,
+          -617.5242309570312,
+          -0.0005358434282243252
+        ],
+        [
+          2062.64453125,
+          -227.9437713623047,
+          245.27976989746094
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-5_7",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-5_7.blend",
+      "bounds": [
+        [
+          1936.5518798828125,
+          -363.1949768066406,
+          -0.0004066904366482049
+        ],
+        [
+          2323.3671875,
+          1.4206314086914062,
+          241.38516235351562
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-6_7",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-6_7.blend",
+      "bounds": [
+        [
+          1859.0751953125,
+          -322.36932373046875,
+          -0.000523839786183089
+        ],
+        [
+          2007.9788818359375,
+          -149.6275634765625,
+          228.47401428222656
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-8_8",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-8_8.blend",
+      "bounds": [
+        [
+          943.382080078125,
+          -95.25811004638672,
+          -0.0004135381313972175
+        ],
+        [
+          2107.983642578125,
+          302.93414306640625,
+          241.38514709472656
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-8_7",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-8_7.blend",
+      "bounds": [
+        [
+          933.5919799804688,
+          -450.44659423828125,
+          -9.705405235290527
+        ],
+        [
+          1557.5516357421875,
+          125.93006896972656,
+          223.5240478515625
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-6_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-6_4.blend",
+      "bounds": [
+        [
+          1776.2742919921875,
+          -1084.2470703125,
+          0.23248061537742615
+        ],
+        [
+          1947.8111572265625,
+          -829.0946655273438,
+          138.95611572265625
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-8_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-8_3.blend",
+      "bounds": [
+        [
+          1181.349609375,
+          -1304.4295654296875,
+          -0.1193985790014267
+        ],
+        [
+          1440.9344482421875,
+          -1032.93310546875,
+          136.39608764648438
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-10_7",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-10_7.blend",
+      "bounds": [
+        [
+          678.165771484375,
+          -416.51446533203125,
+          -1.699798485788051e-05
+        ],
+        [
+          1080.2685546875,
+          11.4068603515625,
+          54.97998809814453
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-7_7",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-7_7.blend",
+      "bounds": [
+        [
+          1414.7825927734375,
+          -347.5742492675781,
+          -4.705409526824951
+        ],
+        [
+          1797.9603271484375,
+          18.086212158203125,
+          322.6481628417969
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-7_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-7_6.blend",
+      "bounds": [
+        [
+          1427.440185546875,
+          -406.3430480957031,
+          -0.10539831966161728
+        ],
+        [
+          1602.1954345703125,
+          -263.45562744140625,
+          280.0
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-5_8",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-5_8.blend",
+      "bounds": [
+        [
+          1943.029296875,
+          -60.83235549926758,
+          -2.9436232580337673e-05
+        ],
+        [
+          2256.61865234375,
+          273.27838134765625,
+          241.38514709472656
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-6_8",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-6_8.blend",
+      "bounds": [
+        [
+          1698.9881591796875,
+          -153.71102905273438,
+          -2.6468400392332114e-05
+        ],
+        [
+          1985.566162109375,
+          209.54212951660156,
+          241.38514709472656
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-9_7",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-9_7.blend",
+      "bounds": [
+        [
+          936.640625,
+          -303.1268615722656,
+          -2.2168727809912525e-05
+        ],
+        [
+          1485.2403564453125,
+          126.03384399414062,
+          29.80998420715332
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-6_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-6_5.blend",
+      "bounds": [
+        [
+          1789.9447021484375,
+          -749.2149047851562,
+          1.0046826901088934e-05
+        ],
+        [
+          1952.260986328125,
+          -641.2474365234375,
+          0.1500084400177002
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-10_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-10_5.blend",
+      "bounds": [
+        [
+          726.4328002929688,
+          -1307.43701171875,
+          2.63720539805945e-06
+        ],
+        [
+          1332.7740478515625,
+          -446.3348693847656,
+          0.15003304183483124
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-7_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-7_5.blend",
+      "bounds": [
+        [
+          1465.3251953125,
+          -805.0958862304688,
+          7.261373411893146e-06
+        ],
+        [
+          1566.587646484375,
+          -569.5301513671875,
+          0.15001121163368225
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-7_8",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-7_8.blend",
+      "bounds": [
+        [
+          1413.0699462890625,
+          -62.23709487915039,
+          -2.5152037778752856e-05
+        ],
+        [
+          1722.2340087890625,
+          185.17404174804688,
+          241.38514709472656
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-9_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-9_3.blend",
+      "bounds": [
+        [
+          1201.1842041015625,
+          -1217.4368896484375,
+          3.4294240322196856e-05
+        ],
+        [
+          1226.4136962890625,
+          -1192.2073974609375,
+          37.18503189086914
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-9_8",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-9_8.blend",
+      "bounds": [
+        [
+          997.3539428710938,
+          -62.00881576538086,
+          -1.7083237253245898e-05
+        ],
+        [
+          1084.3746337890625,
+          6.652599334716797,
+          154.11289978027344
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-01_-7_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-01_-7_4.blend",
+      "bounds": [
+        [
+          1469.9632568359375,
+          -1013.0145263671875,
+          1.7982154531637207e-05
+        ],
+        [
+          1708.5843505859375,
+          -818.8566284179688,
+          1.0000261068344116
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-13_7",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-13_7.blend",
+      "bounds": [
+        [
+          -80.9182357788086,
+          -310.7602844238281,
+          -0.14591501653194427
+        ],
+        [
+          272.8662109375,
+          -5.170196533203125,
+          104.7738265991211
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-14_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-14_6.blend",
+      "bounds": [
+        [
+          -227.99256896972656,
+          -533.102294921875,
+          -0.1458837389945984
+        ],
+        [
+          -30.451251983642578,
+          -219.99749755859375,
+          187.1334991455078
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-13_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-13_6.blend",
+      "bounds": [
+        [
+          -74.50904846191406,
+          -614.588623046875,
+          -0.14588642120361328
+        ],
+        [
+          311.8934631347656,
+          -258.2429504394531,
+          84.77371215820312
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-13_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-13_5.blend",
+      "bounds": [
+        [
+          -74.29975891113281,
+          -816.1692504882812,
+          -1.0365484952926636
+        ],
+        [
+          336.8156433105469,
+          -441.704345703125,
+          130.81588745117188
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-14_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-14_4.blend",
+      "bounds": [
+        [
+          -178.7237091064453,
+          -847.52490234375,
+          -0.14591765403747559
+        ],
+        [
+          -113.22868347167969,
+          -755.403564453125,
+          40.58694839477539
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-12_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-12_5.blend",
+      "bounds": [
+        [
+          207.1988525390625,
+          -710.8031005859375,
+          -0.18338295817375183
+        ],
+        [
+          317.2081298828125,
+          -509.7937316894531,
+          72.74919128417969
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-12_7",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-12_7.blend",
+      "bounds": [
+        [
+          172.81398010253906,
+          -277.583740234375,
+          0.6032348275184631
+        ],
+        [
+          268.8222351074219,
+          -29.431976318359375,
+          60.1123046875
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-13_8",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-13_8.blend",
+      "bounds": [
+        [
+          -43.00075912475586,
+          -1.8002815246582031,
+          -0.14580658078193665
+        ],
+        [
+          330.80108642578125,
+          273.5261535644531,
+          114.7615966796875
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-12_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-12_6.blend",
+      "bounds": [
+        [
+          177.8946075439453,
+          -545.4473876953125,
+          -0.15643540024757385
+        ],
+        [
+          276.98016357421875,
+          -289.1737365722656,
+          76.11155700683594
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-14_7",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-14_7.blend",
+      "bounds": [
+        [
+          -234.7971649169922,
+          -300.0543518066406,
+          0.19998639822006226
+        ],
+        [
+          -18.209434509277344,
+          -5.079978942871094,
+          97.7737045288086
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-14_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-14_10.blend",
+      "bounds": [
+        [
+          -145.74246215820312,
+          479.35595703125,
+          4.773688316345215
+        ],
+        [
+          -51.13951873779297,
+          542.9424438476562,
+          97.77367401123047
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-14_8",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-14_8.blend",
+      "bounds": [
+        [
+          -315.397705078125,
+          -126.48648834228516,
+          -0.1457863450050354
+        ],
+        [
+          15.33292007446289,
+          245.57418823242188,
+          114.76160430908203
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-14_9",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-14_9.blend",
+      "bounds": [
+        [
+          -309.12640380859375,
+          184.03704833984375,
+          -0.1458149552345276
+        ],
+        [
+          7.542377471923828,
+          555.5296630859375,
+          95.91432189941406
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-14_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-14_5.blend",
+      "bounds": [
+        [
+          -225.20021057128906,
+          -893.3592529296875,
+          -0.14601796865463257
+        ],
+        [
+          -44.42795181274414,
+          -455.11187744140625,
+          180.48907470703125
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-13_9",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-13_9.blend",
+      "bounds": [
+        [
+          -24.240005493164062,
+          103.85807037353516,
+          -0.14580465853214264
+        ],
+        [
+          358.6722106933594,
+          501.863525390625,
+          48.85420227050781
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-13_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-13_4.blend",
+      "bounds": [
+        [
+          -4.472539901733398,
+          -781.5835571289062,
+          -0.14603948593139648
+        ],
+        [
+          15.34918212890625,
+          -778.8551635742188,
+          9.95398235321045
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-07_-13_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-07_-13_10.blend",
+      "bounds": [
+        [
+          12.3321533203125,
+          485.919677734375,
+          38.65418243408203
+        ],
+        [
+          37.461402893066406,
+          499.0633239746094,
+          42.95417022705078
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "LANDMARK_01-shanghaizhongxindasha",
+      "kind": "base",
+      "file": "assets-local\\shanghai\\walk-zones\\LANDMARK_01-shanghaizhongxindasha.blend",
+      "bounds": [
+        [
+          1533.52099609375,
+          -983.7825927734375,
+          2.0982581190764904e-05
+        ],
+        [
+          1633.8468017578125,
+          -882.2596435546875,
+          656.3668212890625
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "LANDMARK_04-dongfangmingzhu",
+      "kind": "base",
+      "file": "assets-local\\shanghai\\walk-zones\\LANDMARK_04-dongfangmingzhu.blend",
+      "bounds": [
+        [
+          1040.8642578125,
+          -252.1417236328125,
+          -0.4894266426563263
+        ],
+        [
+          1338.271240234375,
+          -20.62357521057129,
+          440.5811462402344
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "LANDMARK_02-huanqiujinrongzhongxin",
+      "kind": "base",
+      "file": "assets-local\\shanghai\\walk-zones\\LANDMARK_02-huanqiujinrongzhongxin.blend",
+      "bounds": [
+        [
+          1718.5416259765625,
+          -1025.1171875,
+          -0.16928288340568542
+        ],
+        [
+          1949.7847900390625,
+          -712.1851196289062,
+          491.0096130371094
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "LANDMARK_03-jinmaodasha",
+      "kind": "base",
+      "file": "assets-local\\shanghai\\walk-zones\\LANDMARK_03-jinmaodasha.blend",
+      "bounds": [
+        [
+          1549.4443359375,
+          -842.940185546875,
+          -0.0007689935737289488
+        ],
+        [
+          1713.1583251953125,
+          -613.1638793945312,
+          434.35064697265625
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-4_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-4_10.blend",
+      "bounds": [
+        [
+          2242.6552734375,
+          596.3675537109375,
+          4.7739081382751465
+        ],
+        [
+          2509.977294921875,
+          704.4779663085938,
+          100.77438354492188
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-5_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-5_10.blend",
+      "bounds": [
+        [
+          1875.463623046875,
+          563.66455078125,
+          7.5250900408718735e-06
+        ],
+        [
+          2236.314453125,
+          834.4607543945312,
+          25.974380493164062
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-10_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-10_10.blend",
+      "bounds": [
+        [
+          714.143310546875,
+          481.3880615234375,
+          4.774350643157959
+        ],
+        [
+          1001.16552734375,
+          737.4208374023438,
+          58.77437210083008
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-11_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-11_10.blend",
+      "bounds": [
+        [
+          350.92645263671875,
+          413.27777099609375,
+          9.64148057391867e-07
+        ],
+        [
+          954.1512451171875,
+          1019.8036499023438,
+          100.7743911743164
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-11_9",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-11_9.blend",
+      "bounds": [
+        [
+          577.5241088867188,
+          444.55596923828125,
+          4.774392604827881
+        ],
+        [
+          610.1491088867188,
+          467.89117431640625,
+          13.774378776550293
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-7_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-7_11.blend",
+      "bounds": [
+        [
+          1504.4150390625,
+          700.9296264648438,
+          4.774162769317627
+        ],
+        [
+          1777.51611328125,
+          971.2351684570312,
+          100.77438354492188
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-12_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-12_10.blend",
+      "bounds": [
+        [
+          159.09510803222656,
+          539.4813232421875,
+          8.893624908523634e-06
+        ],
+        [
+          507.94061279296875,
+          839.7399291992188,
+          83.27436828613281
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-6_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-6_11.blend",
+      "bounds": [
+        [
+          1770.609619140625,
+          688.9701538085938,
+          4.77400541305542
+        ],
+        [
+          2027.2198486328125,
+          976.9326782226562,
+          75.17434692382812
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-5_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-5_11.blend",
+      "bounds": [
+        [
+          2001.82763671875,
+          679.7803344726562,
+          4.774003982543945
+        ],
+        [
+          2281.65283203125,
+          957.8878173828125,
+          76.77436828613281
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-8_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-8_11.blend",
+      "bounds": [
+        [
+          1255.6368408203125,
+          650.10546875,
+          1.0076673788717017e-05
+        ],
+        [
+          1561.8831787109375,
+          974.2755737304688,
+          128.37437438964844
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-2_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-2_11.blend",
+      "bounds": [
+        [
+          2776.269775390625,
+          690.9406127929688,
+          1.6299527487717569e-06
+        ],
+        [
+          3185.051025390625,
+          952.0450439453125,
+          27.81777572631836
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-1_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-1_11.blend",
+      "bounds": [
+        [
+          3025.257568359375,
+          757.6182250976562,
+          4.774096488952637
+        ],
+        [
+          3159.70166015625,
+          916.1654052734375,
+          25.57415199279785
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-2_12",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-2_12.blend",
+      "bounds": [
+        [
+          2829.844970703125,
+          974.1294555664062,
+          4.7740325927734375
+        ],
+        [
+          3065.334716796875,
+          1198.660888671875,
+          34.774349212646484
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-4_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-4_11.blend",
+      "bounds": [
+        [
+          2223.44921875,
+          569.0567016601562,
+          6.484839104814455e-06
+        ],
+        [
+          2549.1982421875,
+          978.5805053710938,
+          34.84016799926758
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-8_12",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-8_12.blend",
+      "bounds": [
+        [
+          1243.16796875,
+          804.8247680664062,
+          -3.966633812524378e-06
+        ],
+        [
+          1547.2593994140625,
+          1115.2830810546875,
+          76.77435302734375
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-4_12",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-4_12.blend",
+      "bounds": [
+        [
+          2173.107421875,
+          863.8045654296875,
+          -3.277484211139381e-06
+        ],
+        [
+          2553.369384765625,
+          1211.9927978515625,
+          123.4743423461914
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-4_13",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-4_13.blend",
+      "bounds": [
+        [
+          2483.31884765625,
+          1212.4599609375,
+          4.774341106414795
+        ],
+        [
+          2539.935302734375,
+          1269.076416015625,
+          123.4743423461914
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-3_12",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-3_12.blend",
+      "bounds": [
+        [
+          2454.705078125,
+          885.69580078125,
+          -1.933501334860921e-05
+        ],
+        [
+          2807.881591796875,
+          1446.2705078125,
+          151.77438354492188
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-6_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-6_10.blend",
+      "bounds": [
+        [
+          1766.18505859375,
+          587.984130859375,
+          4.7743659019470215
+        ],
+        [
+          2005.8028564453125,
+          713.9453735351562,
+          76.07437133789062
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-7_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-7_10.blend",
+      "bounds": [
+        [
+          1633.162109375,
+          587.7774047851562,
+          1.016570968204178e-05
+        ],
+        [
+          1893.771728515625,
+          778.3444213867188,
+          76.07437133789062
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-9_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-9_11.blend",
+      "bounds": [
+        [
+          995.2747192382812,
+          717.037109375,
+          4.774354934692383
+        ],
+        [
+          1202.4129638671875,
+          980.658203125,
+          79.77436065673828
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-9_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-9_10.blend",
+      "bounds": [
+        [
+          927.4072875976562,
+          569.8253784179688,
+          9.036437404574826e-06
+        ],
+        [
+          1229.261962890625,
+          819.8307495117188,
+          30.506805419921875
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-10_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-10_11.blend",
+      "bounds": [
+        [
+          739.6647338867188,
+          714.1926879882812,
+          4.77433967590332
+        ],
+        [
+          1016.260986328125,
+          989.0297241210938,
+          94.77436065673828
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-8_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-8_10.blend",
+      "bounds": [
+        [
+          1275.4425048828125,
+          667.4498291015625,
+          4.76905632019043
+        ],
+        [
+          1511.5281982421875,
+          729.5894165039062,
+          151.77439880371094
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-6_12",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-6_12.blend",
+      "bounds": [
+        [
+          1531.3165283203125,
+          772.2946166992188,
+          -8.019829692784697e-06
+        ],
+        [
+          2193.811767578125,
+          1203.2327880859375,
+          79.77435302734375
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-12_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-12_11.blend",
+      "bounds": [
+        [
+          239.0070343017578,
+          723.8016357421875,
+          0.12501072883605957
+        ],
+        [
+          512.7177734375,
+          846.5133666992188,
+          83.27436065673828
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-11_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-11_11.blend",
+      "bounds": [
+        [
+          493.45849609375,
+          722.594482421875,
+          4.774341106414795
+        ],
+        [
+          770.8142700195312,
+          965.5873413085938,
+          83.27436828613281
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-3_13",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-3_13.blend",
+      "bounds": [
+        [
+          2562.652587890625,
+          1186.2484130859375,
+          4.774339199066162
+        ],
+        [
+          2766.264404296875,
+          1416.224609375,
+          78.08814239501953
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-3_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-3_11.blend",
+      "bounds": [
+        [
+          2515.80126953125,
+          640.5144653320312,
+          3.190340066794306e-06
+        ],
+        [
+          2870.5615234375,
+          946.720947265625,
+          78.08814239501953
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-2_13",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-2_13.blend",
+      "bounds": [
+        [
+          2798.32177734375,
+          936.7305908203125,
+          -2.5799177819862962e-05
+        ],
+        [
+          3185.670654296875,
+          1589.0836181640625,
+          79.77434539794922
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-1_13",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-1_13.blend",
+      "bounds": [
+        [
+          3034.021484375,
+          1186.73876953125,
+          4.774336814880371
+        ],
+        [
+          3144.699951171875,
+          1432.7294921875,
+          78.08811950683594
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-9_12",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-9_12.blend",
+      "bounds": [
+        [
+          872.01953125,
+          803.2913818359375,
+          -4.9268637667410076e-06
+        ],
+        [
+          1231.629150390625,
+          1145.6177978515625,
+          28.774354934692383
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-10_12",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-10_12.blend",
+      "bounds": [
+        [
+          894.46484375,
+          994.4281616210938,
+          4.774352073669434
+        ],
+        [
+          1008.6657104492188,
+          1053.0885009765625,
+          28.774354934692383
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-5_12",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-5_12.blend",
+      "bounds": [
+        [
+          2016.90869140625,
+          941.1267700195312,
+          4.774078369140625
+        ],
+        [
+          2275.559814453125,
+          1154.77001953125,
+          79.77434539794922
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-7_12",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-7_12.blend",
+      "bounds": [
+        [
+          1562.6343994140625,
+          951.4157104492188,
+          4.774350643157959
+        ],
+        [
+          1785.7529296875,
+          1068.521240234375,
+          79.77435302734375
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-3_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-3_10.blend",
+      "bounds": [
+        [
+          2606.32568359375,
+          667.1669921875,
+          4.87258768081665
+        ],
+        [
+          2656.971923828125,
+          701.5501708984375,
+          28.415708541870117
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-1_12",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-1_12.blend",
+      "bounds": [
+        [
+          3037.195556640625,
+          1087.432861328125,
+          4.872797012329102
+        ],
+        [
+          3101.44140625,
+          1171.95361328125,
+          28.41593360900879
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-2_14",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-2_14.blend",
+      "bounds": [
+        [
+          2877.45166015625,
+          1435.217529296875,
+          4.774071216583252
+        ],
+        [
+          3050.76220703125,
+          1511.3330078125,
+          28.41607093811035
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-1_14",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-1_14.blend",
+      "bounds": [
+        [
+          3048.681396484375,
+          1438.3157958984375,
+          4.774328231811523
+        ],
+        [
+          3147.880859375,
+          1557.9166259765625,
+          79.77433013916016
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-14_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-14_11.blend",
+      "bounds": [
+        [
+          -358.1578674316406,
+          581.1759643554688,
+          0.12502287328243256
+        ],
+        [
+          -5.754524230957031,
+          924.7036743164062,
+          76.92499542236328
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-14_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-14_10.blend",
+      "bounds": [
+        [
+          -362.5638427734375,
+          448.941650390625,
+          0.12502798438072205
+        ],
+        [
+          -27.094650268554688,
+          761.9310302734375,
+          97.77373504638672
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-15_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-15_10.blend",
+      "bounds": [
+        [
+          -356.0978088378906,
+          501.083984375,
+          0.1250278651714325
+        ],
+        [
+          -233.2875518798828,
+          764.7026977539062,
+          87.48501586914062
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-15_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-15_11.blend",
+      "bounds": [
+        [
+          -320.96429443359375,
+          754.186279296875,
+          0.1250230073928833
+        ],
+        [
+          -253.76173400878906,
+          876.7835693359375,
+          87.48501586914062
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-13_11",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-13_11.blend",
+      "bounds": [
+        [
+          -18.60943603515625,
+          732.161865234375,
+          0.12501005828380585
+        ],
+        [
+          246.70095825195312,
+          830.6204833984375,
+          24.12501335144043
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-06_-13_10",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-06_-13_10.blend",
+      "bounds": [
+        [
+          -28.609920501708984,
+          559.8120727539062,
+          9.11997994990088e-06
+        ],
+        [
+          250.19821166992188,
+          838.5449829101562,
+          33.397216796875
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-12_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-12_4.blend",
+      "bounds": [
+        [
+          125.41278076171875,
+          -1030.9012451171875,
+          -0.14637362957000732
+        ],
+        [
+          414.5107421875,
+          -724.2694702148438,
+          177.0022735595703
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-12_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-12_5.blend",
+      "bounds": [
+        [
+          212.93408203125,
+          -795.9072875976562,
+          -0.24592383205890656
+        ],
+        [
+          359.7242736816406,
+          -750.48095703125,
+          29.580751419067383
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-14_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-14_4.blend",
+      "bounds": [
+        [
+          -214.4586639404297,
+          -1089.2677001953125,
+          -1.0360506772994995
+        ],
+        [
+          -35.1684684753418,
+          -851.1221923828125,
+          89.19596862792969
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-14_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-14_3.blend",
+      "bounds": [
+        [
+          -221.86532592773438,
+          -1288.9786376953125,
+          -2.2714521884918213
+        ],
+        [
+          -53.08302307128906,
+          -974.68896484375,
+          97.08059692382812
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-13_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-13_4.blend",
+      "bounds": [
+        [
+          -69.32463073730469,
+          -1125.072998046875,
+          -1.0496935844421387
+        ],
+        [
+          245.83177185058594,
+          -778.7662353515625,
+          116.05450439453125
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-13_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-13_3.blend",
+      "bounds": [
+        [
+          -86.19120788574219,
+          -1321.7650146484375,
+          -3.722792625427246
+        ],
+        [
+          274.22332763671875,
+          -1026.891845703125,
+          61.854400634765625
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-13_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-13_2.blend",
+      "bounds": [
+        [
+          -74.34423065185547,
+          -1589.67431640625,
+          -3.7227818965911865
+        ],
+        [
+          259.25714111328125,
+          -1269.2254638671875,
+          50.00004577636719
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-13_0",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-13_0.blend",
+      "bounds": [
+        [
+          -80.4998550415039,
+          -1945.177978515625,
+          -2.271420955657959
+        ],
+        [
+          193.40896606445312,
+          -1805.2459716796875,
+          49.757530212402344
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-12_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-12_2.blend",
+      "bounds": [
+        [
+          188.8691864013672,
+          -1556.6292724609375,
+          -3.7227823734283447
+        ],
+        [
+          454.3748474121094,
+          -1276.8297119140625,
+          51.364803314208984
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-13_1",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-13_1.blend",
+      "bounds": [
+        [
+          -173.44625854492188,
+          -1969.0474853515625,
+          -3.7227697372436523
+        ],
+        [
+          342.5058288574219,
+          -1535.961669921875,
+          54.23236083984375
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-12_1",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-12_1.blend",
+      "bounds": [
+        [
+          172.35614013671875,
+          -1813.779296875,
+          -2.9224345684051514
+        ],
+        [
+          454.3996887207031,
+          -1537.5577392578125,
+          54.83309555053711
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-11_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-11_3.blend",
+      "bounds": [
+        [
+          437.99151611328125,
+          -1392.0076904296875,
+          -2.2714474201202393
+        ],
+        [
+          644.0099487304688,
+          -1161.7969970703125,
+          49.757408142089844
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-14_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-14_2.blend",
+      "bounds": [
+        [
+          -217.3262939453125,
+          -1541.0985107421875,
+          -3.7227847576141357
+        ],
+        [
+          -57.520263671875,
+          -1244.4154052734375,
+          49.7574577331543
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-14_1",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-14_1.blend",
+      "bounds": [
+        [
+          -206.16514587402344,
+          -1797.132568359375,
+          -2.271427869796753
+        ],
+        [
+          28.931079864501953,
+          -1486.45556640625,
+          23.585426330566406
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-14_0",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-14_0.blend",
+      "bounds": [
+        [
+          -109.6290283203125,
+          -1927.68359375,
+          -2.271420478820801
+        ],
+        [
+          -61.87790298461914,
+          -1790.6427001953125,
+          23.585407257080078
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-11_1",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-11_1.blend",
+      "bounds": [
+        [
+          456.1111145019531,
+          -1753.70361328125,
+          -3.7227728366851807
+        ],
+        [
+          707.4259643554688,
+          -1556.0537109375,
+          49.75742721557617
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-11_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-11_2.blend",
+      "bounds": [
+        [
+          254.78826904296875,
+          -1681.3292236328125,
+          -2.922459840774536
+        ],
+        [
+          830.1256713867188,
+          -1291.3243408203125,
+          38.3025016784668
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-10_1",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-10_1.blend",
+      "bounds": [
+        [
+          679.600341796875,
+          -1794.3275146484375,
+          -2.9224135875701904
+        ],
+        [
+          840.5645141601562,
+          -1573.77197265625,
+          51.364837646484375
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-12_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-12_3.blend",
+      "bounds": [
+        [
+          206.3975067138672,
+          -1394.062255859375,
+          -2.9224627017974854
+        ],
+        [
+          562.67333984375,
+          -880.942138671875,
+          51.36481475830078
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-12_0",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-12_0.blend",
+      "bounds": [
+        [
+          175.25489807128906,
+          -1970.6998291015625,
+          -2.9224233627319336
+        ],
+        [
+          442.09405517578125,
+          -1799.2998046875,
+          49.75752639770508
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-10_0",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-10_0.blend",
+      "bounds": [
+        [
+          627.1320190429688,
+          -2193.515869140625,
+          -2.9224071502685547
+        ],
+        [
+          1080.430908203125,
+          -1665.971435546875,
+          51.364845275878906
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-10_-1",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-10_-1.blend",
+      "bounds": [
+        [
+          727.8236083984375,
+          -2097.1669921875,
+          -2.9223978519439697
+        ],
+        [
+          806.5453491210938,
+          -2064.14208984375,
+          38.302486419677734
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-9_0",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-9_0.blend",
+      "bounds": [
+        [
+          936.2271728515625,
+          -2034.6153564453125,
+          -2.9223999977111816
+        ],
+        [
+          983.9174194335938,
+          -1968.0400390625,
+          49.75743865966797
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-11_0",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-11_0.blend",
+      "bounds": [
+        [
+          285.58734130859375,
+          -2182.52783203125,
+          0.20004954934120178
+        ],
+        [
+          734.3780517578125,
+          -1598.314208984375,
+          0.20007428526878357
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-05_-9_1",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-05_-9_1.blend",
+      "bounds": [
+        [
+          644.029052734375,
+          -2103.815673828125,
+          0.2000383734703064
+        ],
+        [
+          1331.4443359375,
+          -1346.2525634765625,
+          0.2000703513622284
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-4_7",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-4_7.blend",
+      "bounds": [
+        [
+          2314.4404296875,
+          -329.8475646972656,
+          -0.21084588766098022
+        ],
+        [
+          2533.131103515625,
+          -31.363889694213867,
+          14.921621322631836
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-4_8",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-4_8.blend",
+      "bounds": [
+        [
+          2229.935302734375,
+          -75.42012023925781,
+          -0.21084602177143097
+        ],
+        [
+          2478.662109375,
+          282.884765625,
+          74.79898071289062
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-3_8",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-3_8.blend",
+      "bounds": [
+        [
+          2418.1572265625,
+          -73.8570785522461,
+          -0.20104505121707916
+        ],
+        [
+          2835.729736328125,
+          322.04095458984375,
+          74.7989730834961
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-3_7",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-3_7.blend",
+      "bounds": [
+        [
+          2493.37744140625,
+          -394.21710205078125,
+          -0.20101891458034515
+        ],
+        [
+          2908.218994140625,
+          103.51365661621094,
+          44.798980712890625
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-3_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-3_5.blend",
+      "bounds": [
+        [
+          2426.923828125,
+          -836.2454223632812,
+          -0.0008172946400009096
+        ],
+        [
+          2988.86279296875,
+          -286.7895812988281,
+          27.756746292114258
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-1_9",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-1_9.blend",
+      "bounds": [
+        [
+          2815.50048828125,
+          128.34063720703125,
+          -0.0008564949966967106
+        ],
+        [
+          3214.19970703125,
+          349.7403869628906,
+          27.756702423095703
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-1_8",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-1_8.blend",
+      "bounds": [
+        [
+          2878.883544921875,
+          -110.51343536376953,
+          -0.20084339380264282
+        ],
+        [
+          3234.024658203125,
+          188.658935546875,
+          85.87416076660156
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-1_7",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-1_7.blend",
+      "bounds": [
+        [
+          2924.979248046875,
+          -356.1494140625,
+          -0.11912322044372559
+        ],
+        [
+          3240.47802734375,
+          -92.6004867553711,
+          27.756723403930664
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-1_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-1_6.blend",
+      "bounds": [
+        [
+          3009.361572265625,
+          -609.2402954101562,
+          -0.0008288634708151221
+        ],
+        [
+          3251.351806640625,
+          -241.97914123535156,
+          27.75673484802246
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-1_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-1_5.blend",
+      "bounds": [
+        [
+          3017.8212890625,
+          -721.7318725585938,
+          -0.0008169430657289922
+        ],
+        [
+          3254.750244140625,
+          -513.3280639648438,
+          27.75674057006836
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-4_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-4_6.blend",
+      "bounds": [
+        [
+          2375.788818359375,
+          -530.6771850585938,
+          -0.11911427974700928
+        ],
+        [
+          2568.84521484375,
+          -268.7209167480469,
+          27.756732940673828
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-2_7",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-2_7.blend",
+      "bounds": [
+        [
+          2741.7646484375,
+          -314.1520690917969,
+          -0.1191253736615181
+        ],
+        [
+          3015.427734375,
+          -54.39757537841797,
+          14.449559211730957
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-2_8",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-2_8.blend",
+      "bounds": [
+        [
+          2772.64599609375,
+          -84.35557556152344,
+          -0.11913304775953293
+        ],
+        [
+          3041.46728515625,
+          104.34536743164062,
+          14.449552536010742
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-3_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-3_6.blend",
+      "bounds": [
+        [
+          2486.98291015625,
+          -586.8466186523438,
+          -0.11911436170339584
+        ],
+        [
+          2763.307373046875,
+          -320.43731689453125,
+          27.75673484802246
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-2_9",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-2_9.blend",
+      "bounds": [
+        [
+          2767.940185546875,
+          128.44386291503906,
+          -0.20103342831134796
+        ],
+        [
+          3214.097900390625,
+          350.66790771484375,
+          74.7989501953125
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-4_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-4_5.blend",
+      "bounds": [
+        [
+          2485.25244140625,
+          -619.530517578125,
+          -0.0008163760649040341
+        ],
+        [
+          2507.484130859375,
+          -599.3204345703125,
+          23.999183654785156
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-2_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-2_5.blend",
+      "bounds": [
+        [
+          2757.0390625,
+          -761.9165649414062,
+          -0.0008166235638782382
+        ],
+        [
+          2915.7216796875,
+          -599.5090942382812,
+          27.756742477416992
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-2_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-2_6.blend",
+      "bounds": [
+        [
+          2752.88720703125,
+          -560.898681640625,
+          -0.20100601017475128
+        ],
+        [
+          2969.60009765625,
+          -382.5333251953125,
+          44.79899597167969
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-3_9",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-3_9.blend",
+      "bounds": [
+        [
+          2514.016845703125,
+          176.31808471679688,
+          -0.20104828476905823
+        ],
+        [
+          2774.02685546875,
+          272.0546569824219,
+          74.7989730834961
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-04_-4_9",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-04_-4_9.blend",
+      "bounds": [
+        [
+          2283.08837890625,
+          172.6099395751953,
+          -0.20103248953819275
+        ],
+        [
+          2538.7314453125,
+          253.32644653320312,
+          74.79896545410156
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-3_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-3_3.blend",
+      "bounds": [
+        [
+          2416.596923828125,
+          -1453.561767578125,
+          2.9593469662358984e-05
+        ],
+        [
+          2892.658935546875,
+          -1109.3426513671875,
+          94.05724334716797
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-1_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-1_2.blend",
+      "bounds": [
+        [
+          2985.836181640625,
+          -1508.5400390625,
+          3.838598422589712e-05
+        ],
+        [
+          3192.295654296875,
+          -1325.994140625,
+          94.0572509765625
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-4_1",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-4_1.blend",
+      "bounds": [
+        [
+          2083.93701171875,
+          -1940.738525390625,
+          4.6309058234328404e-05
+        ],
+        [
+          2591.446533203125,
+          -1490.8192138671875,
+          61.45005798339844
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-5_0",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-5_0.blend",
+      "bounds": [
+        [
+          1878.6099853515625,
+          -2109.49755859375,
+          -0.2007582038640976
+        ],
+        [
+          2151.497802734375,
+          -1820.4036865234375,
+          85.87422943115234
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-6_1",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-6_1.blend",
+      "bounds": [
+        [
+          1601.538330078125,
+          -1930.9259033203125,
+          5.0330167141510174e-05
+        ],
+        [
+          2014.3326416015625,
+          -1573.8331298828125,
+          153.3564453125
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-2_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-2_2.blend",
+      "bounds": [
+        [
+          2561.3623046875,
+          -1757.021728515625,
+          3.8539048546226695e-05
+        ],
+        [
+          3248.622314453125,
+          -1320.489013671875,
+          94.05725860595703
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-4_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-4_3.blend",
+      "bounds": [
+        [
+          2029.2874755859375,
+          -1442.56591796875,
+          -0.0008667556685395539
+        ],
+        [
+          2509.736328125,
+          -1127.0330810546875,
+          164.25750732421875
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-6_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-6_3.blend",
+      "bounds": [
+        [
+          1753.6649169921875,
+          -1418.883056640625,
+          3.454851685091853e-05
+        ],
+        [
+          2055.1240234375,
+          -1210.1473388671875,
+          94.05724334716797
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-5_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-5_2.blend",
+      "bounds": [
+        [
+          1886.4207763671875,
+          -1754.9583740234375,
+          4.5508117182180285e-05
+        ],
+        [
+          2259.16845703125,
+          -1467.8529052734375,
+          110.00005340576172
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-7_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-7_2.blend",
+      "bounds": [
+        [
+          1446.1986083984375,
+          -1618.302978515625,
+          3.617805850808509e-05
+        ],
+        [
+          1797.8702392578125,
+          -1241.4627685546875,
+          94.0572509765625
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-8_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-8_2.blend",
+      "bounds": [
+        [
+          1302.4869384765625,
+          -1428.5302734375,
+          3.7184196116868407e-05
+        ],
+        [
+          1451.98876953125,
+          -1261.651123046875,
+          31.544979095458984
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-6_0",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-6_0.blend",
+      "bounds": [
+        [
+          1811.18798828125,
+          -2028.572021484375,
+          -0.2007562220096588
+        ],
+        [
+          1966.403564453125,
+          -1828.693603515625,
+          160.00006103515625
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-5_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-5_3.blend",
+      "bounds": [
+        [
+          2029.3934326171875,
+          -1441.1868896484375,
+          -0.0008666249923408031
+        ],
+        [
+          2450.48876953125,
+          -1127.1363525390625,
+          164.25750732421875
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-4_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-4_4.blend",
+      "bounds": [
+        [
+          2388.635498046875,
+          -1116.998291015625,
+          2.6614859962137416e-05
+        ],
+        [
+          2474.0771484375,
+          -1039.367919921875,
+          0.15002377331256866
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-3_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-3_2.blend",
+      "bounds": [
+        [
+          2464.096923828125,
+          -1616.2017822265625,
+          3.8661499274894595e-05
+        ],
+        [
+          2711.00634765625,
+          -1321.171142578125,
+          164.2575225830078
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-4_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-4_2.blend",
+      "bounds": [
+        [
+          2219.1982421875,
+          -1558.220703125,
+          3.971316618844867e-05
+        ],
+        [
+          2462.01708984375,
+          -1340.290283203125,
+          83.00004577636719
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-3_1",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-3_1.blend",
+      "bounds": [
+        [
+          2459.357666015625,
+          -1741.7974853515625,
+          5.149445132701658e-05
+        ],
+        [
+          2763.0634765625,
+          -1619.3402099609375,
+          94.05725860595703
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-6_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-6_2.blend",
+      "bounds": [
+        [
+          1711.458984375,
+          -1533.724609375,
+          3.928968362743035e-05
+        ],
+        [
+          1961.464111328125,
+          -1319.465087890625,
+          94.0572509765625
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-5_1",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-5_1.blend",
+      "bounds": [
+        [
+          1971.98291015625,
+          -1906.4234619140625,
+          5.0079070206265897e-05
+        ],
+        [
+          2210.5185546875,
+          -1575.994384765625,
+          110.00005340576172
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-7_1",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-7_1.blend",
+      "bounds": [
+        [
+          1640.8409423828125,
+          -1708.8880615234375,
+          5.248962406767532e-05
+        ],
+        [
+          1715.2060546875,
+          -1624.7640380859375,
+          130.0000457763672
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-03_-7_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-03_-7_3.blend",
+      "bounds": [
+        [
+          1578.54638671875,
+          -1314.6396484375,
+          3.743500928976573e-05
+        ],
+        [
+          1705.93994140625,
+          -1273.3924560546875,
+          94.05724334716797
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-02_-4_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-02_-4_4.blend",
+      "bounds": [
+        [
+          2311.0654296875,
+          -1125.0308837890625,
+          -0.11909060180187225
+        ],
+        [
+          2692.96875,
+          -808.3634033203125,
+          14.449592590332031
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-02_-2_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-02_-2_3.blend",
+      "bounds": [
+        [
+          2695.439208984375,
+          -1258.889404296875,
+          -0.0007952417945489287
+        ],
+        [
+          2984.946044921875,
+          -1001.7722778320312,
+          27.75676155090332
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-02_-1_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-02_-1_3.blend",
+      "bounds": [
+        [
+          3025.44873046875,
+          -1390.52490234375,
+          -0.20097079873085022
+        ],
+        [
+          3285.240234375,
+          -1094.731689453125,
+          39.59903335571289
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-02_-1_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-02_-1_4.blend",
+      "bounds": [
+        [
+          3020.458984375,
+          -1180.2960205078125,
+          -0.20097939670085907
+        ],
+        [
+          3271.323974609375,
+          -761.7186279296875,
+          39.59902572631836
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-02_-2_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-02_-2_4.blend",
+      "bounds": [
+        [
+          2710.431884765625,
+          -1108.069091796875,
+          -0.2009875476360321
+        ],
+        [
+          2986.69140625,
+          -781.4918823242188,
+          30.799015045166016
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-02_-3_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-02_-3_4.blend",
+      "bounds": [
+        [
+          2464.71044921875,
+          -1066.9383544921875,
+          -0.11909185349941254
+        ],
+        [
+          2747.85107421875,
+          -836.7865600585938,
+          132.96640014648438
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-02_-2_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-02_-2_5.blend",
+      "bounds": [
+        [
+          2836.580810546875,
+          -858.2435302734375,
+          -0.20098768174648285
+        ],
+        [
+          2967.87255859375,
+          -810.318115234375,
+          39.59901809692383
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-02_0_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-02_0_4.blend",
+      "bounds": [
+        [
+          3249.314208984375,
+          -1076.9210205078125,
+          -0.11908312886953354
+        ],
+        [
+          3250.622314453125,
+          -1066.3436279296875,
+          14.448758125305176
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-02_0_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-02_0_3.blend",
+      "bounds": [
+        [
+          3220.27587890625,
+          -1359.7818603515625,
+          -0.11908070743083954
+        ],
+        [
+          3276.43896484375,
+          -1122.1500244140625,
+          30.799030303955078
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-02_-1_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-02_-1_2.blend",
+      "bounds": [
+        [
+          3220.857177734375,
+          -1360.9105224609375,
+          -0.11907059699296951
+        ],
+        [
+          3247.2138671875,
+          -1352.2242431640625,
+          14.115915298461914
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-02_0_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-02_0_2.blend",
+      "bounds": [
+        [
+          3241.94140625,
+          -1360.1328125,
+          -0.11907065659761429
+        ],
+        [
+          3261.583251953125,
+          -1352.679443359375,
+          14.115915298461914
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "CITY_Shanghai-02_-1_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\CITY_Shanghai-02_-1_5.blend",
+      "bounds": [
+        [
+          3041.673095703125,
+          -853.2445068359375,
+          -0.2009887993335724
+        ],
+        [
+          3247.433837890625,
+          -788.6072998046875,
+          39.59901428222656
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "BASE_Object001",
+      "kind": "base",
+      "file": "assets-local\\shanghai\\walk-zones\\BASE_Object001.blend",
+      "bounds": [
+        [
+          1717.3096923828125,
+          -397.0433349609375,
+          -1.971759729713085e-06
+        ],
+        [
+          1789.6126708984375,
+          -324.7403564453125,
+          164.25747680664062
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "BASE_Object002",
+      "kind": "base",
+      "file": "assets-local\\shanghai\\walk-zones\\BASE_Object002.blend",
+      "bounds": [
+        [
+          1739.7987060546875,
+          -536.3729858398438,
+          -1.971759729713085e-06
+        ],
+        [
+          1812.1016845703125,
+          -464.0700378417969,
+          164.25747680664062
+        ]
+      ],
+      "objects": 1
+    },
+    {
+      "id": "WALK_StreetShell",
+      "kind": "base",
+      "file": "assets-local\\shanghai\\walk-zones\\WALK_StreetShell.blend",
+      "bounds": [
+        [
+          -70.0,
+          -41.0,
+          -0.17000000178813934
+        ],
+        [
+          260.5,
+          21.0,
+          0.14399999380111694
+        ]
+      ],
+      "objects": 8
+    },
+    {
+      "id": "WALK_ShopDetail",
+      "kind": "base",
+      "file": "assets-local\\shanghai\\walk-zones\\WALK_ShopDetail.blend",
+      "bounds": [
+        [
+          -3.009999990463257,
+          -3.7749998569488525,
+          -0.02000001072883606
+        ],
+        [
+          3.009999990463257,
+          1.649999976158142,
+          3.299999952316284
+        ]
+      ],
+      "objects": 798
+    },
+    {
+      "id": "WALK_RiverDetail",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\WALK_RiverDetail.blend",
+      "bounds": [
+        [
+          296.0,
+          -57.5,
+          -0.07500000298023224
+        ],
+        [
+          314.0,
+          17.5,
+          1.3499999046325684
+        ]
+      ],
+      "objects": 28
+    },
+    {
+      "id": "WALK_CHUNK_-2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\WALK_CHUNK_-2.blend",
+      "bounds": [
+        [
+          -60.00899887084961,
+          -39.0,
+          0.0
+        ],
+        [
+          -39.82500076293945,
+          14.0,
+          15.140000343322754
+        ]
+      ],
+      "objects": 80
+    },
+    {
+      "id": "WALK_CHUNK_-1",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\WALK_CHUNK_-1.blend",
+      "bounds": [
+        [
+          -40.00899887084961,
+          -39.0,
+          0.0
+        ],
+        [
+          -1.625,
+          14.0,
+          18.139999389648438
+        ]
+      ],
+      "objects": 185
+    },
+    {
+      "id": "WALK_CHUNK_0",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\WALK_CHUNK_0.blend",
+      "bounds": [
+        [
+          -2.1750001907348633,
+          -39.0,
+          0.0
+        ],
+        [
+          315.0,
+          14.0,
+          18.0
+        ]
+      ],
+      "objects": 142
+    },
+    {
+      "id": "WALK_CHUNK_1",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\WALK_CHUNK_1.blend",
+      "bounds": [
+        [
+          33.82500076293945,
+          -39.0,
+          0.0
+        ],
+        [
+          86.17500305175781,
+          14.0,
+          18.139999389648438
+        ]
+      ],
+      "objects": 221
+    },
+    {
+      "id": "WALK_CHUNK_2",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\WALK_CHUNK_2.blend",
+      "bounds": [
+        [
+          78.5,
+          -39.0,
+          0.0
+        ],
+        [
+          122.17500305175781,
+          14.0,
+          18.139999389648438
+        ]
+      ],
+      "objects": 196
+    },
+    {
+      "id": "WALK_CHUNK_3",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\WALK_CHUNK_3.blend",
+      "bounds": [
+        [
+          118.5,
+          -39.0,
+          0.0
+        ],
+        [
+          158.1750030517578,
+          14.0,
+          18.139999389648438
+        ]
+      ],
+      "objects": 209
+    },
+    {
+      "id": "WALK_CHUNK_4",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\WALK_CHUNK_4.blend",
+      "bounds": [
+        [
+          159.8249969482422,
+          -39.0,
+          0.0
+        ],
+        [
+          199.5,
+          14.0,
+          18.139999389648438
+        ]
+      ],
+      "objects": 214
+    },
+    {
+      "id": "WALK_CHUNK_5",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\WALK_CHUNK_5.blend",
+      "bounds": [
+        [
+          195.8249969482422,
+          -39.0,
+          0.0
+        ],
+        [
+          239.5,
+          14.0,
+          15.140000343322754
+        ]
+      ],
+      "objects": 187
+    },
+    {
+      "id": "WALK_CHUNK_6",
+      "kind": "city_detail",
+      "file": "assets-local\\shanghai\\walk-zones\\WALK_CHUNK_6.blend",
+      "bounds": [
+        [
+          231.8249969482422,
+          -39.0,
+          0.0
+        ],
+        [
+          260.0090026855469,
+          14.0,
+          15.140000343322754
+        ]
+      ],
+      "objects": 51
+    }
+  ]
+}

@@ -21,7 +21,7 @@ local IN = require('input')
 local CFG = require('config')
 local D = require('diag')      -- ★ 诊断构建才存在；回退时一并删除
 
-local BUILD = 'xuehuang-r3'   -- 纯 ASCII，方便在日志里搜（r3 = 出餐双键 + 按键探针 + 名额硬上界）
+local BUILD = 'xuehuang-r4-native-prep' -- Import candidate; native 3D interaction is not connected yet.
 
 local built, bootErr = false, nil
 local _tickErrShown = false

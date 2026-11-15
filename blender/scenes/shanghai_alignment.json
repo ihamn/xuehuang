@@ -1,0 +1,60 @@
+{
+  "names": [
+    "04-dongfangmingzhu",
+    "01-shanghaizhongxindasha",
+    "03-jinmaodasha",
+    "02-huanqiujinrongzhongxin"
+  ],
+  "lat_lon": [
+    [
+      31.2416694,
+      121.4947167
+    ],
+    [
+      31.2355,
+      121.501
+    ],
+    [
+      31.237222222222,
+      121.50138888889
+    ],
+    [
+      31.236666666667,
+      121.50277777778
+    ]
+  ],
+  "origin_lat_lon": [
+    31.241083,
+    121.484583
+  ],
+  "rotation_row": [
+    [
+      0.9752984209210639,
+      0.2208913537214137
+    ],
+    [
+      -0.2208913537214136,
+      0.9752984209210641
+    ]
+  ],
+  "scale_xy": 1.0160067535512736,
+  "translation_xy": [
+    3433.712510710232,
+    -1375.314232028506
+  ],
+  "residuals_m": [
+    16.067804039837263,
+    10.214099026754132,
+    53.69707114719748,
+    48.64934102135584
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Oriental_Pearl_Tower",
+    "https://en.wikipedia.org/wiki/Shanghai_Tower",
+    "https://en.wikipedia.org/wiki/Jin_Mao_Tower",
+    "https://en.wikipedia.org/wiki/Shanghai_World_Financial_Center",
+    "https://en.wikipedia.org/wiki/Peace_Hotel"
+  ],
+  "method": "Planar equirectangular approximate east/north + similarity fit of model XY bounding-box centers; Z unchanged",
+  "limitations": "Bounding box centers differ from tower axes; original layout approximate; not surveyed. Do not mix GCJ02 or BD09 coordinates without conversion."
+}

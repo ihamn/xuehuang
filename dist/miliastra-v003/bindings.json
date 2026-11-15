@@ -1,0 +1,53 @@
+{
+  "graphName": "_GSTS_TeaStation",
+  "graphIdCandidate": 1073741825,
+  "coordinateSpace": "Y_UP_LEFT_HANDED",
+  "stationName": "绿茶桶·桶身",
+  "actors": {
+    "cup": {
+      "name": "XH_TeaCup",
+      "assetParentId": 1078132736,
+      "needsRuntimeGuid": true,
+      "needsBasicMotionComponent": true,
+      "previewPivot": [
+        2.184,
+        1.44,
+        -2.2
+      ]
+    },
+    "liquid": {
+      "name": "XH_TeaSurface",
+      "assetParentId": 1078132737,
+      "needsRuntimeGuid": true,
+      "needsBasicMotionComponent": true,
+      "previewPivot": [
+        2.175612106447939,
+        1.4524355635883255,
+        -2.2
+      ]
+    },
+    "stream": {
+      "name": "XH_TeaStream",
+      "assetParentId": 1078132738,
+      "needsRuntimeGuid": true,
+      "needsBasicMotionComponent": true,
+      "previewPivot": [
+        1.965,
+        1.614,
+        -2.5
+      ]
+    },
+    "lever": {
+      "name": "XH_TeaLever",
+      "assetParentId": 1078132739,
+      "needsRuntimeGuid": true,
+      "needsBasicMotionComponent": true,
+      "previewPivot": [
+        2.036,
+        2.028,
+        -2.5
+      ]
+    }
+  },
+  "note": "GIA parent IDs are asset identifiers; do not substitute them for placed entity GUIDs."
+}

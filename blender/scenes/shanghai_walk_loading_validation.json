@@ -1,0 +1,8 @@
+{
+  "work_zones": 18,
+  "outdoors_zones": 197,
+  "work_objects": 1446,
+  "outdoors_objects": 2504,
+  "cancel_and_return_passed": true,
+  "game_validation": false
+}

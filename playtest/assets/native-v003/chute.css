@@ -1,0 +1,3 @@
+/* Keep the cup magazine and receiving tray unobstructed. */
+body .help { position:fixed; right:24px; top:22px; bottom:auto; max-width:310px; }
+body .controls { max-width:410px; }

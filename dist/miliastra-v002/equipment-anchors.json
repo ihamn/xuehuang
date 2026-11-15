@@ -1,0 +1,90 @@
+{
+  "coordinateSpace": "Y_UP_RIGHT_HANDED",
+  "devices": {
+    "红茶": {
+      "nozzle": [
+        1.965,
+        1.937,
+        -1.9
+      ],
+      "counterCup": [
+        1.965,
+        1.223,
+        -1.9
+      ],
+      "legacyCounterTarget": [
+        1.78,
+        1.223,
+        -1.9
+      ],
+      "note": "Outlet and existing counter target are separate; pouring alignment requires native interaction validation."
+    },
+    "绿茶": {
+      "nozzle": [
+        1.965,
+        1.937,
+        -2.5
+      ],
+      "counterCup": [
+        1.965,
+        1.223,
+        -2.5
+      ],
+      "legacyCounterTarget": [
+        1.78,
+        1.223,
+        -2.5
+      ],
+      "note": "Outlet and existing counter target are separate; pouring alignment requires native interaction validation."
+    },
+    "热水": {
+      "nozzle": [
+        1.965,
+        1.937,
+        -3.1
+      ],
+      "counterCup": [
+        1.965,
+        1.223,
+        -3.1
+      ],
+      "legacyCounterTarget": [
+        1.78,
+        1.223,
+        -3.1
+      ],
+      "note": "Outlet and existing counter target are separate; pouring alignment requires native interaction validation."
+    },
+    "四季春": {
+      "nozzle": [
+        1.965,
+        1.937,
+        -3.7
+      ],
+      "counterCup": [
+        1.965,
+        1.223,
+        -3.7
+      ],
+      "legacyCounterTarget": [
+        1.78,
+        1.223,
+        -3.7
+      ],
+      "note": "Outlet and existing counter target are separate; pouring alignment requires native interaction validation."
+    },
+    "封口机": {
+      "cupSeat": [
+        0.15,
+        1.3050000000000002,
+        0.20500000000000002
+      ],
+      "sealHead": [
+        0.15,
+        1.467,
+        0.20500000000000002
+      ],
+      "note": "Open cup holder geometry; native input, cup binding and animation are not embedded."
+    }
+  }
+}

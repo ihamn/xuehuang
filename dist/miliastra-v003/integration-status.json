@@ -1,0 +1,24 @@
+{
+  "build": "native-tea-v003",
+  "graphCandidateId": 1073741825,
+  "graphNodes": 267,
+  "graphDecoded": true,
+  "clientBytes": 3205,
+  "geometryStaged": [
+    {
+      "name": "01-shop-fixed-v003.gia",
+      "sha256": "8b0126ae0024371cc7200536eb3429275af42fd3e2c042a7bf41f0529832e1da",
+      "bytes": 217871
+    },
+    {
+      "name": "02-tea-moving-v003.gia",
+      "sha256": "c84791b6bbd82f632cb7bc822b9967c767e35ab09ce2b559a33c70ed3d7a74fe",
+      "bytes": 13226
+    }
+  ],
+  "savedEditorGraphFound": false,
+  "signalBindingsResolved": false,
+  "runtimeEntityBindingsResolved": false,
+  "nativeInteractionVerified": false,
+  "liveSaveModified": false
+}

@@ -1,3 +1,4 @@
+-- 2026-11-08：牛顿/蟠桃/千溴水恢复根目录 HTML 产品表工序；手法次数为实现参数，非原始设定。
 -- recipes.lua —— 产品表（配方 + 手法 + 出餐方式）
 --
 -- 每一步写三件事：
@@ -74,18 +75,19 @@ local list = {
     serveNow = true,
     steps = {
       { st = 'fire', t = '掏出枪筒', kind = 'tap', vis = { tool = 'torch' } },
-      { st = 'fire', t = '用喷火枪烤香，烤完直接递给客人（甜筒不用打包）', kind = 'hold',
+      { st = 'fire', t = '拉下冰淇淋机手柄喷火，烤香后直接递给客人（甜筒不用打包）', kind = 'hold',
         vis = { tool = 'torch', pulse = 'flash' } },
     },
   },
   {
     id = 'bromine', name = '空杯满杯千溴水', tag = '溴', price = 44, diff = 3, source = '官方',
     steps = {
-      { st = 'chem',  t = '用量筒取 10ml 溴水原液', kind = 'hold', vis = { fill = 0.15, color = 'brom' } },
-      { st = 'chem',  t = '加满空杯至满杯', kind = 'mash', taps = 5, press = 'pump', vis = { fill = 1.00, color = 'brom' } },
-      { st = 'shake', t = '摇匀至颜色均一', kind = 'mash', taps = 4, press = 'shake',
-        vis = { pulse = 'shuffle', mix = 'uniform', onDone = { state = 'foam' } } },
-      { st = 'pack',  t = '封杯出餐', kind = 'tap', vis = { lid = true } },
+      { st = 'chem', t = '用量筒取 10ml 溴水原液', kind = 'tap', vis = { tool = 'flask' } },
+      { st = 'chem', t = '移入容量瓶', kind = 'tap', vis = { tool = 'flask' } },
+      { st = 'chem', t = '滴管定容至刻度', kind = 'mash', taps = 5, press = 'pump', vis = { tool = 'flask' } },
+      { st = 'chem', t = '摇匀', kind = 'mash', taps = 4, press = 'shake', vis = { tool = 'flask' } },
+      { st = 'shake', t = '倒入空杯', kind = 'tap', vis = { fill = 1, color = 'brom', pulse = 'shuffle' } },
+      { st = 'pack', t = '封杯出餐', kind = 'tap', vis = { lid = true } },
     },
   },
   {
@@ -94,31 +96,30 @@ local list = {
     steps = {
       { st = 'brew', t = '取速溶咖啡粉', kind = 'tap', noSlot = true, vis = { tool = 'coffee' } },
       { st = 'brew', t = '放入咖啡机粉碗', kind = 'tap', noSlot = true, vis = { tool = 'coffee' } },
-      { st = 'brew', t = '按下萃取键', kind = 'tap', noSlot = true, vis = { tool = 'coffee' } },
+      { st = 'brew', t = '按下萃取键（粉碗里是速溶粉）', kind = 'tap', noSlot = true, waitSec = 30, vis = { tool = 'coffee', fill = 1, color = 'coffee', state = 'steam' } },
       -- tap 步的 state 直接写字段（onDone 只给 mash 步用）
-      { st = 'brew', t = '注入热水', kind = 'tap', vis = { fill = 1.00, color = 'coffee', state = 'steam' } },
+
       { st = 'pack', t = '封杯出餐', kind = 'tap', vis = { lid = true } },
     },
   },
   {
     id = 'newton', name = '牛顿苹果奶绿', tag = '苹', price = 34, diff = 2, source = '官方',
     steps = {
-      { st = 'shake', t = '把苹果砸进杯子里（重力加速度请自行脑补）', kind = 'mash', taps = 4, press = 'hammer',
-        vis = { pulse = 'splash', onDone = { add = 'apple' } } },
-      { st = 'brew',  t = '注入绿茶汤', kind = 'tap', vis = { fill = 0.55, color = { 122, 168, 92 } } },
-      { st = 'chem',  t = '加入奶精', kind = 'tap', vis = { mix = 'milky' } },
-      { st = 'brew',  t = '注入牛奶', kind = 'hold', vis = { fill = 1.00, color = 'milk' } },
-      { st = 'pack',  t = '封杯出餐', kind = 'tap', vis = { lid = true } },
+      { st = 'brew', t = '制作奶绿', kind = 'tap', vis = { fill = .8, color = {190,201,151} } },
+      { st = 'brew', t = '从地上捡起掉落的苹果', kind = 'tap', vis = { tool = 'fallenApple' } },
+      { st = 'shake', t = '擦一擦，切片放入', kind = 'tap', vis = { add = 'apple' } },
+      { st = 'brew', t = '默念牛顿定律', kind = 'tap', vis = { pulse = 'newton' } },
+      { st = 'pack', t = '封杯出餐', kind = 'tap', vis = { lid = true } },
     },
   },
   {
     id = 'peach', name = '蟠桃四季春', tag = '桃', price = 36, diff = 2, source = '官方',
     steps = {
-      { st = 'brew',  t = '注入四季春茶汤', kind = 'hold', vis = { fill = 0.70, color = { 168, 172, 96 } } },
-      { st = 'fire',  t = '炙烤杯口（烤出焦糖香）', kind = 'hold', vis = { rim = 'caramel', pulse = 'flash' } },
-      { st = 'shake', t = '加入蟠桃果肉并摇匀', kind = 'mash', taps = 5, press = 'hammer',
-        vis = { pulse = 'shuffle', color = 'peach', onDone = { add = 'peach' } } },
-      { st = 'pack',  t = '封杯出餐', kind = 'tap', vis = { lid = true } },
+      { st = 'brew', t = '打开「天庭贡品」冷库', kind = 'tap', vis = { tool = 'heavenFreezer' } },
+      { st = 'brew', t = '取出存放四年的蟠桃', kind = 'tap', vis = { tool = 'agedPeach' } },
+      { st = 'shake', t = '切片（切片时有金光溢出，正常现象）', kind = 'tap', vis = { add = 'peach', pulse = 'gold' } },
+      { st = 'brew', t = '加入四季春茶汤', kind = 'tap', vis = { fill = .85, color = 'peach' } },
+      { st = 'pack', t = '封杯出餐', kind = 'tap', vis = { lid = true } },
     },
   },
 }

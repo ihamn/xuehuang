@@ -1,0 +1,12 @@
+{
+  "levelId": "1073741825",
+  "bytes": 90,
+  "sha256BeforeImport": "dbc2cec1c5664baf991b909efc87b83e213a3c969ff06c9f26666ba2be4881fc",
+  "backupFiles": [
+    "D:\\moniji\\dist\\miliastra-v001\\backups\\new-level-before-import-20261108-200648.gil"
+  ],
+  "editorWindowFound": true,
+  "editorScreenshotAvailable": false,
+  "importStatus": "waiting_for_editor_import",
+  "giaSha256": "44b63e1fd439a80b37264e275ea2124bd9fffe66e4da73588bb7f3bce56d68f9"
+}

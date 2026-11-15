@@ -1,0 +1,45 @@
+{
+  "build": "native-equipment-detail-v002",
+  "files": {
+    "equipment-anchors.json": {
+      "bytes": 1953,
+      "sha256": "8d0544c68b0cc4e825c750aa6f91bdf56442ec757cfed1bda0b815d3b5697deb"
+    },
+    "motion-parts.json": {
+      "bytes": 3800,
+      "sha256": "ed1adffc838ef17bc55ee22bf208d65c10f82aab926c6fbd41909849b168006d"
+    },
+    "native-validation.json": {
+      "bytes": 173152,
+      "sha256": "b92aecf0daef6bffc2183bee68a859c454e69c6c029e79f9ecc1d6454604c7f1"
+    },
+    "README.md": {
+      "bytes": 2598,
+      "sha256": "3a743422a59df875065754c5abfc19f6ed88aa0acddf48d4e15e2740b711a103"
+    },
+    "sealer-before.jpg": {
+      "bytes": 46710,
+      "sha256": "5ef8e6ca6f49e1b6f3f28cdd533fca93fa3130f5f1cb9fc441115cb13336e33f"
+    },
+    "sealer-preview.jpg": {
+      "bytes": 56327,
+      "sha256": "408999e2eb3a83cfed62c892fe810a4a9179832456a4a90cbcd82055cdda2c43"
+    },
+    "shop-detail.starscene.json": {
+      "bytes": 107567,
+      "sha256": "c9ed78af871714135e6345910e192797298855245ca0d6846d6cb018cb31d360"
+    },
+    "staging.json": {
+      "bytes": 381,
+      "sha256": "83880c355f1ca77ac224fe094e4918f0c89999de23e92ea8bd7b083593fc9e25"
+    },
+    "tea-preview.jpg": {
+      "bytes": 69347,
+      "sha256": "bc89a54a2f40685e7288de8b705ccd153d4e8037cf21eb124c3cf5863cc9ed7c"
+    },
+    "xuehuang-shop-detail-v002.gia": {
+      "bytes": 150081,
+      "sha256": "a8db50874ca13dc16fb59906eaa159257338773083fadab7a6ce0858b73a5f44"
+    }
+  }
+}

@@ -12,6 +12,7 @@ local S = require('state')
 local O = require('order')
 local K = require('kitchen')
 local D = require('day')
+local A = require('afterwork')
 
 local G = {}
 
@@ -65,7 +66,9 @@ end
 function G.tick(dtReal)
   local s = G.s
   if not s or s.ended then return end
+  K.tickMachines(s, dtReal)
   local ev = D.tick(s, dtReal)
+  A.sync(s)
   if ev then
     for _, e in ipairs(ev) do
       if e.kind == 'arrive' then
@@ -98,6 +101,7 @@ end
 function G.act(stationId, kind, slipId, opt)
   local s = G.s
   if not s or s.ended then return { ok = false, why = '还没开门' } end
+  if s.settling then return { ok = false, why = '已经下班了' } end
   opt = opt or {}
   -- 找出这个工位上"能动的那张票"（优先指定 id，否则队列里第一张能做的）
   local function workable(sl)
@@ -148,10 +152,11 @@ function G.act(stationId, kind, slipId, opt)
     return { ok = false, why = '这个工位暂时没有能做的小票' }
   end
 
-  local nx = S.nextStep(sl.cup)
+  if (sl.cup.waitLeft or 0)>0 then return {ok=false,why='萃取中，请等待 30 秒计时完成'} end
+  local nx, stepIndex = S.nextStep(sl.cup)
   if stationId == 'pack' and sl.ready then
     local okk, why = K.deliverCup(s, sl)
-    return { ok = okk, why = why }
+    return { ok = okk, why = why, slipId = sl.id, delivered = okk, recipeId = sl.cup.rec.id }
   end
   if not nx then return { ok = false, why = '这杯已经做完了，送打包台' } end
   if nx.st ~= stationId then
@@ -160,11 +165,15 @@ function G.act(stationId, kind, slipId, opt)
   end
   if kind == 'release' then nx.holdOn = false; return { ok = true } end
   local r = K.pressStep(s, sl)
-  return { ok = true, done = r.done, step = r.step }
+  return { ok = true, done = r.done, step = r.step, slipId = sl.id, recipeId = sl.cup.rec.id,
+    visual = sl.cup.rec.steps[stepIndex] and sl.cup.rec.steps[stepIndex].vis,
+    press = sl.cup.rec.steps[stepIndex] and sl.cup.rec.steps[stepIndex].press,
+    served = sl.cup.rec.serveNow and sl.cup.done or false }
 end
 
 -- 玩家动作：点手册起杯（关掉自动出票后才有用）
 function G.startCup(recId)
+  if not G.s or G.s.ended or G.s.settling then return { ok = false, why = '已经下班了' } end
   local rec = R.byId(recId)
   if not rec then return { ok = false, why = '没有这个产品' } end
   local okk, why = K.startCup(G.s, rec)
@@ -173,10 +182,18 @@ end
 
 -- 表现层在结算页按"继续"时调
 function G.nextDay()
-  if not G.s then return end
-  if G.s.ended then return end
+  if not G.s or not A.canOpen(G.s) then return false end
   D.nextDay(G.s)
+  if G.s.afterwork then
+    G.s.afterwork.phase = 'business'
+    G.s.afterwork.assets = 'work'
+  end
   G.emit('daystart', { day = G.s.day })
+  return true
 end
+
+-- Opt-in: the existing client UI retains its immediate next-day route.
+function G.enableAfterwork() if G.s then A.enable(G.s) end end
+function G.afterworkAct(action, token) return A.act(G.s, action, token) end
 
 return G

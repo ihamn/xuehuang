@@ -1,0 +1,203 @@
+{
+  "coordinateSpace": "Y_UP_RIGHT_HANDED",
+  "nativeMapping": "position=(-x,y,z); rotation=(rx,-ry,-rz)",
+  "executable": false,
+  "groups": {
+    "红茶桶扳柄": {
+      "children": [
+        "detail_56"
+      ],
+      "pivot": [
+        2.036,
+        2.028,
+        -1.9
+      ],
+      "rotationAxis": [
+        0,
+        0,
+        1
+      ],
+      "suggestedRangeDegrees": [
+        0,
+        28
+      ],
+      "status": "design_only_static_in_this_gia"
+    },
+    "红茶桶盖": {
+      "children": [
+        "detail_37",
+        "detail_38",
+        "detail_39",
+        "detail_40",
+        "detail_41"
+      ],
+      "pivot": [
+        2.28,
+        2.349,
+        -1.9
+      ],
+      "translationAxis": [
+        0,
+        1,
+        0
+      ],
+      "status": "design_only_static_in_this_gia"
+    },
+    "绿茶桶扳柄": {
+      "children": [
+        "detail_90"
+      ],
+      "pivot": [
+        2.036,
+        2.028,
+        -2.5
+      ],
+      "rotationAxis": [
+        0,
+        0,
+        1
+      ],
+      "suggestedRangeDegrees": [
+        0,
+        28
+      ],
+      "status": "design_only_static_in_this_gia"
+    },
+    "绿茶桶盖": {
+      "children": [
+        "detail_71",
+        "detail_72",
+        "detail_73",
+        "detail_74",
+        "detail_75"
+      ],
+      "pivot": [
+        2.28,
+        2.349,
+        -2.5
+      ],
+      "translationAxis": [
+        0,
+        1,
+        0
+      ],
+      "status": "design_only_static_in_this_gia"
+    },
+    "热水桶扳柄": {
+      "children": [
+        "detail_124"
+      ],
+      "pivot": [
+        2.036,
+        2.028,
+        -3.1
+      ],
+      "rotationAxis": [
+        0,
+        0,
+        1
+      ],
+      "suggestedRangeDegrees": [
+        0,
+        28
+      ],
+      "status": "design_only_static_in_this_gia"
+    },
+    "热水桶盖": {
+      "children": [
+        "detail_105",
+        "detail_106",
+        "detail_107",
+        "detail_108",
+        "detail_109"
+      ],
+      "pivot": [
+        2.28,
+        2.349,
+        -3.1
+      ],
+      "translationAxis": [
+        0,
+        1,
+        0
+      ],
+      "status": "design_only_static_in_this_gia"
+    },
+    "四季春桶扳柄": {
+      "children": [
+        "detail_158"
+      ],
+      "pivot": [
+        2.036,
+        2.028,
+        -3.7
+      ],
+      "rotationAxis": [
+        0,
+        0,
+        1
+      ],
+      "suggestedRangeDegrees": [
+        0,
+        28
+      ],
+      "status": "design_only_static_in_this_gia"
+    },
+    "四季春桶盖": {
+      "children": [
+        "detail_139",
+        "detail_140",
+        "detail_141",
+        "detail_142",
+        "detail_143"
+      ],
+      "pivot": [
+        2.28,
+        2.349,
+        -3.7
+      ],
+      "translationAxis": [
+        0,
+        1,
+        0
+      ],
+      "status": "design_only_static_in_this_gia"
+    },
+    "封口机杯托": {
+      "children": [
+        "detail_208",
+        "detail_209",
+        "detail_210",
+        "detail_211",
+        "detail_212",
+        "detail_213",
+        "detail_214",
+        "detail_215",
+        "detail_216",
+        "detail_217",
+        "detail_218",
+        "detail_219",
+        "detail_220",
+        "detail_221",
+        "detail_222",
+        "detail_223",
+        "detail_224",
+        "detail_225",
+        "detail_226",
+        "detail_227"
+      ],
+      "pivot": [
+        0.15,
+        1.304,
+        0.20500000000000002
+      ],
+      "translationAxis": [
+        0,
+        0,
+        -1
+      ],
+      "suggestedTravel": 0.15,
+      "status": "design_only_static_in_this_gia"
+    }
+  }
+}

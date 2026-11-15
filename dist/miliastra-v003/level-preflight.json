@@ -1,0 +1,21 @@
+{
+  "bytes": 159124,
+  "sha256": "43ccd06e920dfec7d3650d12c315a77d4d4000fdbb35060b1a440ad05ce21bcb",
+  "modified": "2026-11-08T13:15:08.278Z",
+  "graphs": [
+    {
+      "id": 1073741825,
+      "name": " _GSTS_TeaStation",
+      "nodes": 0,
+      "empty": true
+    }
+  ],
+  "signals": {
+    "status": "ok",
+    "outPath": "D:\\moniji\\dist\\miliastra-v003\\level-signals-43ccd06e92.ts",
+    "count": 0,
+    "changed": false
+  },
+  "expectedGraphFound": true,
+  "saveWritten": false
+}

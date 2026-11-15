@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["signals.gs.ts"],
+  "sourcesContent": ["import { defineSignal } from 'genshin-ts/runtime/core';\n// Must also exist in the editor signal manager; declaring this is not registration.\nexport const TeaCommand = defineSignal('XH_TeaCommand', [['command', 'int']]);\n"],
+  "mappings": "AAAA,SAAS,oBAAoB;AAEtB,MAAM,aAAa,aAAa,iBAAiB,CAAC,CAAC,WAAW,KAAK,CAAC,CAAC;",
+  "names": []
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/x-icon" href="/licensing/favicon.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+
+  <!-- 主题预置：首帧前按存储偏好设置 data-theme，消除暗色用户的白闪（4-4-5）。键名与 config theme.storageKeys.darkMode 保持一致。 -->
+  <script>
+    (function () {
+      try {
+        var mode = localStorage.getItem('ysugc_dark_mode')
+        var dark = mode === 'dark' || (mode !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        var theme = dark ? 'dark' : 'light'
+        var root = document.documentElement
+        root.dataset.theme = theme
+        root.classList.toggle('dark', dark)
+        root.style.colorScheme = theme
+      } catch (error) { /* 无 localStorage 时按亮色渲染 */ }
+    })()
+  </script>
+
+
+
+  <!-- 配置预载：main.tsx 串行 await loadConfig()，预载让请求与 JS 下载并行（4-4-3）。 -->
+  <link rel="preload" href="/licensing/config.json" as="fetch" crossorigin="anonymous" />
+
+  <!-- SEO Meta Tags -->
+  <title>渊星助手 - 千星奇域工具</title>
+  <meta name="description"
+    content="千星奇域相关的文件解析、资产转换、评论采集与数据查看工具。" />
+  <meta name="keywords" content="千星奇域,渊星助手,GIL 解析,图像转 GIL,GIA 资产,评论采集,用户查询,奇域数据" />
+  <meta name="author" content="星渊清梦" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="渊星助手 - 千星奇域工具" />
+  <meta property="og:description" content="千星奇域相关的文件解析、资产转换、评论采集与数据查看工具。" />
+  <meta property="og:site_name" content="渊星助手" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:url" content="/" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="渊星助手 - 千星奇域工具" />
+  <meta name="twitter:description" content="千星奇域相关的文件解析、资产转换、评论采集与数据查看工具。" />
+
+  <!-- Additional Meta：theme-color 与 tokens.css 的 --color-background 亮暗双值同步 -->
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f7" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101319" />
+  <meta name="application-name" content="渊星助手" />
+  <link rel="canonical" href="/" />
+  <script>
+    (function () {
+      var choice; try { choice = localStorage.getItem('yuanxing.locale') } catch (_) {}
+      var languages = navigator.languages || [navigator.language]
+      var matched = languages.find(function (language) { return /^(zh|en)(-|$)/i.test(language) }) || 'en'
+      var locale = choice === 'zh-CN' || choice === 'en' ? choice : /^zh(-|$)/i.test(matched) ? 'zh-CN' : 'en'
+      document.documentElement.lang = locale
+      if (locale === 'en') {
+        document.title = 'Yuanxing — Miliastra Wonderland tools'
+        var description = 'File parsing, asset conversion, comment collection and data analysis tools for Miliastra Wonderland.'
+        var values = { description: description, keywords: 'Miliastra Wonderland,Yuanxing,GIL,GIA,creation tools', 'application-name': 'Yuanxing', 'og:title': document.title, 'og:description': description, 'og:site_name': 'Yuanxing', 'og:locale': 'en_US', 'twitter:title': document.title, 'twitter:description': description }
+        Object.keys(values).forEach(function (key) {
+          var element = document.querySelector('meta[name="' + key + '"],meta[property="' + key + '"]')
+          if (element) element.content = values[key]
+        })
+      }
+    })()
+  </script>
+  <script type="module" crossorigin src="/licensing/assets/index-DyKa58dX.js"></script>
+  <link rel="stylesheet" crossorigin href="/licensing/assets/index-DD_CHdcL.css">
+</head>
+
+<body>
+  <div id="root"></div>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a57488532fc55ea4',t:'MTc5NDE0MDQzNA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a57488532fc55ea4',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"3e7ec5cbbd4744f5ab2f79b27a1ef193","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+
+</html>

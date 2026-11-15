@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>雪皇的后厨 · 下班以后</title><link rel="stylesheet" href="/style.css"><script type="importmap">{"imports":{"three":"/vendor/build/three.module.js","three/addons/":"/vendor/examples/jsm/"}}</script></head><body>
+<canvas id="world" aria-label="饮品店与外滩三维场景"></canvas>
+<link rel="stylesheet" href="/depth.css">
+<header><span class="brand">雪皇的后厨<span class="edition">本地玩法小样</span></span><span id="status">正在打开门店…</span><button id="time-of-day" aria-label="切换景色时段">时段：晴昼</button><button id="menu" hidden>返回选择</button><button id="pause" hidden>暂停</button><button id="help">操作</button></header>
+<main id="panel"></main><div id="toast" role="status"></div><div id="directions"></div>
+<footer>下班以后，时间属于你。<a href="/credits.txt" target="_blank">素材署名</a></footer>
+<div id="reticle" aria-hidden="true">·</div>
+<dialog id="instructions"><h2>杯子跟着工序走</h2><p>WASD 行走，拖动画面环顾，方向键也可转头。视角不会随步骤跳转。携带时杯子在画面右下方；压缩、加料、萃取和封杯时放到台面或机器中。</p><p>中央提示下一工位的方向和距离。靠近后按 E 或点设备操作一次；连按工序每次输入推进一下。按 F 放下或取回杯子。设备运行时不能拿走，换工位前先取回。下方卡片可换当前杯，Esc 或右上按钮暂停。</p><p>先用无催单的单杯练习熟悉流程。下班后可以散步看江景，观景没有任务和倒计时。本地小样尚未在千星内验收。</p><form method="dialog"><button>知道了</button></form></dialog>
+<script type="module" src="/app.js"></script></body></html>

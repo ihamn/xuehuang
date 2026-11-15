@@ -1,0 +1,1018 @@
+{
+  "schema": "starscene/1",
+  "name": "雪皇门店·尺寸校准v001",
+  "nodes": [
+    {
+      "id": "cal_1",
+      "assetId": "10009001",
+      "name": "地面",
+      "position": [
+        0.0,
+        0.065,
+        -1.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        5.8,
+        0.19,
+        9.8
+      ],
+      "color": "#c9d0cc",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_2",
+      "assetId": "10009001",
+      "name": "侧墙",
+      "position": [
+        -2.93,
+        1.7,
+        -1.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.14,
+        3.4,
+        9.9
+      ],
+      "color": "#e4dfcf",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_3",
+      "assetId": "10009001",
+      "name": "侧墙",
+      "position": [
+        2.93,
+        1.7,
+        -1.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.14,
+        3.4,
+        9.9
+      ],
+      "color": "#e4dfcf",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_4",
+      "assetId": "10009001",
+      "name": "后墙",
+      "position": [
+        0.0,
+        1.7,
+        -6.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        5.9,
+        3.4,
+        0.14
+      ],
+      "color": "#e4dfcf",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_5",
+      "assetId": "10009001",
+      "name": "制作台体",
+      "position": [
+        2.23,
+        0.64,
+        -2.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.8,
+        0.93,
+        4.5
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_6",
+      "assetId": "10009001",
+      "name": "制作台面",
+      "position": [
+        2.23,
+        1.09,
+        -2.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.86,
+        0.04,
+        4.5
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_7",
+      "assetId": "10009001",
+      "name": "朝街前台体",
+      "position": [
+        0.47,
+        0.68,
+        0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.14,
+        0.83,
+        0.76
+      ],
+      "color": "#c95550",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_8",
+      "assetId": "10009001",
+      "name": "朝街前台面",
+      "position": [
+        0.47,
+        1.13,
+        0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.24,
+        0.07,
+        0.86
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_9",
+      "assetId": "10009001",
+      "name": "延长筒架",
+      "position": [
+        2.23,
+        1.81,
+        -2.4
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.8,
+        0.035,
+        3.3
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_10",
+      "assetId": "10009001",
+      "name": "左侧储物台",
+      "position": [
+        -2.43,
+        0.57,
+        -1.4
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.72,
+        0.8,
+        0.91
+      ],
+      "color": "#a38969",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_11",
+      "assetId": "10009001",
+      "name": "左侧储物台面",
+      "position": [
+        -2.4,
+        1.0,
+        -1.4
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.83,
+        0.055,
+        0.94
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_12",
+      "assetId": "10009001",
+      "name": "左侧储物台",
+      "position": [
+        -2.43,
+        0.57,
+        -2.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.72,
+        0.8,
+        0.91
+      ],
+      "color": "#a38969",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_13",
+      "assetId": "10009001",
+      "name": "左侧储物台面",
+      "position": [
+        -2.4,
+        1.0,
+        -2.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.83,
+        0.055,
+        0.94
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_14",
+      "assetId": "10009001",
+      "name": "左侧储物台",
+      "position": [
+        -2.43,
+        0.57,
+        -3.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.72,
+        0.8,
+        0.91
+      ],
+      "color": "#a38969",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_15",
+      "assetId": "10009001",
+      "name": "左侧储物台面",
+      "position": [
+        -2.4,
+        1.0,
+        -3.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.83,
+        0.055,
+        0.94
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_16",
+      "assetId": "10009001",
+      "name": "左侧储物台",
+      "position": [
+        -2.43,
+        0.57,
+        -4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.72,
+        0.8,
+        0.91
+      ],
+      "color": "#a38969",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_17",
+      "assetId": "10009001",
+      "name": "左侧储物台面",
+      "position": [
+        -2.4,
+        1.0,
+        -4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.83,
+        0.055,
+        0.94
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_18",
+      "assetId": "10009001",
+      "name": "左侧储物台",
+      "position": [
+        -2.43,
+        0.57,
+        -5.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.72,
+        0.8,
+        0.91
+      ],
+      "color": "#a38969",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_19",
+      "assetId": "10009001",
+      "name": "左侧储物台面",
+      "position": [
+        -2.4,
+        1.0,
+        -5.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.83,
+        0.055,
+        0.94
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_20",
+      "assetId": "10009008",
+      "name": "红茶桶占位",
+      "position": [
+        2.28,
+        2.115,
+        -1.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.42,
+        0.5,
+        0.42
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_21",
+      "assetId": "10009008",
+      "name": "绿茶桶占位",
+      "position": [
+        2.28,
+        2.115,
+        -2.5
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.42,
+        0.5,
+        0.42
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_22",
+      "assetId": "10009008",
+      "name": "热水桶占位",
+      "position": [
+        2.28,
+        2.115,
+        -3.1
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.42,
+        0.5,
+        0.42
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_23",
+      "assetId": "10009008",
+      "name": "四季春桶占位",
+      "position": [
+        2.28,
+        2.115,
+        -3.7
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.42,
+        0.5,
+        0.42
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_24",
+      "assetId": "10009001",
+      "name": "封口机占位",
+      "position": [
+        0.15,
+        1.47,
+        0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.32,
+        0.61,
+        0.4
+      ],
+      "color": "#c95550",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_25",
+      "assetId": "10009001",
+      "name": "直饮水机占位",
+      "position": [
+        2.28,
+        2.08,
+        -1.1
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.34,
+        0.5,
+        0.38
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_26",
+      "assetId": "10009001",
+      "name": "冰淇淋机占位",
+      "position": [
+        1.75,
+        1.45,
+        -0.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.6,
+        0.68,
+        0.55
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_27",
+      "assetId": "10009001",
+      "name": "接取点·咖啡萃取机",
+      "position": [
+        2.07,
+        1.263,
+        -1.8
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "color": "#e5c176",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": false
+    },
+    {
+      "id": "cal_28",
+      "assetId": "10009001",
+      "name": "接取点·红茶桶",
+      "position": [
+        1.7799999999999998,
+        1.223,
+        -1.9000000000000001
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "color": "#e5c176",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": false
+    },
+    {
+      "id": "cal_29",
+      "assetId": "10009001",
+      "name": "接取点·绿茶桶",
+      "position": [
+        1.7799999999999998,
+        1.223,
+        -2.5
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "color": "#e5c176",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": false
+    },
+    {
+      "id": "cal_30",
+      "assetId": "10009001",
+      "name": "接取点·热水桶",
+      "position": [
+        1.7799999999999998,
+        1.223,
+        -3.1
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "color": "#e5c176",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": false
+    },
+    {
+      "id": "cal_31",
+      "assetId": "10009001",
+      "name": "接取点·直饮水机",
+      "position": [
+        2.0300000000000002,
+        1.9775,
+        -1.1
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "color": "#e5c176",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": false
+    },
+    {
+      "id": "cal_32",
+      "assetId": "10009001",
+      "name": "接取点·四季春茶桶",
+      "position": [
+        1.7799999999999996,
+        1.223,
+        -3.7
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "color": "#e5c176",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": false
+    },
+    {
+      "id": "cal_33",
+      "assetId": "10009001",
+      "name": "接取点·备料台",
+      "position": [
+        1.8699999999999999,
+        1.223,
+        -2.22
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "color": "#e5c176",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": false
+    },
+    {
+      "id": "cal_34",
+      "assetId": "10009001",
+      "name": "接取点·糖浆泵",
+      "position": [
+        2.04,
+        1.17,
+        -0.9700000000000002
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "color": "#e5c176",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": false
+    },
+    {
+      "id": "cal_35",
+      "assetId": "10009001",
+      "name": "接取点·封杯机 / 出餐",
+      "position": [
+        0.15000000000000036,
+        1.34,
+        0.07000000000000028
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "color": "#e5c176",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": false
+    },
+    {
+      "id": "cal_36",
+      "assetId": "10009001",
+      "name": "接取点·喷火冰淇淋机",
+      "position": [
+        1.7550000000000003,
+        1.41,
+        -0.22999999999999998
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "color": "#e5c176",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": false
+    },
+    {
+      "id": "cal_37",
+      "assetId": "10009001",
+      "name": "接取点·捣锤台",
+      "position": [
+        1.8699999999999999,
+        1.223,
+        -2.22
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "color": "#e5c176",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": false
+    },
+    {
+      "id": "cal_38",
+      "assetId": "10009001",
+      "name": "接取点·量取 / 加奶",
+      "position": [
+        1.0800000000000005,
+        1.273,
+        0.18000000000000016
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "color": "#e5c176",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": false
+    },
+    {
+      "id": "cal_39",
+      "assetId": "10009001",
+      "name": "接取点·出餐口",
+      "position": [
+        0.4500000000000004,
+        1.283,
+        0.029999999999999805
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "color": "#e5c176",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": false
+    },
+    {
+      "id": "cal_40",
+      "assetId": "10009001",
+      "name": "1米校验块",
+      "position": [
+        -1.5,
+        0.66,
+        -5.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "color": "#699ab2",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    }
+  ],
+  "definitions": {},
+  "settings": {
+    "snap": 1,
+    "rotateSnap": 15,
+    "groundHeight": 0.16
+  },
+  "design": null,
+  "notes": [
+    "Native primitives for dimensions only; not approved final art.",
+    "Right-handed preview coordinates; exporter mirrors X for native coordinates.",
+    "No Lua or interaction is embedded in this GIA."
+  ]
+}

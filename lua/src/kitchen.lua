@@ -308,6 +308,7 @@ function K.doStep(s, sl)
   if not nx then return end
   if (nx.done or 0) < (nx.kind == 'hold' and CFG.hold.sec or (nx.taps or 1)) then return end
   nx.ok = true
+  if s.recipeWait and cup.rec.steps[idx].waitSec then cup.waitLeft=cup.rec.steps[idx].waitSec end
   local allDone = true
   for _, st in ipairs(cup.steps) do if not st.ok then allDone = false end end
   if allDone then
@@ -484,6 +485,14 @@ function K.doWrong(s, cup, stationId)
   s.money = math.max(0, s.money - CFG.money.strikePenalty)
   s.score = math.max(0, s.score - CFG.score.mistake)
   return CFG.money.strikePenalty
+end
+
+-- Machine time is separate from customer patience, so practice can freeze only the latter.
+function K.tickMachines(s, dt)
+  if not s or s.settling then return end
+  for _,sl in ipairs(s.slips or {}) do
+    if sl.cup.waitLeft then sl.cup.waitLeft=math.max(0,sl.cup.waitLeft-dt) end
+  end
 end
 
 return K

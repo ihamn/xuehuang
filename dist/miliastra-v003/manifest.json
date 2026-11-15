@@ -1,0 +1,77 @@
+{
+  "build": "native-tea-v003",
+  "files": {
+    "01-shop-fixed-v003.gia": {
+      "bytes": 217871,
+      "sha256": "8b0126ae0024371cc7200536eb3429275af42fd3e2c042a7bf41f0529832e1da"
+    },
+    "02-tea-moving-v003.gia": {
+      "bytes": 13226,
+      "sha256": "c84791b6bbd82f632cb7bc822b9967c767e35ab09ce2b559a33c70ed3d7a74fe"
+    },
+    "03-tea-logic-UNBOUND.gia": {
+      "bytes": 50639,
+      "sha256": "34933676454fdd5bce7a2fb0f6756c95be5a010aa7fec43573e5d032d36c9c87"
+    },
+    "bindings.json": {
+      "bytes": 1280,
+      "sha256": "6927207db187ba2f81295d4e62c1d6266e0fad13ca5f7aea47d633b71d9145a7"
+    },
+    "cup-chute-negative-reciprocal.jpg": {
+      "bytes": 73065,
+      "sha256": "7e21670f129160b04b2fbe1b1814c1f54cc5c2b960d2424f41db88351eb1262c"
+    },
+    "cup-chute.jpg": {
+      "bytes": 71490,
+      "sha256": "1759eed71e582dc90fd2f05466cbf0483ba3a78396523fc279d5d9e748d998d3"
+    },
+    "fixed.starscene.json": {
+      "bytes": 162106,
+      "sha256": "b1606138035519cbd114b81d2063cfda72ef10fb232662c2d74c51d14e26514a"
+    },
+    "integration-status.json": {
+      "bytes": 655,
+      "sha256": "6ba9c80775cb493991bd90f4299c095bb39697fc7e58cca2c154718d1a353840"
+    },
+    "level-preflight.json": {
+      "bytes": 371,
+      "sha256": "082fea4b5bb90cc1fe3b5f3d258ebd2d81352b4b1bd38de4d716c6819c427797"
+    },
+    "level-signals-e5d394e4fc.ts": {
+      "bytes": 109,
+      "sha256": "715ba62f740142152e1f0645231c55798f10e0e5498423376eaa166fa79a10ad"
+    },
+    "moving.starscene.json": {
+      "bytes": 25720,
+      "sha256": "9fa6d0102707a33ab03f4b44bd37b641d62f35b3b466747eae6336209b0baf43"
+    },
+    "native-validation.json": {
+      "bytes": 254448,
+      "sha256": "5cdc50514e18c4608fec1aa4c54f25d733fd2a4e51626cc912b7c4451f155ea6"
+    },
+    "README.md": {
+      "bytes": 1857,
+      "sha256": "018ec4a4e609f7472412dff8ee1f078d874c030b5cf0a011909f191e5eaf2f8b"
+    },
+    "tea-client.lua": {
+      "bytes": 3205,
+      "sha256": "ac0e544075e19648eed898be434d3cf99fe598e2f9ea118632074b51c460ed19"
+    },
+    "tea-filled.jpg": {
+      "bytes": 65126,
+      "sha256": "2ab1b89df3e2d398ba2e68e6816598f7d534b36713de29c9b3469a3f9d5fe070"
+    },
+    "tea-held.jpg": {
+      "bytes": 64846,
+      "sha256": "0ee604d7de47fc7135b5310b12301392cc1cb4558e8430445c8a916e16e4a55f"
+    },
+    "tea-logic.ir.json": {
+      "bytes": 98488,
+      "sha256": "50a49deaf436e8cf7d8471719805a3fbb397364084f05cb9ae97bf59c4d2c18d"
+    },
+    "tea-pouring.jpg": {
+      "bytes": 63832,
+      "sha256": "b3f259ff7f3f2bc772800223a04722bae8c0372dc370748b2c67fbcc745ea7aa"
+    }
+  }
+}

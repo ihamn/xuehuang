@@ -1,0 +1,324 @@
+{
+  "reopened": true,
+  "objects": 2507,
+  "route_ground_samples": [
+    {
+      "x": 0,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.030"
+    },
+    {
+      "x": 5,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 10,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.035"
+    },
+    {
+      "x": 15,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 20,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.040"
+    },
+    {
+      "x": 25,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 30,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.045"
+    },
+    {
+      "x": 35,
+      "z": 0.12999390065670013,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 40,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.050"
+    },
+    {
+      "x": 45,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 50,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.055"
+    },
+    {
+      "x": 55,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 60,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.060"
+    },
+    {
+      "x": 65,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 70,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.065"
+    },
+    {
+      "x": 75,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 80,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.070"
+    },
+    {
+      "x": 85,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 90,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.075"
+    },
+    {
+      "x": 95,
+      "z": 0.12999390065670013,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 100,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.080"
+    },
+    {
+      "x": 105,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 110,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.085"
+    },
+    {
+      "x": 115,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 120,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.090"
+    },
+    {
+      "x": 125,
+      "z": 0.19998931884765625,
+      "object": "CITY_Shanghai-07_-13_7"
+    },
+    {
+      "x": 130,
+      "z": 0.199981689453125,
+      "object": "CITY_Shanghai-07_-13_7"
+    },
+    {
+      "x": 135,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 140,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.100"
+    },
+    {
+      "x": 145,
+      "z": 0.12999390065670013,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 150,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.105"
+    },
+    {
+      "x": 155,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 160,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.110"
+    },
+    {
+      "x": 165,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 170,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.115"
+    },
+    {
+      "x": 175,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 180,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.120"
+    },
+    {
+      "x": 185,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 190,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.125"
+    },
+    {
+      "x": 195,
+      "z": 0.12999390065670013,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 200,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.130"
+    },
+    {
+      "x": 205,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 210,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.135"
+    },
+    {
+      "x": 215,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 220,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.140"
+    },
+    {
+      "x": 225,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 230,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.145"
+    },
+    {
+      "x": 235,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 240,
+      "z": 0.13900543749332428,
+      "object": "Paving transverse seam.150"
+    },
+    {
+      "x": 245,
+      "z": 0.13000153005123138,
+      "object": "Replacement street paving"
+    },
+    {
+      "x": 250,
+      "z": 0.1399993896484375,
+      "object": "Walk arrival pavement"
+    },
+    {
+      "x": 255,
+      "z": 0.1399993896484375,
+      "object": "Walk arrival pavement"
+    },
+    {
+      "x": 260,
+      "z": 0.1399993896484375,
+      "object": "Walk arrival pavement"
+    },
+    {
+      "x": 265,
+      "z": 0.1399993896484375,
+      "object": "Walk arrival pavement"
+    },
+    {
+      "x": 270,
+      "z": 0.1399993896484375,
+      "object": "Walk arrival pavement"
+    },
+    {
+      "x": 275,
+      "z": 0.1399993896484375,
+      "object": "Walk arrival pavement"
+    },
+    {
+      "x": 280,
+      "z": 0.1399993896484375,
+      "object": "Walk arrival pavement"
+    },
+    {
+      "x": 285,
+      "z": 0.1399993896484375,
+      "object": "Walk arrival pavement"
+    },
+    {
+      "x": 290,
+      "z": 0.1399993896484375,
+      "object": "Walk arrival pavement"
+    },
+    {
+      "x": 295,
+      "z": 0.1399993896484375,
+      "object": "Walk arrival pavement"
+    },
+    {
+      "x": 300,
+      "z": 0.17499999701976776,
+      "object": "Observation terrace"
+    },
+    {
+      "x": 305,
+      "z": 0.17499999701976776,
+      "object": "Observation terrace"
+    }
+  ],
+  "route_obstacles": [],
+  "has_counter": true,
+  "cameras": [
+    "CAM_walk_shop",
+    "CAM_walk_street",
+    "CAM_walk_river"
+  ],
+  "game_validation": false
+}

@@ -1,0 +1,16 @@
+雪皇的后厨 · 下班以后（本地可玩小样）
+
+City- Shanghai-Sandboxie — Michael Zhang (@beyond.zht)
+https://sketchfab.com/3d-models/city-shanghai-sandboxie-3eab4438b9b34ceeaa35367429732970
+Creative Commons Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+修改：分区、街道插入、地标尺度与位置校正、材质替换、东方明珠球体重建，另见 blender/SHANGHAI_WALK_V004.md。
+原模型作者与本项目无关联；无背书含义。
+
+Three.js 0.187.0 — MIT, Copyright © 2010-2026 three.js authors.
+完整许可：/vendor/LICENSE
+Fengari 0.1.5 — MIT, Copyright © 2017-2019 Benoit Giannangeli, 2017-2025 Daurnimator, 1994-2017 Lua.org, PUC-Rio.
+完整许可见 node_modules/fengari/LICENSE。
+
+参考照片仅用于研究，未作为游戏贴图发布。
+本地 GLB 载入效果不代表已能将外部模型导入千星奇域。

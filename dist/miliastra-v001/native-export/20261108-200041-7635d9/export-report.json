@@ -1,0 +1,1100 @@
+{
+  "tool": "XingGou",
+  "version": "0.4.0",
+  "exportMode": "static_entities",
+  "sceneName": "雪皇门店·尺寸校准v001",
+  "createdAt": "2026-11-08T12:00:41.479844+00:00",
+  "visibleObjects": 35,
+  "expandedComponents": 35,
+  "staticEntities": 35,
+  "dynamicEntities": 0,
+  "decorationComponents": 0,
+  "checks": {
+    "fileStructure": "passed",
+    "independentDecoder": true,
+    "nativeIdDomains": "passed",
+    "parentChildLinks": "passed",
+    "worldTransforms": "passed",
+    "expectedCoordinateSpace": "editor",
+    "coordinateConversion": "passed",
+    "nativeTemplateReferences": "passed",
+    "staticAndInitialCreation": "passed",
+    "collisionAndColor": "passed",
+    "rangeDefaults": "passed",
+    "maxTransformError": 3.8146972691777137e-07,
+    "parents": 0,
+    "components": 35,
+    "entities": 35,
+    "staticEntities": 35,
+    "decorationCount": 0,
+    "decorations": 0,
+    "nativeEditorValidation": "pending",
+    "measuredLoadReduction": "pending",
+    "records": [
+      {
+        "index": 1,
+        "entityId": 1078201356,
+        "templateId": 10009001,
+        "name": "静V001·地面",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 13226188,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -0.0,
+          0.06499999761581421,
+          -1.9500000476837158
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          5.800000190734863,
+          0.1899999976158142,
+          9.800000190734863
+        ]
+      },
+      {
+        "index": 2,
+        "entityId": 1078201357,
+        "templateId": 10009001,
+        "name": "静V001·侧墙",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 14999503,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          2.930000066757202,
+          1.7000000476837158,
+          -1.9500000476837158
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.14000000059604645,
+          3.4000000953674316,
+          9.899999618530273
+        ]
+      },
+      {
+        "index": 3,
+        "entityId": 1078201358,
+        "templateId": 10009001,
+        "name": "静V001·侧墙",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 14999503,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -2.930000066757202,
+          1.7000000476837158,
+          -1.9500000476837158
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.14000000059604645,
+          3.4000000953674316,
+          9.899999618530273
+        ]
+      },
+      {
+        "index": 4,
+        "entityId": 1078201359,
+        "templateId": 10009001,
+        "name": "静V001·后墙",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 14999503,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -0.0,
+          1.7000000476837158,
+          -6.900000095367432
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          5.900000095367432,
+          3.4000000953674316,
+          0.14000000059604645
+        ]
+      },
+      {
+        "index": 5,
+        "entityId": 1078201360,
+        "templateId": 10009001,
+        "name": "静V001·制作台体",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 9545647,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -2.2300000190734863,
+          0.6399999856948853,
+          -2.450000047683716
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.800000011920929,
+          0.9300000071525574,
+          4.5
+        ]
+      },
+      {
+        "index": 6,
+        "entityId": 1078201361,
+        "templateId": 10009001,
+        "name": "静V001·制作台面",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 9545647,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -2.2300000190734863,
+          1.090000033378601,
+          -2.450000047683716
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.8600000143051147,
+          0.03999999910593033,
+          4.5
+        ]
+      },
+      {
+        "index": 7,
+        "entityId": 1078201362,
+        "templateId": 10009001,
+        "name": "静V001·朝街前台体",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 13194576,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -0.4699999988079071,
+          0.6800000071525574,
+          0.2800000011920929
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          2.140000104904175,
+          0.8299999833106995,
+          0.7599999904632568
+        ]
+      },
+      {
+        "index": 8,
+        "entityId": 1078201363,
+        "templateId": 10009001,
+        "name": "静V001·朝街前台面",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 9545647,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -0.4699999988079071,
+          1.1299999952316284,
+          0.2800000011920929
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          2.240000009536743,
+          0.07000000029802322,
+          0.8600000143051147
+        ]
+      },
+      {
+        "index": 9,
+        "entityId": 1078201364,
+        "templateId": 10009001,
+        "name": "静V001·延长筒架",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 9545647,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -2.2300000190734863,
+          1.809999942779541,
+          -2.4000000953674316
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.800000011920929,
+          0.03500000014901161,
+          3.299999952316284
+        ]
+      },
+      {
+        "index": 10,
+        "entityId": 1078201365,
+        "templateId": 10009001,
+        "name": "静V001·左侧储物台",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 10717545,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          2.430000066757202,
+          0.6399999856948853,
+          -1.399999976158142
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.7200000286102295,
+          0.9100000262260437,
+          0.9100000262260437
+        ]
+      },
+      {
+        "index": 11,
+        "entityId": 1078201366,
+        "templateId": 10009001,
+        "name": "静V001·左侧储物台",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 10717545,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          2.430000066757202,
+          0.6399999856948853,
+          -2.3499999046325684
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.7200000286102295,
+          0.9100000262260437,
+          0.9100000262260437
+        ]
+      },
+      {
+        "index": 12,
+        "entityId": 1078201367,
+        "templateId": 10009001,
+        "name": "静V001·左侧储物台",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 10717545,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          2.430000066757202,
+          0.6399999856948853,
+          -3.299999952316284
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.7200000286102295,
+          0.9100000262260437,
+          0.9100000262260437
+        ]
+      },
+      {
+        "index": 13,
+        "entityId": 1078201368,
+        "templateId": 10009001,
+        "name": "静V001·左侧储物台",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 10717545,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          2.430000066757202,
+          0.6399999856948853,
+          -4.25
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.7200000286102295,
+          0.9100000262260437,
+          0.9100000262260437
+        ]
+      },
+      {
+        "index": 14,
+        "entityId": 1078201369,
+        "templateId": 10009001,
+        "name": "静V001·左侧储物台",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 10717545,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          2.430000066757202,
+          0.6399999856948853,
+          -5.199999809265137
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.7200000286102295,
+          0.9100000262260437,
+          0.9100000262260437
+        ]
+      },
+      {
+        "index": 15,
+        "entityId": 1078201370,
+        "templateId": 10009008,
+        "name": "静V001·红茶桶占位",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 9545647,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -2.2799999713897705,
+          2.115000009536743,
+          -1.899999976158142
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.41999998688697815,
+          0.5,
+          0.41999998688697815
+        ]
+      },
+      {
+        "index": 16,
+        "entityId": 1078201371,
+        "templateId": 10009008,
+        "name": "静V001·绿茶桶占位",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 9545647,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -2.2799999713897705,
+          2.115000009536743,
+          -2.5
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.41999998688697815,
+          0.5,
+          0.41999998688697815
+        ]
+      },
+      {
+        "index": 17,
+        "entityId": 1078201372,
+        "templateId": 10009008,
+        "name": "静V001·热水桶占位",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 9545647,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -2.2799999713897705,
+          2.115000009536743,
+          -3.0999999046325684
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.41999998688697815,
+          0.5,
+          0.41999998688697815
+        ]
+      },
+      {
+        "index": 18,
+        "entityId": 1078201373,
+        "templateId": 10009008,
+        "name": "静V001·四季春桶占位",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 9545647,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -2.2799999713897705,
+          2.115000009536743,
+          -3.700000047683716
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.41999998688697815,
+          0.5,
+          0.41999998688697815
+        ]
+      },
+      {
+        "index": 19,
+        "entityId": 1078201374,
+        "templateId": 10009001,
+        "name": "静V001·封口机占位",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 13194576,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -0.15000000596046448,
+          1.4700000286102295,
+          0.2800000011920929
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.3199999928474426,
+          0.6100000143051147,
+          0.4000000059604645
+        ]
+      },
+      {
+        "index": 20,
+        "entityId": 1078201375,
+        "templateId": 10009001,
+        "name": "静V001·直饮水机占位",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 9545647,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -2.2799999713897705,
+          2.0799999237060547,
+          -1.100000023841858
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.3400000035762787,
+          0.5,
+          0.3799999952316284
+        ]
+      },
+      {
+        "index": 21,
+        "entityId": 1078201376,
+        "templateId": 10009001,
+        "name": "静V001·冰淇淋机占位",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 9545647,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -1.75,
+          1.4500000476837158,
+          -0.25
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.6000000238418579,
+          0.6800000071525574,
+          0.550000011920929
+        ]
+      },
+      {
+        "index": 22,
+        "entityId": 1078201377,
+        "templateId": 10009001,
+        "name": "静V001·接取点·咖啡萃取机",
+        "static": true,
+        "initialCreation": true,
+        "collision": false,
+        "climb": false,
+        "customColor": true,
+        "color": 15057270,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -2.069999933242798,
+          1.2630000114440918,
+          -1.7999999523162842
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ]
+      },
+      {
+        "index": 23,
+        "entityId": 1078201378,
+        "templateId": 10009001,
+        "name": "静V001·接取点·红茶桶",
+        "static": true,
+        "initialCreation": true,
+        "collision": false,
+        "climb": false,
+        "customColor": true,
+        "color": 15057270,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -1.7799999713897705,
+          1.2230000495910645,
+          -1.899999976158142
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ]
+      },
+      {
+        "index": 24,
+        "entityId": 1078201379,
+        "templateId": 10009001,
+        "name": "静V001·接取点·绿茶桶",
+        "static": true,
+        "initialCreation": true,
+        "collision": false,
+        "climb": false,
+        "customColor": true,
+        "color": 15057270,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -1.7799999713897705,
+          1.2230000495910645,
+          -2.5
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ]
+      },
+      {
+        "index": 25,
+        "entityId": 1078201380,
+        "templateId": 10009001,
+        "name": "静V001·接取点·热水桶",
+        "static": true,
+        "initialCreation": true,
+        "collision": false,
+        "climb": false,
+        "customColor": true,
+        "color": 15057270,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -1.7799999713897705,
+          1.2230000495910645,
+          -3.0999999046325684
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ]
+      },
+      {
+        "index": 26,
+        "entityId": 1078201381,
+        "templateId": 10009001,
+        "name": "静V001·接取点·直饮水机",
+        "static": true,
+        "initialCreation": true,
+        "collision": false,
+        "climb": false,
+        "customColor": true,
+        "color": 15057270,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -2.0299999713897705,
+          1.9774999618530273,
+          -1.100000023841858
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ]
+      },
+      {
+        "index": 27,
+        "entityId": 1078201382,
+        "templateId": 10009001,
+        "name": "静V001·接取点·四季春茶桶",
+        "static": true,
+        "initialCreation": true,
+        "collision": false,
+        "climb": false,
+        "customColor": true,
+        "color": 15057270,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -1.7799999713897705,
+          1.2230000495910645,
+          -3.700000047683716
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ]
+      },
+      {
+        "index": 28,
+        "entityId": 1078201383,
+        "templateId": 10009001,
+        "name": "静V001·接取点·备料台",
+        "static": true,
+        "initialCreation": true,
+        "collision": false,
+        "climb": false,
+        "customColor": true,
+        "color": 15057270,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -1.8700000047683716,
+          1.2230000495910645,
+          -2.2200000286102295
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ]
+      },
+      {
+        "index": 29,
+        "entityId": 1078201384,
+        "templateId": 10009001,
+        "name": "静V001·接取点·糖浆泵",
+        "static": true,
+        "initialCreation": true,
+        "collision": false,
+        "climb": false,
+        "customColor": true,
+        "color": 15057270,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -2.0399999618530273,
+          1.1699999570846558,
+          -0.9700000286102295
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ]
+      },
+      {
+        "index": 30,
+        "entityId": 1078201385,
+        "templateId": 10009001,
+        "name": "静V001·接取点·封杯机 / 出餐",
+        "static": true,
+        "initialCreation": true,
+        "collision": false,
+        "climb": false,
+        "customColor": true,
+        "color": 15057270,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -0.15000000596046448,
+          1.340000033378601,
+          0.07000000029802322
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ]
+      },
+      {
+        "index": 31,
+        "entityId": 1078201386,
+        "templateId": 10009001,
+        "name": "静V001·接取点·喷火冰淇淋机",
+        "static": true,
+        "initialCreation": true,
+        "collision": false,
+        "climb": false,
+        "customColor": true,
+        "color": 15057270,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -1.7549999952316284,
+          1.409999966621399,
+          -0.23000000417232513
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ]
+      },
+      {
+        "index": 32,
+        "entityId": 1078201387,
+        "templateId": 10009001,
+        "name": "静V001·接取点·捣锤台",
+        "static": true,
+        "initialCreation": true,
+        "collision": false,
+        "climb": false,
+        "customColor": true,
+        "color": 15057270,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -1.8700000047683716,
+          1.2230000495910645,
+          -2.2200000286102295
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ]
+      },
+      {
+        "index": 33,
+        "entityId": 1078201388,
+        "templateId": 10009001,
+        "name": "静V001·接取点·量取 / 加奶",
+        "static": true,
+        "initialCreation": true,
+        "collision": false,
+        "climb": false,
+        "customColor": true,
+        "color": 15057270,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -1.0800000429153442,
+          1.2730000019073486,
+          0.18000000715255737
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ]
+      },
+      {
+        "index": 34,
+        "entityId": 1078201389,
+        "templateId": 10009001,
+        "name": "静V001·接取点·出餐口",
+        "static": true,
+        "initialCreation": true,
+        "collision": false,
+        "climb": false,
+        "customColor": true,
+        "color": 15057270,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          -0.44999998807907104,
+          1.2829999923706055,
+          0.029999999329447746
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          0.07000000029802322,
+          0.07000000029802322,
+          0.07000000029802322
+        ]
+      },
+      {
+        "index": 35,
+        "entityId": 1078201390,
+        "templateId": 10009001,
+        "name": "静V001·1米校验块",
+        "static": true,
+        "initialCreation": true,
+        "collision": true,
+        "climb": false,
+        "customColor": true,
+        "color": 6920882,
+        "opacity": 100.0,
+        "outOfRangeRun": false,
+        "outOfRangeDisplay": 0,
+        "position": [
+          1.5,
+          0.6600000262260437,
+          -5.599999904632568
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ]
+  },
+  "userBindings": [],
+  "sha256": "d85c6a3981241f7ed56aefc4d655d93cc75c7e0101a933fc84e755eb68d21892",
+  "groups": [],
+  "coordinates": {
+    "editor": "Y_UP_RIGHT_HANDED",
+    "gia": "Y_UP_LEFT_HANDED",
+    "mapping": "position=(-x,y,z); rotation=(rx,-ry,-rz)"
+  },
+  "notes": [
+    "固定布景默认导出为独立静态单位，无动态父级和缩放补偿",
+    "保持各物件世界位置、旋转、缩放和碰撞设置",
+    "原生模板引用不上传外部网格",
+    "原生导入、批量放置与实际负载尚待复验"
+  ]
+}

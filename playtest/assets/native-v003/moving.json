@@ -1,0 +1,1313 @@
+{
+  "schema": "starscene/1",
+  "name": "接茶活动件v003",
+  "nodes": [
+    {
+      "id": "tea_1",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.179367223004671,
+        1.5273414985978115,
+        -2.2
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        34.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_2",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.139105333954777,
+        1.5870322038217746,
+        -2.2
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        34.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_3",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.190551081074086,
+        1.5107607471467108,
+        -2.2
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        34.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_4",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.1765274202631844,
+        1.5254260274625264,
+        -2.1827792455435713
+      ],
+      "rotation": [
+        0.0,
+        -22.5,
+        34.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_5",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.1362655312132905,
+        1.5851167326864894,
+        -2.1827792455435713
+      ],
+      "rotation": [
+        0.0,
+        -22.5,
+        34.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_6",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.1877112783325994,
+        1.5088452760114255,
+        -2.1827792455435713
+      ],
+      "rotation": [
+        0.0,
+        -22.5,
+        34.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_7",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.168440346263239,
+        1.5199712271732282,
+        -2.1681801948466055
+      ],
+      "rotation": [
+        0.0,
+        -45.00000000000001,
+        34.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_8",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.128178457213345,
+        1.5796619323971912,
+        -2.1681801948466055
+      ],
+      "rotation": [
+        0.0,
+        -45.00000000000001,
+        34.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_9",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.179624204332654,
+        1.5033904757221275,
+        -2.1681801948466055
+      ],
+      "rotation": [
+        0.0,
+        -45.00000000000001,
+        34.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_10",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.1563371847118185,
+        1.5118075416260752,
+        -2.158425421036992
+      ],
+      "rotation": [
+        0.0,
+        -67.5,
+        34.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_11",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.1160752956619246,
+        1.5714982468500382,
+        -2.158425421036992
+      ],
+      "rotation": [
+        0.0,
+        -67.5,
+        34.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_12",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.1675210427812335,
+        1.4952267901749745,
+        -2.158425421036992
+      ],
+      "rotation": [
+        0.0,
+        -67.5,
+        34.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_13",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.142060532239694,
+        1.502177817941628,
+        -2.1550000000000002
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        34.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_14",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.1017986431898006,
+        1.561868523165591,
+        -2.1550000000000002
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        34.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_15",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.153244390309109,
+        1.4855970664905271,
+        -2.1550000000000002
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        34.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_16",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.12778387976757,
+        1.4925480942571807,
+        -2.158425421036992
+      ],
+      "rotation": [
+        180.0,
+        -67.5,
+        -146.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_17",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.087521990717676,
+        1.5522387994811437,
+        -2.158425421036992
+      ],
+      "rotation": [
+        180.0,
+        -67.5,
+        -146.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_18",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.138967737836985,
+        1.47596734280608,
+        -2.158425421036992
+      ],
+      "rotation": [
+        180.0,
+        -67.5,
+        -146.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_19",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.1156807182161494,
+        1.4843844087100277,
+        -2.1681801948466055
+      ],
+      "rotation": [
+        180.0,
+        -45.00000000000001,
+        -146.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_20",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.0754188291662556,
+        1.544075113933991,
+        -2.1681801948466055
+      ],
+      "rotation": [
+        180.0,
+        -45.00000000000001,
+        -146.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_21",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.1268645762855645,
+        1.467803657258927,
+        -2.1681801948466055
+      ],
+      "rotation": [
+        180.0,
+        -45.00000000000001,
+        -146.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_22",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.107593644216204,
+        1.4789296084207297,
+        -2.1827792455435713
+      ],
+      "rotation": [
+        180.0,
+        -22.50000000000001,
+        -146.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_23",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.06733175516631,
+        1.5386203136446928,
+        -2.1827792455435713
+      ],
+      "rotation": [
+        180.0,
+        -22.50000000000001,
+        -146.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_24",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.118777502285619,
+        1.462348856969629,
+        -2.1827792455435713
+      ],
+      "rotation": [
+        180.0,
+        -22.50000000000001,
+        -146.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_25",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.1047538414747176,
+        1.4770141372854444,
+        -2.2
+      ],
+      "rotation": [
+        180.0,
+        -7.016709298534876e-15,
+        -146.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_26",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.0644919524248238,
+        1.5367048425094074,
+        -2.2
+      ],
+      "rotation": [
+        180.0,
+        -7.016709298534876e-15,
+        -146.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_27",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.115937699544132,
+        1.4604333858343437,
+        -2.2
+      ],
+      "rotation": [
+        180.0,
+        -7.016709298534876e-15,
+        -146.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_28",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.107593644216204,
+        1.4789296084207297,
+        -2.217220754456429
+      ],
+      "rotation": [
+        180.0,
+        22.499999999999993,
+        -146.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_29",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.06733175516631,
+        1.5386203136446928,
+        -2.217220754456429
+      ],
+      "rotation": [
+        180.0,
+        22.499999999999993,
+        -146.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_30",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.118777502285619,
+        1.462348856969629,
+        -2.217220754456429
+      ],
+      "rotation": [
+        180.0,
+        22.499999999999993,
+        -146.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_31",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.1156807182161494,
+        1.4843844087100277,
+        -2.231819805153395
+      ],
+      "rotation": [
+        180.0,
+        44.99999999999999,
+        -146.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_32",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.0754188291662556,
+        1.544075113933991,
+        -2.231819805153395
+      ],
+      "rotation": [
+        180.0,
+        44.99999999999999,
+        -146.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_33",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.1268645762855645,
+        1.467803657258927,
+        -2.231819805153395
+      ],
+      "rotation": [
+        180.0,
+        44.99999999999999,
+        -146.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_34",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.12778387976757,
+        1.4925480942571807,
+        -2.241574578963008
+      ],
+      "rotation": [
+        180.0,
+        67.50000000000001,
+        -146.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_35",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.087521990717676,
+        1.5522387994811437,
+        -2.241574578963008
+      ],
+      "rotation": [
+        180.0,
+        67.50000000000001,
+        -146.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_36",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.138967737836985,
+        1.47596734280608,
+        -2.241574578963008
+      ],
+      "rotation": [
+        180.0,
+        67.50000000000001,
+        -146.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_37",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.142060532239694,
+        1.502177817941628,
+        -2.245
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        34.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_38",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.1017986431898006,
+        1.561868523165591,
+        -2.245
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        34.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_39",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.153244390309109,
+        1.4855970664905271,
+        -2.245
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        34.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_40",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.1563371847118185,
+        1.5118075416260752,
+        -2.241574578963008
+      ],
+      "rotation": [
+        0.0,
+        67.49999999999999,
+        34.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_41",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.1160752956619246,
+        1.5714982468500382,
+        -2.241574578963008
+      ],
+      "rotation": [
+        0.0,
+        67.49999999999999,
+        34.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_42",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.1675210427812335,
+        1.4952267901749745,
+        -2.241574578963008
+      ],
+      "rotation": [
+        0.0,
+        67.49999999999999,
+        34.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_43",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.168440346263239,
+        1.5199712271732282,
+        -2.231819805153395
+      ],
+      "rotation": [
+        0.0,
+        45.000000000000014,
+        34.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_44",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.128178457213345,
+        1.5796619323971912,
+        -2.231819805153395
+      ],
+      "rotation": [
+        0.0,
+        45.000000000000014,
+        34.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_45",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.179624204332654,
+        1.5033904757221275,
+        -2.231819805153395
+      ],
+      "rotation": [
+        0.0,
+        45.000000000000014,
+        34.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_46",
+      "name": "杯壁",
+      "assetId": "10009001",
+      "position": [
+        2.1765274202631844,
+        1.5254260274625264,
+        -2.217220754456429
+      ],
+      "rotation": [
+        0.0,
+        22.499999999999986,
+        34.0
+      ],
+      "scale": [
+        0.004,
+        0.142,
+        0.019
+      ],
+      "color": "#ece5d2",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_47",
+      "name": "杯口",
+      "assetId": "10009001",
+      "position": [
+        2.1362655312132905,
+        1.5851167326864894,
+        -2.217220754456429
+      ],
+      "rotation": [
+        0.0,
+        22.499999999999986,
+        34.0
+      ],
+      "scale": [
+        0.006,
+        0.007,
+        0.02
+      ],
+      "color": "#f5efdc",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_48",
+      "name": "杯身色带",
+      "assetId": "10009001",
+      "position": [
+        2.1877112783325994,
+        1.5088452760114255,
+        -2.217220754456429
+      ],
+      "rotation": [
+        0.0,
+        22.499999999999986,
+        34.0
+      ],
+      "scale": [
+        0.0045,
+        0.022,
+        0.0195
+      ],
+      "color": "#c36a60",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_49",
+      "name": "杯底",
+      "assetId": "10009008",
+      "position": [
+        2.1812040354826463,
+        1.4441451878627751,
+        -2.2
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        34.0
+      ],
+      "scale": [
+        0.091,
+        0.01,
+        0.091
+      ],
+      "color": "#e2d8c0",
+      "visible": true,
+      "locked": false,
+      "layer": "cup",
+      "collision": false
+    },
+    {
+      "id": "tea_50",
+      "name": "茶液面",
+      "assetId": "10009008",
+      "position": [
+        2.175612106447939,
+        1.4524355635883255,
+        -2.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        34.0
+      ],
+      "scale": [
+        0.082,
+        0.003,
+        0.082
+      ],
+      "color": "#a9aa58",
+      "visible": true,
+      "locked": false,
+      "layer": "liquid",
+      "collision": false
+    },
+    {
+      "id": "tea_51",
+      "name": "绿茶水流",
+      "assetId": "10009008",
+      "position": [
+        1.965,
+        1.614,
+        -2.5
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.006,
+        0.642,
+        0.006
+      ],
+      "color": "#acb872",
+      "visible": true,
+      "locked": false,
+      "layer": "stream",
+      "collision": false
+    },
+    {
+      "id": "tea_lever",
+      "assetId": "10009001",
+      "name": "绿茶桶·独立扳柄",
+      "position": [
+        2.012,
+        2.04,
+        -2.5
+      ],
+      "scale": [
+        0.084,
+        0.019,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "lever",
+      "collision": false
+    }
+  ],
+  "definitions": {},
+  "settings": {
+    "snap": 1,
+    "rotateSnap": 15,
+    "groundHeight": 0
+  },
+  "design": null
+}

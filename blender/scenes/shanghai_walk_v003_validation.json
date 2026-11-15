@@ -1,0 +1,31 @@
+{
+  "reopen_ok": true,
+  "heights": [
+    {
+      "name": "04-dongfangmingzhu",
+      "target_height": 468,
+      "actual_height": 468.0000109203338,
+      "height_pass": true
+    },
+    {
+      "name": "01-shanghaizhongxindasha",
+      "target_height": 632,
+      "actual_height": 632.000005950486,
+      "height_pass": true
+    },
+    {
+      "name": "03-jinmaodasha",
+      "target_height": 420.5,
+      "actual_height": 420.50003182833177,
+      "height_pass": true
+    },
+    {
+      "name": "02-huanqiujinrongzhongxin",
+      "target_height": 492,
+      "actual_height": 491.9999670791867,
+      "height_pass": true
+    }
+  ],
+  "facade_curves": 8,
+  "game_validation": false
+}

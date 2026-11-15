@@ -1,0 +1,181 @@
+{
+  "blend_opened": true,
+  "objects": 624,
+  "frames": {
+    "1": {
+      "Sealer_CUP_DRAWER_Y": {
+        "world_origin": [
+          0.6800000071525574,
+          0.4399999976158142,
+          1.1970000267028809
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "Sealer_HEAT_HEAD_Z": {
+        "world_origin": [
+          0.6800000071525574,
+          0.628000020980835,
+          1.2719999551773071
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "Cup at sealer": {
+        "world_origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "Fridge_Door_03_HINGE": {
+        "world_origin": [
+          0.017999999225139618,
+          0.39800000190734863,
+          0.46000000834465027
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "cup_rim_z": 1.2200000286102295,
+      "ring_z": 1.2100000381469727,
+      "guide_rails_behind_front_panel_m": [
+        0.09250003099441528,
+        0.09250003099441528
+      ]
+    },
+    "40": {
+      "Sealer_CUP_DRAWER_Y": {
+        "world_origin": [
+          0.6800000071525574,
+          0.628000020980835,
+          1.1970000267028809
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "Sealer_HEAT_HEAD_Z": {
+        "world_origin": [
+          0.6800000071525574,
+          0.628000020980835,
+          1.2359999418258667
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "Cup at sealer": {
+        "world_origin": [
+          0.0,
+          0.18800002336502075,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "Fridge_Door_03_HINGE": {
+        "world_origin": [
+          0.017999999225139618,
+          0.39800000190734863,
+          0.46000000834465027
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          -0.727681577205658
+        ]
+      },
+      "cup_rim_z": 1.2200000286102295,
+      "ring_z": 1.2100000381469727,
+      "guide_rails_behind_front_panel_m": [
+        0.09250003099441528,
+        0.09250003099441528
+      ]
+    },
+    "80": {
+      "Sealer_CUP_DRAWER_Y": {
+        "world_origin": [
+          0.6800000071525574,
+          0.4400000274181366,
+          1.1970000267028809
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "Sealer_HEAT_HEAD_Z": {
+        "world_origin": [
+          0.6800000071525574,
+          0.628000020980835,
+          1.2719999551773071
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "Cup at sealer": {
+        "world_origin": [
+          0.0,
+          2.9802322387695312e-08,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "Fridge_Door_03_HINGE": {
+        "world_origin": [
+          0.017999999225139618,
+          0.39800000190734863,
+          0.46000000834465027
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          -1.483529806137085
+        ]
+      },
+      "cup_rim_z": 1.2200000286102295,
+      "ring_z": 1.2100000381469727,
+      "guide_rails_behind_front_panel_m": [
+        0.09250006079673767,
+        0.09250006079673767
+      ]
+    }
+  },
+  "limitations": [
+    "No game import test",
+    "No full collision simulation",
+    "GLB uses approximate flat PBR materials, not baked procedural textures; text, curves and animation omitted"
+  ],
+  "glb_imported_meshes": 535,
+  "glb_size_bytes": 2633216
+}

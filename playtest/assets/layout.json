@@ -1,0 +1,21 @@
+{
+  "version": 5,
+  "translation": [
+    1.4,
+    0,
+    -2
+  ],
+  "rotation_y": -1.5707963267948966,
+  "shop_width": 5.8,
+  "shop_depth": 9.8,
+  "camera": [
+    -0.8,
+    1.85,
+    2.15
+  ],
+  "target": [
+    1,
+    1.4,
+    -3.7
+  ]
+}

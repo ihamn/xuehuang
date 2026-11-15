@@ -13,3 +13,13 @@ L04,谁在托举中国茶的纳斯达克时刻,茶咖观察/Foodaily转载,门�
 D01,北京三里屯谢谢茶,场域建筑/ArchDaily,建成项目和平面图,https://www.archdaily.com/zh/921461/bei-jing-san-li-tun-xie-xie-cha-chang-yu-jian-zhu,2026-11-06,项目正文及平面图入口已核实,小空间材料与岛台关系,2019项目不代表普通门店标准后厨
 D02,HEYTEA Craft Store,say architects,设计方项目说明,https://www.sayarchitects.cn/said,2026-11-06,设计方正文可读,操作可视化与装修材料氛围,网页含多个项目需搜索标题且旗舰规模不照搬
 D03,奶茶店CAD建筑绘图,浩辰CAD,图纸预览,https://www.gstarcad.com/cmsDetail/14589/,2026-11-06,页面描述和图纸入口已核实,设备柜体占地与平面表达,本轮未打开DWG且页面限学习不可商用
+S01,City-Shanghai-Sandboxie,Michael Zhang (@beyond.zht),三维城市模型,https://sketchfab.com/3d-models/city-shanghai-sandboxie-3eab4438b9b34ceeaa35367429732970,2026-11-08,用户下载FBX并已CRC核验,城市远景与布局,CC BY 4.0；无图片贴图；不具测绘精度
+S02,南京路步行街东拓规划设计背后的故事,上海市规划和自然资源局,街区规划参考,https://ghzyj.sh.gov.cn/hp/20200927/d24fca6050f043b8b69e87d7f5b32953.html,2026-11-08,正文及设计范围示意图已读,南京东路至外滩空间关系,图片仅作研究参考；不是游戏贴图
+S03,Shanghai Tower project brief,Shanghai Tower,地标高度,https://en.shanghaitower.com/ProjectIntroduction.html,2026-11-08,官网高度632米,地标高度校正,不代表提供游戏模型许可
+S04,金茂大厦,中国金茂,地标高度,https://www.chinajinmao.cn/jinmao/dyyw/swzp/2024/12/I1314613670000459776.html,2026-11-08,官网高度420.5米,地标高度校正,没有逐块幕墙尺寸
+S05,SWFC outline of building,上海环球金融中心,地标高度,https://swfc-shanghai.com/about_intro.php?l=en,2026-11-08,官网高度492米,地标高度校正,没有逐块幕墙尺寸
+S06,Shanghai Tower Facade Design Process,Gensler,设计技术论文,https://www.gensler.com/uploads/document/242/file/Shanghai_Tower_Facade_Design_Process_11_10_2011.pdf,2026-11-08,设计方公开PDF,幕墙层次与旋转形式参考,视觉分格仍有估计值；PDF未作为游戏资产
+S07,Shanghai office skyline,Gensler,实景图片,https://www.gensler.com/offices/shanghai,2026-11-08,设计方页面图片已目视检查,天际线轮廓与材料参考,仅研究参考；未作为游戏贴图
+S08,上海东方明珠广播电视塔,上海市文旅推广网,地标高度,https://www.meet-in-shanghai.net/cn/pudong-new-area/shanghai-oriental-pearl-radio-and-television-tower-248684/,2026-11-08,高度468米,地标高度校正,非施工图
+S09,东方明珠首次大清洗现场报道,中国网,球体层位参考,https://www.china.com.cn/newphoto/2013-10/29/content_30430734.htm,2026-11-08,正文包含球体高度范围,球体层位比例修正,过渡与宽度混合仍为视觉近似
+S10,东方明珠塔（1994年）,上海市土木工程学会,建筑结构资料,https://www.cnssce.org/50/201308/1220.html,2026-11-08,正文包含名义球直径与柱径,球体半径参考,不是完整幕墙施工图；环带与格构仍为估计

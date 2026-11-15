@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-08T01:38:31.697Z",
+  "http": true,
+  "served_first_day": 18,
+  "offshift_frozen": true,
+  "stale_callback_rejected": true,
+  "day_two_opened": true,
+  "duplicate_open_rejected": true,
+  "final_phase": "settlement"
+}

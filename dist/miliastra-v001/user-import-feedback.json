@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-08",
+  "artifact": "xuehuang-shop-calibration.gia",
+  "sha256": "44b63e1fd439a80b37264e275ea2124bd9fffe66e4da73588bb7f3bce56d68f9",
+  "userReportedImportSucceeded": true,
+  "userFeedback": "导入成功，但很糙",
+  "automaticallyVerifiedInGame": false,
+  "placementAndSavedLevelVerified": false,
+  "note": "Original build validation records describe the pre-import state. This feedback records subsequent user confirmation without claiming automated in-game validation."
+}

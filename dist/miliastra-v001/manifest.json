@@ -1,0 +1,27 @@
+{
+  "target": "new native 3D level",
+  "build": "xuehuang-r4-native-prep",
+  "nativeEditorAccepted": false,
+  "files": {
+    "xuehuang-shop-calibration.gia": {
+      "bytes": 26221,
+      "sha256": "44b63e1fd439a80b37264e275ea2124bd9fffe66e4da73588bb7f3bce56d68f9"
+    },
+    "shop-calibration.starscene.json": {
+      "bytes": 18908,
+      "sha256": "11e226d1cecf396dacca5f1e8b388aa378b63f4b2378799aa8f75214767d8f66"
+    },
+    "interaction-anchors.json": {
+      "bytes": 3169,
+      "sha256": "5bacbf71dca58272e11075be47c951f5c933a6e7dd70e464f773ba82cd29a8f5"
+    },
+    "xuehuang-client.lua": {
+      "bytes": 342112,
+      "sha256": "77607b0652c704cb50fe85e7b064c9280ebfc40bb5f4a2d62a771b2411e83186"
+    },
+    "README.md": {
+      "bytes": 2893,
+      "sha256": "5f3cf99864700d9f82eeadcf92f9e601795249cf16ad9474e2dd9578201edd13"
+    }
+  }
+}

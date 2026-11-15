@@ -1,0 +1,78 @@
+{
+  "heights": [
+    {
+      "name": "04-dongfangmingzhu",
+      "height_before": 441.0705639719963,
+      "height_after": 468,
+      "source": "Published official total height; normalized source ground to zero",
+      "z_scale": 1.0610547114853792
+    },
+    {
+      "name": "01-shanghaizhongxindasha",
+      "height_before": 656.3667971290906,
+      "height_after": 632,
+      "source": "Published official total height; normalized source ground to zero",
+      "z_scale": 0.9628762496279983
+    },
+    {
+      "name": "03-jinmaodasha",
+      "height_before": 434.35138093156274,
+      "height_after": 420.5,
+      "source": "Published official total height; normalized source ground to zero",
+      "z_scale": 0.9681101947877881
+    },
+    {
+      "name": "02-huanqiujinrongzhongxin",
+      "height_before": 491.1788919121027,
+      "height_after": 492,
+      "source": "Published official total height; normalized source ground to zero",
+      "z_scale": 1.001671708824255
+    }
+  ],
+  "facades": [
+    {
+      "name": "01-shanghaizhongxindasha",
+      "floor_spacing_trial_m": 4.5,
+      "horizontal_segments": 24410,
+      "vertical_paths": 72,
+      "notes": "Added visual approximation, not construction detailing; Shanghai Tower spacing/twist informed by design paper"
+    },
+    {
+      "name": "02-huanqiujinrongzhongxin",
+      "floor_spacing_trial_m": 4.5,
+      "horizontal_segments": 6535,
+      "vertical_paths": 52,
+      "notes": "Added visual approximation, not construction detailing; Shanghai Tower spacing/twist informed by design paper"
+    },
+    {
+      "name": "03-jinmaodasha",
+      "floor_spacing_trial_m": 4.5,
+      "horizontal_segments": 12813,
+      "vertical_paths": 48,
+      "notes": "Added visual approximation, not construction detailing; Shanghai Tower spacing/twist informed by design paper"
+    }
+  ],
+  "map_residuals_m": [
+    4.591324757256624,
+    8.912078969226114,
+    13.523656563132938,
+    18.252966830201117
+  ],
+  "source_geo_method": "2D similarity fit of mid-tower cross-section axes (Pearl spire); excludes asymmetric podiums",
+  "pearl_level_correction": {
+    "lower_sphere_m": [
+      68,
+      118
+    ],
+    "upper_sphere_m": [
+      250,
+      295
+    ],
+    "capsule_m": [
+      335,
+      349
+    ],
+    "source": "https://www.china.com.cn/newphoto/2013-10/29/content_30430734.htm",
+    "method": "Piecewise vertical correction of source geometry, plus estimated sphere-width blend; not an exact engineering reconstruction"
+  }
+}

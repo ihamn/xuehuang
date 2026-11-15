@@ -1,0 +1,106 @@
+{
+  "names": [
+    "04-dongfangmingzhu",
+    "01-shanghaizhongxindasha",
+    "03-jinmaodasha",
+    "02-huanqiujinrongzhongxin"
+  ],
+  "lat_lon": [
+    [
+      31.2416694,
+      121.4947167
+    ],
+    [
+      31.2355,
+      121.501
+    ],
+    [
+      31.237222222222,
+      121.50138888889
+    ],
+    [
+      31.236666666667,
+      121.50277777778
+    ]
+  ],
+  "origin_lat_lon": [
+    31.241083,
+    121.484583
+  ],
+  "rotation_row": [
+    [
+      0.9734631964923935,
+      0.22884362581206208
+    ],
+    [
+      -0.22884362581206213,
+      0.9734631964923937
+    ]
+  ],
+  "scale_xy": 1.0316584853214463,
+  "translation_xy": [
+    3475.815732842596,
+    -1380.4796384000238
+  ],
+  "residuals_m": [
+    4.591324757256624,
+    8.912078969226114,
+    13.523656563132938,
+    18.252966830201117
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Oriental_Pearl_Tower",
+    "https://en.wikipedia.org/wiki/Shanghai_Tower",
+    "https://en.wikipedia.org/wiki/Jin_Mao_Tower",
+    "https://en.wikipedia.org/wiki/Shanghai_World_Financial_Center",
+    "https://en.wikipedia.org/wiki/Peace_Hotel"
+  ],
+  "method": "2D similarity fit of mid-tower cross-section axes (Pearl spire); excludes asymmetric podiums",
+  "limitations": "Bounding box centers differ from tower axes; original layout approximate; not surveyed. Do not mix GCJ02 or BD09 coordinates without conversion.",
+  "axes": {
+    "04-dongfangmingzhu": {
+      "xy": [
+        -2045.36572265625,
+        1918.6126708984375
+      ],
+      "zrange": [
+        -0.48941758275032043,
+        440.5811462402344
+      ],
+      "sample_count": 32
+    },
+    "01-shanghaizhongxindasha": {
+      "xy": [
+        -1644.849853515625,
+        1137.0057983398438
+      ],
+      "zrange": [
+        2.377777491346933e-05,
+        656.3668212890625
+      ],
+      "sample_count": 200
+    },
+    "03-jinmaodasha": {
+      "xy": [
+        -1572.4559936523438,
+        1315.42529296875
+      ],
+      "zrange": [
+        -0.0007646995945833623,
+        434.3506164550781
+      ],
+      "sample_count": 120
+    },
+    "02-huanqiujinrongzhongxin": {
+      "xy": [
+        -1431.2864379882812,
+        1229.6318969726562
+      ],
+      "zrange": [
+        -0.16927917301654816,
+        491.0096130371094
+      ],
+      "sample_count": 80
+    }
+  }
+}

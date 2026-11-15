@@ -1,0 +1,71 @@
+{
+  "blend_opened": true,
+  "objects": 817,
+  "font_objects": 0,
+  "clear_glass_doors": 6,
+  "recesses": [
+    {
+      "centre": [
+        -1.87,
+        0.51
+      ],
+      "worktop_open": true
+    },
+    {
+      "centre": [
+        -1.87,
+        0.91
+      ],
+      "worktop_open": true
+    },
+    {
+      "centre": [
+        -1.46,
+        0.51
+      ],
+      "worktop_open": true
+    },
+    {
+      "centre": [
+        -1.46,
+        0.91
+      ],
+      "worktop_open": true
+    },
+    {
+      "centre": [
+        -1.05,
+        0.51
+      ],
+      "worktop_open": true
+    },
+    {
+      "centre": [
+        -1.05,
+        0.91
+      ],
+      "worktop_open": true
+    }
+  ],
+  "flat_mix_surface_retained": true,
+  "upper_urns": 2,
+  "icecream_levers": 3,
+  "door_pose_checks": {
+    "1": [
+      0.3700000047683716,
+      0.3840000033378601,
+      0.49000000953674316
+    ],
+    "80": [
+      0.03473210334777832,
+      0.04611927270889282,
+      0.49000000953674316
+    ]
+  },
+  "limitations": [
+    "Original machine concept; no manufacturer model claimed",
+    "No game import or complete collision/operation test",
+    "GLB procedural surfaces not baked"
+  ],
+  "glb_imported_meshes": 763
+}

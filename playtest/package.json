@@ -1,0 +1,7 @@
+{
+  "name": "xuehuang-afterwork-playtest",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.mjs", "test": "node --test test/*.test.mjs" },
+  "dependencies": { "fengari": "0.1.5", "three": "0.187.0" }
+}

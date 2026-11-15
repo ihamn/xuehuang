@@ -1,0 +1,5694 @@
+{
+  "schema": "starscene/1",
+  "name": "雪皇门店·设备细化v002",
+  "nodes": [
+    {
+      "id": "cal_1",
+      "assetId": "10009001",
+      "name": "地面",
+      "position": [
+        0.0,
+        0.065,
+        -1.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        5.8,
+        0.19,
+        9.8
+      ],
+      "color": "#c9d0cc",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_2",
+      "assetId": "10009001",
+      "name": "侧墙",
+      "position": [
+        -2.93,
+        1.7,
+        -1.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.14,
+        3.4,
+        9.9
+      ],
+      "color": "#e4dfcf",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_3",
+      "assetId": "10009001",
+      "name": "侧墙",
+      "position": [
+        2.93,
+        1.7,
+        -1.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.14,
+        3.4,
+        9.9
+      ],
+      "color": "#e4dfcf",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_4",
+      "assetId": "10009001",
+      "name": "后墙",
+      "position": [
+        0.0,
+        1.7,
+        -6.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        5.9,
+        3.4,
+        0.14
+      ],
+      "color": "#e4dfcf",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_5",
+      "assetId": "10009001",
+      "name": "制作台体",
+      "position": [
+        2.23,
+        0.64,
+        -2.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.8,
+        0.93,
+        4.5
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_6",
+      "assetId": "10009001",
+      "name": "制作台面",
+      "position": [
+        2.23,
+        1.09,
+        -2.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.86,
+        0.04,
+        4.5
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_7",
+      "assetId": "10009001",
+      "name": "朝街前台体",
+      "position": [
+        0.47,
+        0.68,
+        0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.14,
+        0.83,
+        0.76
+      ],
+      "color": "#c95550",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_8",
+      "assetId": "10009001",
+      "name": "朝街前台面",
+      "position": [
+        0.47,
+        1.13,
+        0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.24,
+        0.07,
+        0.86
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_10",
+      "assetId": "10009001",
+      "name": "左侧储物台",
+      "position": [
+        -2.43,
+        0.57,
+        -1.4
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.72,
+        0.8,
+        0.91
+      ],
+      "color": "#a38969",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_11",
+      "assetId": "10009001",
+      "name": "左侧储物台面",
+      "position": [
+        -2.4,
+        1.0,
+        -1.4
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.83,
+        0.055,
+        0.94
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_12",
+      "assetId": "10009001",
+      "name": "左侧储物台",
+      "position": [
+        -2.43,
+        0.57,
+        -2.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.72,
+        0.8,
+        0.91
+      ],
+      "color": "#a38969",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_13",
+      "assetId": "10009001",
+      "name": "左侧储物台面",
+      "position": [
+        -2.4,
+        1.0,
+        -2.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.83,
+        0.055,
+        0.94
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_14",
+      "assetId": "10009001",
+      "name": "左侧储物台",
+      "position": [
+        -2.43,
+        0.57,
+        -3.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.72,
+        0.8,
+        0.91
+      ],
+      "color": "#a38969",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_15",
+      "assetId": "10009001",
+      "name": "左侧储物台面",
+      "position": [
+        -2.4,
+        1.0,
+        -3.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.83,
+        0.055,
+        0.94
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_16",
+      "assetId": "10009001",
+      "name": "左侧储物台",
+      "position": [
+        -2.43,
+        0.57,
+        -4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.72,
+        0.8,
+        0.91
+      ],
+      "color": "#a38969",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_17",
+      "assetId": "10009001",
+      "name": "左侧储物台面",
+      "position": [
+        -2.4,
+        1.0,
+        -4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.83,
+        0.055,
+        0.94
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_18",
+      "assetId": "10009001",
+      "name": "左侧储物台",
+      "position": [
+        -2.43,
+        0.57,
+        -5.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.72,
+        0.8,
+        0.91
+      ],
+      "color": "#a38969",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_19",
+      "assetId": "10009001",
+      "name": "左侧储物台面",
+      "position": [
+        -2.4,
+        1.0,
+        -5.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.83,
+        0.055,
+        0.94
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_25",
+      "assetId": "10009001",
+      "name": "直饮水机占位",
+      "position": [
+        2.28,
+        2.08,
+        -1.1
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.34,
+        0.5,
+        0.38
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "cal_26",
+      "assetId": "10009001",
+      "name": "冰淇淋机占位",
+      "position": [
+        1.75,
+        1.45,
+        -0.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.6,
+        0.68,
+        0.55
+      ],
+      "color": "#91a7af",
+      "visible": true,
+      "locked": false,
+      "layer": "尺寸校准",
+      "collision": true
+    },
+    {
+      "id": "detail_21",
+      "assetId": "10009001",
+      "name": "筒架·承重台面",
+      "position": [
+        2.23,
+        1.81,
+        -2.4
+      ],
+      "scale": [
+        0.8,
+        0.035,
+        3.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": true
+    },
+    {
+      "id": "detail_22",
+      "assetId": "10009001",
+      "name": "筒架·前折边",
+      "position": [
+        1.835,
+        1.775,
+        -2.4
+      ],
+      "scale": [
+        0.025,
+        0.07,
+        3.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_23",
+      "assetId": "10009001",
+      "name": "筒架·背挡边",
+      "position": [
+        2.615,
+        1.85,
+        -2.4
+      ],
+      "scale": [
+        0.025,
+        0.1,
+        3.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_24",
+      "assetId": "10009001",
+      "name": "筒架·支柱",
+      "position": [
+        2.53,
+        1.45,
+        -0.88
+      ],
+      "scale": [
+        0.035,
+        0.69,
+        0.035
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_25",
+      "assetId": "10009001",
+      "name": "筒架·支脚",
+      "position": [
+        2.38,
+        1.12,
+        -0.88
+      ],
+      "scale": [
+        0.34,
+        0.025,
+        0.055
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_26",
+      "assetId": "10009001",
+      "name": "筒架·斜撑",
+      "position": [
+        2.37,
+        1.57,
+        -0.88
+      ],
+      "scale": [
+        0.43,
+        0.027,
+        0.027
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        40.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_27",
+      "assetId": "10009001",
+      "name": "筒架·支柱",
+      "position": [
+        2.53,
+        1.45,
+        -2.4
+      ],
+      "scale": [
+        0.035,
+        0.69,
+        0.035
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_28",
+      "assetId": "10009001",
+      "name": "筒架·支脚",
+      "position": [
+        2.38,
+        1.12,
+        -2.4
+      ],
+      "scale": [
+        0.34,
+        0.025,
+        0.055
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_29",
+      "assetId": "10009001",
+      "name": "筒架·斜撑",
+      "position": [
+        2.37,
+        1.57,
+        -2.4
+      ],
+      "scale": [
+        0.43,
+        0.027,
+        0.027
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        40.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_30",
+      "assetId": "10009001",
+      "name": "筒架·支柱",
+      "position": [
+        2.53,
+        1.45,
+        -3.92
+      ],
+      "scale": [
+        0.035,
+        0.69,
+        0.035
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_31",
+      "assetId": "10009001",
+      "name": "筒架·支脚",
+      "position": [
+        2.38,
+        1.12,
+        -3.92
+      ],
+      "scale": [
+        0.34,
+        0.025,
+        0.055
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_32",
+      "assetId": "10009001",
+      "name": "筒架·斜撑",
+      "position": [
+        2.37,
+        1.57,
+        -3.92
+      ],
+      "scale": [
+        0.43,
+        0.027,
+        0.027
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        40.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_33",
+      "assetId": "10009008",
+      "name": "红茶桶·防滑底座",
+      "position": [
+        2.28,
+        1.855,
+        -1.9
+      ],
+      "scale": [
+        0.405,
+        0.05,
+        0.405
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_34",
+      "assetId": "10009008",
+      "name": "红茶桶·下收边",
+      "position": [
+        2.28,
+        1.895,
+        -1.9
+      ],
+      "scale": [
+        0.425,
+        0.03,
+        0.425
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_35",
+      "assetId": "10009008",
+      "name": "红茶桶·桶身",
+      "position": [
+        2.28,
+        2.105,
+        -1.9
+      ],
+      "scale": [
+        0.41,
+        0.4,
+        0.41
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": true
+    },
+    {
+      "id": "detail_36",
+      "assetId": "10009008",
+      "name": "红茶桶·上收边",
+      "position": [
+        2.28,
+        2.307,
+        -1.9
+      ],
+      "scale": [
+        0.427,
+        0.024,
+        0.427
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_37",
+      "assetId": "10009008",
+      "name": "红茶桶·桶盖压边",
+      "position": [
+        2.28,
+        2.331,
+        -1.9
+      ],
+      "scale": [
+        0.445,
+        0.026,
+        0.445
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_38",
+      "assetId": "10009008",
+      "name": "红茶桶·桶盖",
+      "position": [
+        2.28,
+        2.349,
+        -1.9
+      ],
+      "scale": [
+        0.425,
+        0.018,
+        0.425
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_39",
+      "assetId": "10009001",
+      "name": "红茶桶·盖把立脚",
+      "position": [
+        2.28,
+        2.374,
+        -1.944
+      ],
+      "scale": [
+        0.025,
+        0.04,
+        0.018
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_40",
+      "assetId": "10009001",
+      "name": "红茶桶·盖把立脚",
+      "position": [
+        2.28,
+        2.374,
+        -1.8559999999999999
+      ],
+      "scale": [
+        0.025,
+        0.04,
+        0.018
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_41",
+      "assetId": "10009001",
+      "name": "红茶桶·盖把横梁",
+      "position": [
+        2.28,
+        2.396,
+        -1.9
+      ],
+      "scale": [
+        0.03,
+        0.018,
+        0.106
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_42",
+      "assetId": "10009001",
+      "name": "红茶桶·提把连接",
+      "position": [
+        2.2329999999999997,
+        2.18,
+        -2.1109999999999998
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_43",
+      "assetId": "10009001",
+      "name": "红茶桶·提把连接",
+      "position": [
+        2.327,
+        2.18,
+        -2.1109999999999998
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_44",
+      "assetId": "10009001",
+      "name": "红茶桶·提把握柄",
+      "position": [
+        2.28,
+        2.18,
+        -2.136
+      ],
+      "scale": [
+        0.115,
+        0.026,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_45",
+      "assetId": "10009001",
+      "name": "红茶桶·提把连接",
+      "position": [
+        2.2329999999999997,
+        2.18,
+        -1.6889999999999998
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_46",
+      "assetId": "10009001",
+      "name": "红茶桶·提把连接",
+      "position": [
+        2.327,
+        2.18,
+        -1.6889999999999998
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_47",
+      "assetId": "10009001",
+      "name": "红茶桶·提把握柄",
+      "position": [
+        2.28,
+        2.18,
+        -1.664
+      ],
+      "scale": [
+        0.115,
+        0.026,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_48",
+      "assetId": "10009001",
+      "name": "红茶桶·品类色牌",
+      "position": [
+        2.071,
+        2.167,
+        -1.9
+      ],
+      "scale": [
+        0.012,
+        0.074,
+        0.113
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#b8654c",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_49",
+      "assetId": "10009001",
+      "name": "红茶桶·色牌上沿",
+      "position": [
+        2.063,
+        2.211,
+        -1.9
+      ],
+      "scale": [
+        0.01,
+        0.009,
+        0.13
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_50",
+      "assetId": "10009008",
+      "name": "红茶桶·阀座",
+      "position": [
+        2.067,
+        1.984,
+        -1.9
+      ],
+      "scale": [
+        0.063,
+        0.04,
+        0.063
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_51",
+      "assetId": "10009008",
+      "name": "红茶桶·出水管",
+      "position": [
+        2.015,
+        1.984,
+        -1.9
+      ],
+      "scale": [
+        0.032,
+        0.094,
+        0.032
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_52",
+      "assetId": "10009002",
+      "name": "红茶桶·弯头",
+      "position": [
+        1.965,
+        1.984,
+        -1.9
+      ],
+      "scale": [
+        0.038,
+        0.038,
+        0.038
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_53",
+      "assetId": "10009008",
+      "name": "红茶桶·下出水嘴",
+      "position": [
+        1.965,
+        1.961,
+        -1.9
+      ],
+      "scale": [
+        0.03,
+        0.044,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_54",
+      "assetId": "10009008",
+      "name": "红茶桶·嘴口暗面",
+      "position": [
+        1.965,
+        1.937,
+        -1.9
+      ],
+      "scale": [
+        0.023,
+        0.003,
+        0.023
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_55",
+      "assetId": "10009008",
+      "name": "红茶桶·阀轴",
+      "position": [
+        2.036,
+        2.007,
+        -1.9
+      ],
+      "scale": [
+        0.026,
+        0.043,
+        0.026
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_56",
+      "assetId": "10009001",
+      "name": "红茶桶·独立扳柄",
+      "position": [
+        2.012,
+        2.04,
+        -1.9
+      ],
+      "scale": [
+        0.084,
+        0.019,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_57",
+      "assetId": "10009001",
+      "name": "红茶桶·接水盘底",
+      "position": [
+        1.99,
+        1.119,
+        -1.9
+      ],
+      "scale": [
+        0.3,
+        0.018,
+        0.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_58",
+      "assetId": "10009001",
+      "name": "红茶桶·接水盘侧沿",
+      "position": [
+        1.99,
+        1.135,
+        -2.02
+      ],
+      "scale": [
+        0.3,
+        0.022,
+        0.012
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_59",
+      "assetId": "10009001",
+      "name": "红茶桶·接水盘侧沿",
+      "position": [
+        1.99,
+        1.135,
+        -1.7799999999999998
+      ],
+      "scale": [
+        0.3,
+        0.022,
+        0.012
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_60",
+      "assetId": "10009001",
+      "name": "红茶桶·接水盘端沿",
+      "position": [
+        1.84,
+        1.135,
+        -1.9
+      ],
+      "scale": [
+        0.012,
+        0.022,
+        0.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_61",
+      "assetId": "10009001",
+      "name": "红茶桶·接水盘端沿",
+      "position": [
+        2.14,
+        1.135,
+        -1.9
+      ],
+      "scale": [
+        0.012,
+        0.022,
+        0.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_62",
+      "assetId": "10009001",
+      "name": "红茶桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -1.98
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_63",
+      "assetId": "10009001",
+      "name": "红茶桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -1.94
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_64",
+      "assetId": "10009001",
+      "name": "红茶桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -1.9
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_65",
+      "assetId": "10009001",
+      "name": "红茶桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -1.8599999999999999
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_66",
+      "assetId": "10009001",
+      "name": "红茶桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -1.8199999999999998
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_67",
+      "assetId": "10009008",
+      "name": "绿茶桶·防滑底座",
+      "position": [
+        2.28,
+        1.855,
+        -2.5
+      ],
+      "scale": [
+        0.405,
+        0.05,
+        0.405
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_68",
+      "assetId": "10009008",
+      "name": "绿茶桶·下收边",
+      "position": [
+        2.28,
+        1.895,
+        -2.5
+      ],
+      "scale": [
+        0.425,
+        0.03,
+        0.425
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_69",
+      "assetId": "10009008",
+      "name": "绿茶桶·桶身",
+      "position": [
+        2.28,
+        2.105,
+        -2.5
+      ],
+      "scale": [
+        0.41,
+        0.4,
+        0.41
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": true
+    },
+    {
+      "id": "detail_70",
+      "assetId": "10009008",
+      "name": "绿茶桶·上收边",
+      "position": [
+        2.28,
+        2.307,
+        -2.5
+      ],
+      "scale": [
+        0.427,
+        0.024,
+        0.427
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_71",
+      "assetId": "10009008",
+      "name": "绿茶桶·桶盖压边",
+      "position": [
+        2.28,
+        2.331,
+        -2.5
+      ],
+      "scale": [
+        0.445,
+        0.026,
+        0.445
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_72",
+      "assetId": "10009008",
+      "name": "绿茶桶·桶盖",
+      "position": [
+        2.28,
+        2.349,
+        -2.5
+      ],
+      "scale": [
+        0.425,
+        0.018,
+        0.425
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_73",
+      "assetId": "10009001",
+      "name": "绿茶桶·盖把立脚",
+      "position": [
+        2.28,
+        2.374,
+        -2.544
+      ],
+      "scale": [
+        0.025,
+        0.04,
+        0.018
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_74",
+      "assetId": "10009001",
+      "name": "绿茶桶·盖把立脚",
+      "position": [
+        2.28,
+        2.374,
+        -2.456
+      ],
+      "scale": [
+        0.025,
+        0.04,
+        0.018
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_75",
+      "assetId": "10009001",
+      "name": "绿茶桶·盖把横梁",
+      "position": [
+        2.28,
+        2.396,
+        -2.5
+      ],
+      "scale": [
+        0.03,
+        0.018,
+        0.106
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_76",
+      "assetId": "10009001",
+      "name": "绿茶桶·提把连接",
+      "position": [
+        2.2329999999999997,
+        2.18,
+        -2.711
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_77",
+      "assetId": "10009001",
+      "name": "绿茶桶·提把连接",
+      "position": [
+        2.327,
+        2.18,
+        -2.711
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_78",
+      "assetId": "10009001",
+      "name": "绿茶桶·提把握柄",
+      "position": [
+        2.28,
+        2.18,
+        -2.7359999999999998
+      ],
+      "scale": [
+        0.115,
+        0.026,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_79",
+      "assetId": "10009001",
+      "name": "绿茶桶·提把连接",
+      "position": [
+        2.2329999999999997,
+        2.18,
+        -2.289
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_80",
+      "assetId": "10009001",
+      "name": "绿茶桶·提把连接",
+      "position": [
+        2.327,
+        2.18,
+        -2.289
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_81",
+      "assetId": "10009001",
+      "name": "绿茶桶·提把握柄",
+      "position": [
+        2.28,
+        2.18,
+        -2.2640000000000002
+      ],
+      "scale": [
+        0.115,
+        0.026,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_82",
+      "assetId": "10009001",
+      "name": "绿茶桶·品类色牌",
+      "position": [
+        2.071,
+        2.167,
+        -2.5
+      ],
+      "scale": [
+        0.012,
+        0.074,
+        0.113
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#709575",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_83",
+      "assetId": "10009001",
+      "name": "绿茶桶·色牌上沿",
+      "position": [
+        2.063,
+        2.211,
+        -2.5
+      ],
+      "scale": [
+        0.01,
+        0.009,
+        0.13
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_84",
+      "assetId": "10009008",
+      "name": "绿茶桶·阀座",
+      "position": [
+        2.067,
+        1.984,
+        -2.5
+      ],
+      "scale": [
+        0.063,
+        0.04,
+        0.063
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_85",
+      "assetId": "10009008",
+      "name": "绿茶桶·出水管",
+      "position": [
+        2.015,
+        1.984,
+        -2.5
+      ],
+      "scale": [
+        0.032,
+        0.094,
+        0.032
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_86",
+      "assetId": "10009002",
+      "name": "绿茶桶·弯头",
+      "position": [
+        1.965,
+        1.984,
+        -2.5
+      ],
+      "scale": [
+        0.038,
+        0.038,
+        0.038
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_87",
+      "assetId": "10009008",
+      "name": "绿茶桶·下出水嘴",
+      "position": [
+        1.965,
+        1.961,
+        -2.5
+      ],
+      "scale": [
+        0.03,
+        0.044,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_88",
+      "assetId": "10009008",
+      "name": "绿茶桶·嘴口暗面",
+      "position": [
+        1.965,
+        1.937,
+        -2.5
+      ],
+      "scale": [
+        0.023,
+        0.003,
+        0.023
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_89",
+      "assetId": "10009008",
+      "name": "绿茶桶·阀轴",
+      "position": [
+        2.036,
+        2.007,
+        -2.5
+      ],
+      "scale": [
+        0.026,
+        0.043,
+        0.026
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_90",
+      "assetId": "10009001",
+      "name": "绿茶桶·独立扳柄",
+      "position": [
+        2.012,
+        2.04,
+        -2.5
+      ],
+      "scale": [
+        0.084,
+        0.019,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_91",
+      "assetId": "10009001",
+      "name": "绿茶桶·接水盘底",
+      "position": [
+        1.99,
+        1.119,
+        -2.5
+      ],
+      "scale": [
+        0.3,
+        0.018,
+        0.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_92",
+      "assetId": "10009001",
+      "name": "绿茶桶·接水盘侧沿",
+      "position": [
+        1.99,
+        1.135,
+        -2.62
+      ],
+      "scale": [
+        0.3,
+        0.022,
+        0.012
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_93",
+      "assetId": "10009001",
+      "name": "绿茶桶·接水盘侧沿",
+      "position": [
+        1.99,
+        1.135,
+        -2.38
+      ],
+      "scale": [
+        0.3,
+        0.022,
+        0.012
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_94",
+      "assetId": "10009001",
+      "name": "绿茶桶·接水盘端沿",
+      "position": [
+        1.84,
+        1.135,
+        -2.5
+      ],
+      "scale": [
+        0.012,
+        0.022,
+        0.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_95",
+      "assetId": "10009001",
+      "name": "绿茶桶·接水盘端沿",
+      "position": [
+        2.14,
+        1.135,
+        -2.5
+      ],
+      "scale": [
+        0.012,
+        0.022,
+        0.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_96",
+      "assetId": "10009001",
+      "name": "绿茶桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -2.58
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_97",
+      "assetId": "10009001",
+      "name": "绿茶桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -2.54
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_98",
+      "assetId": "10009001",
+      "name": "绿茶桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -2.5
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_99",
+      "assetId": "10009001",
+      "name": "绿茶桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -2.46
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_100",
+      "assetId": "10009001",
+      "name": "绿茶桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -2.42
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_101",
+      "assetId": "10009008",
+      "name": "热水桶·防滑底座",
+      "position": [
+        2.28,
+        1.855,
+        -3.1
+      ],
+      "scale": [
+        0.405,
+        0.05,
+        0.405
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_102",
+      "assetId": "10009008",
+      "name": "热水桶·下收边",
+      "position": [
+        2.28,
+        1.895,
+        -3.1
+      ],
+      "scale": [
+        0.425,
+        0.03,
+        0.425
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_103",
+      "assetId": "10009008",
+      "name": "热水桶·桶身",
+      "position": [
+        2.28,
+        2.105,
+        -3.1
+      ],
+      "scale": [
+        0.41,
+        0.4,
+        0.41
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": true
+    },
+    {
+      "id": "detail_104",
+      "assetId": "10009008",
+      "name": "热水桶·上收边",
+      "position": [
+        2.28,
+        2.307,
+        -3.1
+      ],
+      "scale": [
+        0.427,
+        0.024,
+        0.427
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_105",
+      "assetId": "10009008",
+      "name": "热水桶·桶盖压边",
+      "position": [
+        2.28,
+        2.331,
+        -3.1
+      ],
+      "scale": [
+        0.445,
+        0.026,
+        0.445
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_106",
+      "assetId": "10009008",
+      "name": "热水桶·桶盖",
+      "position": [
+        2.28,
+        2.349,
+        -3.1
+      ],
+      "scale": [
+        0.425,
+        0.018,
+        0.425
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_107",
+      "assetId": "10009001",
+      "name": "热水桶·盖把立脚",
+      "position": [
+        2.28,
+        2.374,
+        -3.144
+      ],
+      "scale": [
+        0.025,
+        0.04,
+        0.018
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_108",
+      "assetId": "10009001",
+      "name": "热水桶·盖把立脚",
+      "position": [
+        2.28,
+        2.374,
+        -3.056
+      ],
+      "scale": [
+        0.025,
+        0.04,
+        0.018
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_109",
+      "assetId": "10009001",
+      "name": "热水桶·盖把横梁",
+      "position": [
+        2.28,
+        2.396,
+        -3.1
+      ],
+      "scale": [
+        0.03,
+        0.018,
+        0.106
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_110",
+      "assetId": "10009001",
+      "name": "热水桶·提把连接",
+      "position": [
+        2.2329999999999997,
+        2.18,
+        -3.311
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_111",
+      "assetId": "10009001",
+      "name": "热水桶·提把连接",
+      "position": [
+        2.327,
+        2.18,
+        -3.311
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_112",
+      "assetId": "10009001",
+      "name": "热水桶·提把握柄",
+      "position": [
+        2.28,
+        2.18,
+        -3.3360000000000003
+      ],
+      "scale": [
+        0.115,
+        0.026,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_113",
+      "assetId": "10009001",
+      "name": "热水桶·提把连接",
+      "position": [
+        2.2329999999999997,
+        2.18,
+        -2.8890000000000002
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_114",
+      "assetId": "10009001",
+      "name": "热水桶·提把连接",
+      "position": [
+        2.327,
+        2.18,
+        -2.8890000000000002
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_115",
+      "assetId": "10009001",
+      "name": "热水桶·提把握柄",
+      "position": [
+        2.28,
+        2.18,
+        -2.864
+      ],
+      "scale": [
+        0.115,
+        0.026,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_116",
+      "assetId": "10009001",
+      "name": "热水桶·品类色牌",
+      "position": [
+        2.071,
+        2.167,
+        -3.1
+      ],
+      "scale": [
+        0.012,
+        0.074,
+        0.113
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#8aaebe",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_117",
+      "assetId": "10009001",
+      "name": "热水桶·色牌上沿",
+      "position": [
+        2.063,
+        2.211,
+        -3.1
+      ],
+      "scale": [
+        0.01,
+        0.009,
+        0.13
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_118",
+      "assetId": "10009008",
+      "name": "热水桶·阀座",
+      "position": [
+        2.067,
+        1.984,
+        -3.1
+      ],
+      "scale": [
+        0.063,
+        0.04,
+        0.063
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_119",
+      "assetId": "10009008",
+      "name": "热水桶·出水管",
+      "position": [
+        2.015,
+        1.984,
+        -3.1
+      ],
+      "scale": [
+        0.032,
+        0.094,
+        0.032
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_120",
+      "assetId": "10009002",
+      "name": "热水桶·弯头",
+      "position": [
+        1.965,
+        1.984,
+        -3.1
+      ],
+      "scale": [
+        0.038,
+        0.038,
+        0.038
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_121",
+      "assetId": "10009008",
+      "name": "热水桶·下出水嘴",
+      "position": [
+        1.965,
+        1.961,
+        -3.1
+      ],
+      "scale": [
+        0.03,
+        0.044,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_122",
+      "assetId": "10009008",
+      "name": "热水桶·嘴口暗面",
+      "position": [
+        1.965,
+        1.937,
+        -3.1
+      ],
+      "scale": [
+        0.023,
+        0.003,
+        0.023
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_123",
+      "assetId": "10009008",
+      "name": "热水桶·阀轴",
+      "position": [
+        2.036,
+        2.007,
+        -3.1
+      ],
+      "scale": [
+        0.026,
+        0.043,
+        0.026
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_124",
+      "assetId": "10009001",
+      "name": "热水桶·独立扳柄",
+      "position": [
+        2.012,
+        2.04,
+        -3.1
+      ],
+      "scale": [
+        0.084,
+        0.019,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_125",
+      "assetId": "10009001",
+      "name": "热水桶·接水盘底",
+      "position": [
+        1.99,
+        1.119,
+        -3.1
+      ],
+      "scale": [
+        0.3,
+        0.018,
+        0.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_126",
+      "assetId": "10009001",
+      "name": "热水桶·接水盘侧沿",
+      "position": [
+        1.99,
+        1.135,
+        -3.22
+      ],
+      "scale": [
+        0.3,
+        0.022,
+        0.012
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_127",
+      "assetId": "10009001",
+      "name": "热水桶·接水盘侧沿",
+      "position": [
+        1.99,
+        1.135,
+        -2.98
+      ],
+      "scale": [
+        0.3,
+        0.022,
+        0.012
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_128",
+      "assetId": "10009001",
+      "name": "热水桶·接水盘端沿",
+      "position": [
+        1.84,
+        1.135,
+        -3.1
+      ],
+      "scale": [
+        0.012,
+        0.022,
+        0.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_129",
+      "assetId": "10009001",
+      "name": "热水桶·接水盘端沿",
+      "position": [
+        2.14,
+        1.135,
+        -3.1
+      ],
+      "scale": [
+        0.012,
+        0.022,
+        0.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_130",
+      "assetId": "10009001",
+      "name": "热水桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -3.18
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_131",
+      "assetId": "10009001",
+      "name": "热水桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -3.14
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_132",
+      "assetId": "10009001",
+      "name": "热水桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -3.1
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_133",
+      "assetId": "10009001",
+      "name": "热水桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -3.06
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_134",
+      "assetId": "10009001",
+      "name": "热水桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -3.02
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_135",
+      "assetId": "10009008",
+      "name": "四季春桶·防滑底座",
+      "position": [
+        2.28,
+        1.855,
+        -3.7
+      ],
+      "scale": [
+        0.405,
+        0.05,
+        0.405
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_136",
+      "assetId": "10009008",
+      "name": "四季春桶·下收边",
+      "position": [
+        2.28,
+        1.895,
+        -3.7
+      ],
+      "scale": [
+        0.425,
+        0.03,
+        0.425
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_137",
+      "assetId": "10009008",
+      "name": "四季春桶·桶身",
+      "position": [
+        2.28,
+        2.105,
+        -3.7
+      ],
+      "scale": [
+        0.41,
+        0.4,
+        0.41
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": true
+    },
+    {
+      "id": "detail_138",
+      "assetId": "10009008",
+      "name": "四季春桶·上收边",
+      "position": [
+        2.28,
+        2.307,
+        -3.7
+      ],
+      "scale": [
+        0.427,
+        0.024,
+        0.427
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_139",
+      "assetId": "10009008",
+      "name": "四季春桶·桶盖压边",
+      "position": [
+        2.28,
+        2.331,
+        -3.7
+      ],
+      "scale": [
+        0.445,
+        0.026,
+        0.445
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_140",
+      "assetId": "10009008",
+      "name": "四季春桶·桶盖",
+      "position": [
+        2.28,
+        2.349,
+        -3.7
+      ],
+      "scale": [
+        0.425,
+        0.018,
+        0.425
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_141",
+      "assetId": "10009001",
+      "name": "四季春桶·盖把立脚",
+      "position": [
+        2.28,
+        2.374,
+        -3.744
+      ],
+      "scale": [
+        0.025,
+        0.04,
+        0.018
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_142",
+      "assetId": "10009001",
+      "name": "四季春桶·盖把立脚",
+      "position": [
+        2.28,
+        2.374,
+        -3.656
+      ],
+      "scale": [
+        0.025,
+        0.04,
+        0.018
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_143",
+      "assetId": "10009001",
+      "name": "四季春桶·盖把横梁",
+      "position": [
+        2.28,
+        2.396,
+        -3.7
+      ],
+      "scale": [
+        0.03,
+        0.018,
+        0.106
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_144",
+      "assetId": "10009001",
+      "name": "四季春桶·提把连接",
+      "position": [
+        2.2329999999999997,
+        2.18,
+        -3.911
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_145",
+      "assetId": "10009001",
+      "name": "四季春桶·提把连接",
+      "position": [
+        2.327,
+        2.18,
+        -3.911
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_146",
+      "assetId": "10009001",
+      "name": "四季春桶·提把握柄",
+      "position": [
+        2.28,
+        2.18,
+        -3.936
+      ],
+      "scale": [
+        0.115,
+        0.026,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_147",
+      "assetId": "10009001",
+      "name": "四季春桶·提把连接",
+      "position": [
+        2.2329999999999997,
+        2.18,
+        -3.4890000000000003
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_148",
+      "assetId": "10009001",
+      "name": "四季春桶·提把连接",
+      "position": [
+        2.327,
+        2.18,
+        -3.4890000000000003
+      ],
+      "scale": [
+        0.018,
+        0.022,
+        0.042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_149",
+      "assetId": "10009001",
+      "name": "四季春桶·提把握柄",
+      "position": [
+        2.28,
+        2.18,
+        -3.4640000000000004
+      ],
+      "scale": [
+        0.115,
+        0.026,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_150",
+      "assetId": "10009001",
+      "name": "四季春桶·品类色牌",
+      "position": [
+        2.071,
+        2.167,
+        -3.7
+      ],
+      "scale": [
+        0.012,
+        0.074,
+        0.113
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#acaa68",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_151",
+      "assetId": "10009001",
+      "name": "四季春桶·色牌上沿",
+      "position": [
+        2.063,
+        2.211,
+        -3.7
+      ],
+      "scale": [
+        0.01,
+        0.009,
+        0.13
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_152",
+      "assetId": "10009008",
+      "name": "四季春桶·阀座",
+      "position": [
+        2.067,
+        1.984,
+        -3.7
+      ],
+      "scale": [
+        0.063,
+        0.04,
+        0.063
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_153",
+      "assetId": "10009008",
+      "name": "四季春桶·出水管",
+      "position": [
+        2.015,
+        1.984,
+        -3.7
+      ],
+      "scale": [
+        0.032,
+        0.094,
+        0.032
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_154",
+      "assetId": "10009002",
+      "name": "四季春桶·弯头",
+      "position": [
+        1.965,
+        1.984,
+        -3.7
+      ],
+      "scale": [
+        0.038,
+        0.038,
+        0.038
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_155",
+      "assetId": "10009008",
+      "name": "四季春桶·下出水嘴",
+      "position": [
+        1.965,
+        1.961,
+        -3.7
+      ],
+      "scale": [
+        0.03,
+        0.044,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_156",
+      "assetId": "10009008",
+      "name": "四季春桶·嘴口暗面",
+      "position": [
+        1.965,
+        1.937,
+        -3.7
+      ],
+      "scale": [
+        0.023,
+        0.003,
+        0.023
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_157",
+      "assetId": "10009008",
+      "name": "四季春桶·阀轴",
+      "position": [
+        2.036,
+        2.007,
+        -3.7
+      ],
+      "scale": [
+        0.026,
+        0.043,
+        0.026
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_158",
+      "assetId": "10009001",
+      "name": "四季春桶·独立扳柄",
+      "position": [
+        2.012,
+        2.04,
+        -3.7
+      ],
+      "scale": [
+        0.084,
+        0.019,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_159",
+      "assetId": "10009001",
+      "name": "四季春桶·接水盘底",
+      "position": [
+        1.99,
+        1.119,
+        -3.7
+      ],
+      "scale": [
+        0.3,
+        0.018,
+        0.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_160",
+      "assetId": "10009001",
+      "name": "四季春桶·接水盘侧沿",
+      "position": [
+        1.99,
+        1.135,
+        -3.8200000000000003
+      ],
+      "scale": [
+        0.3,
+        0.022,
+        0.012
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_161",
+      "assetId": "10009001",
+      "name": "四季春桶·接水盘侧沿",
+      "position": [
+        1.99,
+        1.135,
+        -3.58
+      ],
+      "scale": [
+        0.3,
+        0.022,
+        0.012
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_162",
+      "assetId": "10009001",
+      "name": "四季春桶·接水盘端沿",
+      "position": [
+        1.84,
+        1.135,
+        -3.7
+      ],
+      "scale": [
+        0.012,
+        0.022,
+        0.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_163",
+      "assetId": "10009001",
+      "name": "四季春桶·接水盘端沿",
+      "position": [
+        2.14,
+        1.135,
+        -3.7
+      ],
+      "scale": [
+        0.012,
+        0.022,
+        0.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_164",
+      "assetId": "10009001",
+      "name": "四季春桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -3.7800000000000002
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_165",
+      "assetId": "10009001",
+      "name": "四季春桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -3.74
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_166",
+      "assetId": "10009001",
+      "name": "四季春桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -3.7
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_167",
+      "assetId": "10009001",
+      "name": "四季春桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -3.66
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_168",
+      "assetId": "10009001",
+      "name": "四季春桶·沥水格栅",
+      "position": [
+        1.99,
+        1.132,
+        -3.62
+      ],
+      "scale": [
+        0.27,
+        0.008,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "茶水区",
+      "collision": false
+    },
+    {
+      "id": "detail_169",
+      "assetId": "10009001",
+      "name": "封口机·底座",
+      "position": [
+        0.15,
+        1.2,
+        0.28
+      ],
+      "scale": [
+        0.32,
+        0.05,
+        0.4
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_170",
+      "assetId": "10009008",
+      "name": "封口机·橡胶脚",
+      "position": [
+        0.026999999999999996,
+        1.173,
+        0.12500000000000003
+      ],
+      "scale": [
+        0.033,
+        0.016,
+        0.033
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_171",
+      "assetId": "10009008",
+      "name": "封口机·橡胶脚",
+      "position": [
+        0.026999999999999996,
+        1.173,
+        0.43500000000000005
+      ],
+      "scale": [
+        0.033,
+        0.016,
+        0.033
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_172",
+      "assetId": "10009008",
+      "name": "封口机·橡胶脚",
+      "position": [
+        0.273,
+        1.173,
+        0.12500000000000003
+      ],
+      "scale": [
+        0.033,
+        0.016,
+        0.033
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_173",
+      "assetId": "10009008",
+      "name": "封口机·橡胶脚",
+      "position": [
+        0.273,
+        1.173,
+        0.43500000000000005
+      ],
+      "scale": [
+        0.033,
+        0.016,
+        0.033
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_174",
+      "assetId": "10009001",
+      "name": "封口机·立柱",
+      "position": [
+        0.011999999999999983,
+        1.4,
+        0.33
+      ],
+      "scale": [
+        0.037,
+        0.35,
+        0.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#bd5855",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_175",
+      "assetId": "10009001",
+      "name": "封口机·立柱金属前边",
+      "position": [
+        0.011999999999999983,
+        1.405,
+        0.2
+      ],
+      "scale": [
+        0.038,
+        0.32,
+        0.014
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_176",
+      "assetId": "10009001",
+      "name": "封口机·立柱",
+      "position": [
+        0.28800000000000003,
+        1.4,
+        0.33
+      ],
+      "scale": [
+        0.037,
+        0.35,
+        0.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#bd5855",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_177",
+      "assetId": "10009001",
+      "name": "封口机·立柱金属前边",
+      "position": [
+        0.28800000000000003,
+        1.405,
+        0.2
+      ],
+      "scale": [
+        0.038,
+        0.32,
+        0.014
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_178",
+      "assetId": "10009001",
+      "name": "封口机·背板",
+      "position": [
+        0.15,
+        1.3900000000000001,
+        0.44400000000000006
+      ],
+      "scale": [
+        0.245,
+        0.32,
+        0.028
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_179",
+      "assetId": "10009001",
+      "name": "封口机·顶横梁",
+      "position": [
+        0.15,
+        1.59,
+        0.31500000000000006
+      ],
+      "scale": [
+        0.32,
+        0.08,
+        0.29
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#bd5855",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_180",
+      "assetId": "10009001",
+      "name": "封口机·控制面板",
+      "position": [
+        0.15,
+        1.602,
+        0.16400000000000003
+      ],
+      "scale": [
+        0.235,
+        0.05,
+        0.018
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_181",
+      "assetId": "10009001",
+      "name": "封口机·小显示窗",
+      "position": [
+        0.092,
+        1.602,
+        0.15300000000000002
+      ],
+      "scale": [
+        0.07,
+        0.023,
+        0.005
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a4bfc0",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_182",
+      "assetId": "10009008",
+      "name": "封口机·面板按钮",
+      "position": [
+        0.175,
+        1.602,
+        0.15100000000000002
+      ],
+      "scale": [
+        0.018,
+        0.008,
+        0.018
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        0.0
+      ],
+      "color": "#d9b365",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_183",
+      "assetId": "10009008",
+      "name": "封口机·面板按钮",
+      "position": [
+        0.214,
+        1.602,
+        0.15100000000000002
+      ],
+      "scale": [
+        0.018,
+        0.008,
+        0.018
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        0.0
+      ],
+      "color": "#7b9f87",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_184",
+      "assetId": "10009008",
+      "name": "封口机·面板按钮",
+      "position": [
+        0.251,
+        1.602,
+        0.15100000000000002
+      ],
+      "scale": [
+        0.018,
+        0.008,
+        0.018
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        0.0
+      ],
+      "color": "#bd5855",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_185",
+      "assetId": "10009001",
+      "name": "封口机·压封块",
+      "position": [
+        0.15,
+        1.508,
+        0.255
+      ],
+      "scale": [
+        0.19,
+        0.045,
+        0.19
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_186",
+      "assetId": "10009008",
+      "name": "封口机·压封头",
+      "position": [
+        0.15,
+        1.477,
+        0.255
+      ],
+      "scale": [
+        0.115,
+        0.02,
+        0.115
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_187",
+      "assetId": "10009008",
+      "name": "封口机·膜卷轴",
+      "position": [
+        0.15,
+        1.694,
+        0.4
+      ],
+      "scale": [
+        0.026,
+        0.365,
+        0.026
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_188",
+      "assetId": "10009008",
+      "name": "封口机·膜卷",
+      "position": [
+        0.15,
+        1.694,
+        0.4
+      ],
+      "scale": [
+        0.139,
+        0.225,
+        0.139
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#eee5ce",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_189",
+      "assetId": "10009008",
+      "name": "封口机·卷盘侧缘",
+      "position": [
+        0.025999999999999995,
+        1.694,
+        0.4
+      ],
+      "scale": [
+        0.15500000000000003,
+        0.012,
+        0.15500000000000003
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_190",
+      "assetId": "10009008",
+      "name": "封口机·卷盘轴帽",
+      "position": [
+        -0.014920000000000017,
+        1.694,
+        0.4
+      ],
+      "scale": [
+        0.043,
+        0.018,
+        0.043
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_191",
+      "assetId": "10009008",
+      "name": "封口机·卷盘侧缘",
+      "position": [
+        0.274,
+        1.694,
+        0.4
+      ],
+      "scale": [
+        0.15500000000000003,
+        0.012,
+        0.15500000000000003
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_192",
+      "assetId": "10009008",
+      "name": "封口机·卷盘轴帽",
+      "position": [
+        0.31492,
+        1.694,
+        0.4
+      ],
+      "scale": [
+        0.043,
+        0.018,
+        0.043
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_193",
+      "assetId": "10009001",
+      "name": "封口机·卷轴支架",
+      "position": [
+        0.011999999999999983,
+        1.6480000000000001,
+        0.4
+      ],
+      "scale": [
+        0.021,
+        0.105,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_194",
+      "assetId": "10009001",
+      "name": "封口机·卷轴支架",
+      "position": [
+        0.28800000000000003,
+        1.6480000000000001,
+        0.4
+      ],
+      "scale": [
+        0.021,
+        0.105,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_195",
+      "assetId": "10009008",
+      "name": "封口机·膜卷轴",
+      "position": [
+        0.15,
+        1.694,
+        0.16000000000000003
+      ],
+      "scale": [
+        0.026,
+        0.365,
+        0.026
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_196",
+      "assetId": "10009008",
+      "name": "封口机·膜卷",
+      "position": [
+        0.15,
+        1.694,
+        0.16000000000000003
+      ],
+      "scale": [
+        0.108,
+        0.225,
+        0.108
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#c5bfac",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_197",
+      "assetId": "10009008",
+      "name": "封口机·卷盘侧缘",
+      "position": [
+        0.025999999999999995,
+        1.694,
+        0.16000000000000003
+      ],
+      "scale": [
+        0.124,
+        0.012,
+        0.124
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_198",
+      "assetId": "10009008",
+      "name": "封口机·卷盘轴帽",
+      "position": [
+        -0.014920000000000017,
+        1.694,
+        0.16000000000000003
+      ],
+      "scale": [
+        0.043,
+        0.018,
+        0.043
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_199",
+      "assetId": "10009008",
+      "name": "封口机·卷盘侧缘",
+      "position": [
+        0.274,
+        1.694,
+        0.16000000000000003
+      ],
+      "scale": [
+        0.124,
+        0.012,
+        0.124
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_200",
+      "assetId": "10009008",
+      "name": "封口机·卷盘轴帽",
+      "position": [
+        0.31492,
+        1.694,
+        0.16000000000000003
+      ],
+      "scale": [
+        0.043,
+        0.018,
+        0.043
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#344b57",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_201",
+      "assetId": "10009001",
+      "name": "封口机·卷轴支架",
+      "position": [
+        0.011999999999999983,
+        1.6480000000000001,
+        0.16000000000000003
+      ],
+      "scale": [
+        0.021,
+        0.105,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_202",
+      "assetId": "10009001",
+      "name": "封口机·卷轴支架",
+      "position": [
+        0.28800000000000003,
+        1.6480000000000001,
+        0.16000000000000003
+      ],
+      "scale": [
+        0.021,
+        0.105,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_203",
+      "assetId": "10009001",
+      "name": "封口机·走膜带",
+      "position": [
+        0.15,
+        1.6480000000000001,
+        0.28
+      ],
+      "scale": [
+        0.194,
+        0.005,
+        0.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#d9d2bc",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_204",
+      "assetId": "10009008",
+      "name": "封口机·导膜辊",
+      "position": [
+        0.15,
+        1.639,
+        0.21000000000000002
+      ],
+      "scale": [
+        0.024,
+        0.25,
+        0.024
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_205",
+      "assetId": "10009008",
+      "name": "封口机·导膜辊",
+      "position": [
+        0.15,
+        1.639,
+        0.35000000000000003
+      ],
+      "scale": [
+        0.024,
+        0.25,
+        0.024
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_206",
+      "assetId": "10009001",
+      "name": "封口机·抽屉滑轨",
+      "position": [
+        0.05199999999999999,
+        1.278,
+        0.22800000000000004
+      ],
+      "scale": [
+        0.012,
+        0.017,
+        0.29
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_207",
+      "assetId": "10009001",
+      "name": "封口机·抽屉滑轨",
+      "position": [
+        0.248,
+        1.278,
+        0.22800000000000004
+      ],
+      "scale": [
+        0.012,
+        0.017,
+        0.29
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#cad5d5",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_208",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.211,
+        1.304,
+        0.20500000000000002
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_209",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.2063566514831885,
+        1.304,
+        0.2283436893742705
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -22.5,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_210",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.1931335136523794,
+        1.304,
+        0.2481335136523794
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_211",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.17334368937427047,
+        1.304,
+        0.2613566514831885
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -67.5,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_212",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.15,
+        1.304,
+        0.266
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_213",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.12665631062572952,
+        1.304,
+        0.2613566514831885
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -112.5,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_214",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.10686648634762061,
+        1.304,
+        0.2481335136523794
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_215",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.0936433485168115,
+        1.304,
+        0.2283436893742705
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -157.5,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_216",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.089,
+        1.304,
+        0.20500000000000002
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_217",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.0936433485168115,
+        1.304,
+        0.18165631062572954
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -202.5,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_218",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.10686648634762058,
+        1.304,
+        0.16186648634762063
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_219",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.1266563106257295,
+        1.304,
+        0.14864334851681155
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -247.5,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_220",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.15,
+        1.304,
+        0.14400000000000002
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_221",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.17334368937427047,
+        1.304,
+        0.14864334851681155
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -292.5,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_222",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.19313351365237938,
+        1.304,
+        0.1618664863476206
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_223",
+      "assetId": "10009001",
+      "name": "封口机·杯托环",
+      "position": [
+        0.20635665148318846,
+        1.304,
+        0.1816563106257295
+      ],
+      "scale": [
+        0.024,
+        0.018,
+        0.03
+      ],
+      "rotation": [
+        0.0,
+        -337.5,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_224",
+      "assetId": "10009001",
+      "name": "封口机·杯托前缘",
+      "position": [
+        0.15,
+        1.304,
+        0.11400000000000002
+      ],
+      "scale": [
+        0.22,
+        0.026,
+        0.022
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#bd5855",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_225",
+      "assetId": "10009001",
+      "name": "封口机·抽屉把手",
+      "position": [
+        0.15,
+        1.304,
+        0.07800000000000001
+      ],
+      "scale": [
+        0.115,
+        0.023,
+        0.026
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#263940",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_226",
+      "assetId": "10009001",
+      "name": "封口机·杯托侧梁",
+      "position": [
+        0.05499999999999999,
+        1.304,
+        0.22000000000000003
+      ],
+      "scale": [
+        0.023,
+        0.018,
+        0.21
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    },
+    {
+      "id": "detail_227",
+      "assetId": "10009001",
+      "name": "封口机·杯托侧梁",
+      "position": [
+        0.245,
+        1.304,
+        0.22000000000000003
+      ],
+      "scale": [
+        0.023,
+        0.018,
+        0.21
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#a3b5be",
+      "visible": true,
+      "locked": false,
+      "layer": "封口机",
+      "collision": false
+    }
+  ],
+  "definitions": {},
+  "settings": {
+    "snap": 1,
+    "rotateSnap": 15,
+    "groundHeight": 0.16
+  },
+  "design": null,
+  "notes": [
+    "Equipment geometry study, not a finished playable native level.",
+    "All dimensions estimated; primitive geometry and colors only, no PBR mesh import.",
+    "Static geometry export; motion-parts.json is a handoff, not executable animation.",
+    "Existing room and appliance locations retained; other equipment placeholders remain."
+  ]
+}

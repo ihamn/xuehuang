@@ -733,8 +733,8 @@ function V.sync(v, s)
       local slot = S[st.id]
       if slot then
         local ss = V.stationState(s, st.id)
-        if ss == 'work' then busy[#busy + 1] = kk(st.id, st.key) .. ' ' .. st.name:sub(1, 2)
-        elseif ss == 'waiting' then waiting[#waiting + 1] = st.name:sub(1, 2) end
+        if ss == 'work' then busy[#busy + 1] = kk(st.id, st.key) .. ' ' .. clip(st.name, 2):gsub('…$', '')
+        elseif ss == 'waiting' then waiting[#waiting + 1] = clip(st.name, 2):gsub('…$', '') end
       end
     end
     local tipTxt
@@ -772,10 +772,10 @@ function V.sync(v, s)
         n, table.concat(names, ' · '), n > 3 and ' …' or '',
         kk('pack', '空格'))
       setText(v.pack.list, ph)
-      H.setColor(v.pack.hint, C.onColor[1], C.onColor[2], C.onColor[3], 255)
+      setStyle(v.pack.hint, nil, C.onColor)
     else
       setText(v.pack.list, '暂时没有要交付的')
-      H.setColor(v.pack.hint, C.dim[1], C.dim[2], C.dim[3], 255)
+      setStyle(v.pack.hint, nil, C.dim)
     end
   end
 
