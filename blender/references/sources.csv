@@ -23,3 +23,12 @@ S07,Shanghai office skyline,Gensler,实景图片,https://www.gensler.com/offices
 S08,上海东方明珠广播电视塔,上海市文旅推广网,地标高度,https://www.meet-in-shanghai.net/cn/pudong-new-area/shanghai-oriental-pearl-radio-and-television-tower-248684/,2026-11-08,高度468米,地标高度校正,非施工图
 S09,东方明珠首次大清洗现场报道,中国网,球体层位参考,https://www.china.com.cn/newphoto/2013-10/29/content_30430734.htm,2026-11-08,正文包含球体高度范围,球体层位比例修正,过渡与宽度混合仍为视觉近似
 S10,东方明珠塔（1994年）,上海市土木工程学会,建筑结构资料,https://www.cnssce.org/50/201308/1220.html,2026-11-08,正文包含名义球直径与柱径,球体半径参考,不是完整幕墙施工图；环带与格构仍为估计
+W01,至冬饮品店第二版概念图,项目自制,画风,../../docs/winter-shop-concept-02.png,2026-12-12,项目本地,配色和构图,不是实机截图
+W02,原生材质样品,星构素材库,参考,../../docs/winter-assets-b.png,2026-12-12,本地预览,道具轮廓,未复用模型
+W03,沉浸式体验蜜雪冰城总部旗舰店,B站,顾客视角,https://www.bilibili.com/video/BV1uf5EzdE9y/,2026-12-12,抽帧,02分42秒图形菜单及05分23秒货架,非尺寸来源
+W04,蜜雪冰城超大旗舰店太适合打卡了,B站,顾客视角,https://www.bilibili.com/video/BV16DcRenECn/,2026-12-12,抽帧,8至11秒视觉焦点和灯带以及20秒层架,非布局复刻
+W05,沉浸式打卡蜜雪冰城总部旗舰店,B站,顾客视角,https://www.bilibili.com/video/BV1MnHrziEVM/,2026-12-12,抽帧,02分01秒商品陈列,仅研究陈列密度
+W06,简米月刊第99期第10页,简米,门店设计,https://www.jeremycn.com/public/uploads/files/20201031/802e639476f4e4524736c68fdf9c74f2.pdf#page=5,2026-12-13,已查看图版,顾客立面及菜单分区,历史方案非实测
+W07,霸王茶姬TEA BAR空间升级,尚洋艺术,门店设计,https://m.thepaper.cn/newsDetail_forward_26454660,2026-12-13,设计说明,统一设备饰面,不同品牌
+W08,CRMR72-30M,Hoshizaki,设备规格,https://www.hoshizaki.com/docs/color-specs/CRMR72-30M.pdf,2026-12-13,厂商图纸,容器与工作边,三明治台非茶饮标准
+W09,Linea Classic S,La Marzocco,设备规格,https://www.lamarzocco.com/it/wp-content/uploads/2025/05/product_brochure_linea_classic_s_eng.pdf,2026-12-13,双头规格,咖啡机比例,非门店同款
