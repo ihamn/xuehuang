@@ -185,6 +185,8 @@ const hand={position:new T.Vector3()},markPoint=new T.Vector3()
 let stride=0,sensitivity=defaultSpeed
 try{sensitivity=speedValue(localStorage.getItem('shop11.look'))}catch{}
 const nav={
+ capture:()=>captureMouse(),
+ release:()=>releaseMouse(),
  get position(){return player.position},
  get sensitivity(){return sensitivity},
  set sensitivity(value){
@@ -239,18 +241,55 @@ document.querySelectorAll('#spots button').forEach((b,i)=>b.onclick=()=>spot(i))
 document.querySelectorAll('#hours button').forEach((b,i)=>b.onclick=()=>time(i))
 onkeydown=e=>{
  if(e.code==='Escape')keys={}
+ if(e.code==='KeyC'&&!shift?.paused&&(!shift||shift.active)){
+  if(!e.repeat){
+   if(looking)releaseMouse()
+   else captureMouse()
+  }
+  return
+ }
+ if(e.code==='Escape'&&(!shift||shift.walking)){releaseMouse();return}
  if(shift?.key(e))return
  if(shift&&e.code==='KeyR'){if(shift.walking)spot(1);return}
  if(e.code==="KeyE"&&!e.repeat)machine.down();keys[e.code]=1;if(e.code==='KeyR')spot(0)};onkeyup=e=>{keys[e.code]=0;if(e.code==='KeyE')machine.up()};onblur=()=>{keys={};machine.up(undefined,true)}
-let dragX,dragY
+// Use relative mouse deltas for continuous turns. Embedded browsers may deny
+// pointer lock, so ordinary mouse movement must also work without a held button.
+let looking=false,locked=false
+function captureMouse(){
+ looking=true
+ if(document.pointerLockElement===el)return
+ try{el.requestPointerLock?.()?.catch(()=>{})}catch{}
+}
+function releaseMouse(){
+ looking=false
+ if(document.pointerLockElement===el)document.exitPointerLock()
+}
+document.addEventListener('pointerlockchange',()=>{
+ const wasLocked=locked
+ locked=document.pointerLockElement===el
+ if(locked&&!looking)document.exitPointerLock()
+ if(wasLocked&&!locked&&looking){
+  looking=false;keys={}
+  shift?.unlock()
+ }
+})
 el.onpointerdown=e=>{
- drag=e.pointerId;dragX=e.clientX;dragY=e.clientY;el.setPointerCapture(drag)
+ if(e.pointerType==='mouse'){
+  if(!shift||shift.active)captureMouse()
+  return
+ }
+ drag=e.pointerId;el.setPointerCapture(drag)
 }
 el.onlostpointercapture=()=>drag=null
 el.onpointermove=e=>{
- if(drag!==e.pointerId)return
- const dx=e.clientX-dragX,dy=e.clientY-dragY
- dragX=e.clientX;dragY=e.clientY
+ if(e.pointerType!=='mouse'&&drag===e.pointerId)look(e.movementX,e.movementY)
+}
+document.addEventListener('mousemove',e=>{
+ if(!looking||(!locked&&e.target!==el))return
+ if(shift&&!shift.canMove)return
+ look(e.movementX,e.movementY)
+})
+function look(dx,dy){
  const gain=.004*sensitivity
  if(manual){
   player.rotation.y-=dx*gain
@@ -276,6 +315,7 @@ const machine=cycle(s,paint,moving,hardware,spot,haze,gauge,clock)
 const initial=Number(new URLSearchParams(location.search).get('view'))
 spot(views[initial]?initial:0);time(2)
 if(running)shift=shiftUI(machine,spot,time,showBatch,clock,nav)
+else looking=true
 let last=performance.now()
 function free(x,z){return Math.abs(x)<5.12&&z<5.55&&z> -1.37&&!(Math.abs(x)<3.84&&z>-.46+frontShift&&z<1.32+frontShift)&&!(Math.abs(x)>4.23&&z>3.12)}
 function draw(now){

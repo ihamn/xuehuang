@@ -11,7 +11,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
  shell.id='shift'
  shell.innerHTML=`
  <section id="ledger"><span class="flourish">✧</span> 雪皇的后厨 <em id="period">营业前</em><strong id="timer">05:00</strong>
- <span id="recenter">WASD 移动　F 交互　E 操作</span><span id="takings"></span><button id="pause">暂停</button></section>
+ <span id="recenter">WASD 移动　F 交互　E 操作　C 光标</span><span id="takings"></span><button id="pause">暂停</button></section>
  <section id="orders"></section>
  <div id="waypoint" hidden></div><div id="notice" role="status"></div>
  <section id="task"><span id="instruction"></span><button id="serve"></button></section>
@@ -60,11 +60,11 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   showBatch(-1);spot(0);skyAt(0)
   dialog(`<h1>今天，你当班</h1><p>接单贴杯，按提示调饮。封好后移到取餐垫，同单凑齐再叫号。火麒麟直接交棒。</p>
    <div class="rule"><span>营业 5 分钟</span><span>日租 ¥100</span><span>收尾 45 秒</span></div>
-   <p><kbd>WASD</kbd> 走动，拖动环顾。靠近并面向标记按 <kbd>F</kbd> 交互，工位内按 <kbd>E</kbd> 操作，完成后自动退出。萃取期间可以接别单。<kbd>Esc</kbd> 暂停。</p>`,'开门营业　→',start)
+   <p><kbd>WASD</kbd> 走动，移动鼠标环顾。靠近并面向标记按 <kbd>F</kbd> 交互，工位内按 <kbd>E</kbd> 操作，完成后自动退出。按 <kbd>C</kbd> 切换光标选单。<kbd>Esc</kbd> 暂停。</p>`,'开门营业　→',start)
   card.insertAdjacentHTML('beforeend','<a href="?practice">先练习单杯</a>')
  }
  function start(){
-  nav.start();day=new Day();previous=clock();paused=false;curtain.hidden=true
+  nav.capture();nav.start();day=new Day();previous=clock();paused=false;curtain.hidden=true
   cards.clear();$('orders').replaceChildren();$('notice').textContent='';skyAt(0)
   front();render()
  }
@@ -120,7 +120,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   if(day.finished)finish()
  }
  function finish(){
-  nav.enter();mode='report';skyAt(2);task.hidden=true;panel.hidden=true
+  nav.release();nav.enter();mode='report';skyAt(2);task.hidden=true;panel.hidden=true
   $('orders').replaceChildren();$('notice').textContent=''
   spot(1);machine.begin({number:'—',name:'休息',part:''});showBatch(-1)
   const rate=day.served/Math.max(1,day.history.length)
@@ -130,7 +130,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
    <div class="bill"><div>营业收入 <strong>¥${day.sales}</strong></div><div>流失扣款 <strong>−¥${day.sales-day.cash}</strong></div>
    <div>当日房租 <strong>−¥100</strong></div><div>净收入 <strong>¥${day.profit}</strong></div></div>
    <p>辛苦了。窗外下雪了，去看看吧。</p>`,'下班看雪　→',()=>{
-    mode='walk';curtain.hidden=true;render()
+    mode='walk';curtain.hidden=true;nav.capture();render()
    })
   card.insertAdjacentHTML('beforeend','<button id="again">再上一班</button>')
   $('again').onclick=start
@@ -139,10 +139,10 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   if(!day||day.finished)return
   if(!paused){
    machine.up(clock(),true)
-   paused=true
+   paused=true;nav.release()
    dialog('<h1>休息一下</h1><p>计时、顾客耐心和机器都已暂停。</p>','继续营业',pause)
    card.insertAdjacentHTML('beforeend','<a href="?shift">重新开店</a>')
-  }else{paused=false;previous=clock();curtain.hidden=true}
+  }else{paused=false;previous=clock();curtain.hidden=true;nav.capture()}
  }
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&!paused)pause()})
  function render(){
@@ -150,7 +150,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   if(!day)return
   if(mode==='walk'){
    text($('period'),'已下班');text($('timer'),'雪夜');text($('pause'),'再上一班')
-   task.hidden=false;text($('instruction'),'WASD 走动　拖动环顾　滚轮变焦');serve.hidden=false
+   task.hidden=false;text($('instruction'),'WASD 走动　鼠标环顾　C 光标　滚轮变焦');serve.hidden=false
    serve.disabled=false;text(serve,'回到拱窗');return
   }
   text($('pause'),'暂停')
@@ -210,6 +210,8 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
    if(o)return {number:o.number,elapsed:30+day.time-o.until}
    return null
   },
+  get active(){return !paused&&mode!=='intro'&&mode!=='report'},
+  unlock(){if(!paused&&mode!=='walk')pause()},
   get paused(){return paused},
   get canMove(){return ['queue','route','walk'].includes(mode)&&!paused},
   get carried(){
@@ -219,7 +221,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   },
   get walking(){return mode==='walk'},
   key(e){
-   if(e.code==='Escape'){pause();return true}
+   if(e.code==='Escape'){if(!e.repeat)pause();return true}
    if(paused||mode==='report'||mode==='intro')return true
    if(e.code==='KeyF'){if(!e.repeat&&mode!=='walk')click();return true}
    if(e.code==='KeyE'&&mode!=='make')return true
