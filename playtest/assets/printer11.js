@@ -59,7 +59,7 @@ export function wrapGeometry(radius=.0393,taper=.10625){
 
 // The slot is on the right, clear of the display. The roll bends over the
 // employee side of the island (world Z = .90, top Y = 1.045).
-const slotX=.078,slotZ=.111,slotY=.208
+const slotX=.078,slotZ=.111,slotY=.208,stickerLift=.0006
 // Feed towards the employee, print side up. Local -Y on the sticker
 // follows the stock, local +Z points away from the outside of the roll.
 const slope=.26,feedY=-Math.sin(slope),feedZ=Math.cos(slope)
@@ -225,17 +225,15 @@ export function printer(scene,paint){
   }
   return strip
  }
- // Expose the leading edge without scaling the printed content.
- function feed(strip,now,index){
+ // Each order occupies a consecutive length of the same backing. New stock
+ // emerging from the slot pushes earlier labels towards its free end.
+ function feed(strip,now,offset){
   const {time}=strip.userData
   const progress=Math.min(1,(now-time)/(490*strip.children.length))
-  if(strip.userData.index===index&&strip.userData.done)return false
+  if(strip.userData.offset===offset&&strip.userData.done)return false
   strip.userData.exposed=progress*pitch*strip.children.length
-  strip.userData.index=index;strip.userData.done=progress===1
-  strip.rotation.z=.14*index;strip.position.x=slotX-.012*index
-  const lift=.001-index*.002
-  strip.position.y=slotY+feedZ*lift
-  strip.position.z=slotZ-feedY*lift
+  strip.userData.offset=offset;strip.userData.done=progress===1
+  strip.position.set(slotX,slotY+feedY*offset+feedZ*stickerLift,slotZ+feedZ*offset-feedY*stickerLift)
   strip.children.forEach((paper,i)=>{
    const edge=pitch*(progress*strip.children.length-i)
    const height=Math.min(labelHeight,Math.max(0,edge))
@@ -294,9 +292,13 @@ export function printer(scene,paint){
    const top=stack.get(preferred)
    if(top)papers.unshift(...papers.splice(papers.indexOf(top),1))
    screen(papers.length?'#'+papers[0].userData.number:'----')
-   let feeding=false
-   papers.forEach((strip,i)=>{if(feed(strip,now,i))feeding=true})
-   liner.frame(now,papers[0]?.userData.exposed??0)
+   let feeding=false,exposed=0
+   for(let i=papers.length-1;i>=0;i--){
+    const strip=papers[i]
+    if(feed(strip,now,exposed))feeding=true
+    exposed+=strip.userData.exposed
+   }
+   liner.frame(now,exposed)
    led.color.setHex(feeding&&Math.floor(now/75)%2?0xffb852:0x71e9cc)
   }
  }

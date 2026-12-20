@@ -4,6 +4,40 @@ import {Day} from '../assets/day11.js'
 import * as T from 'three'
 import {pendingLabels,printer,labelWidth,labelHeight,wrapGeometry} from '../assets/printer11.js'
 
+test('多单共用一条蓝底纸，进纸、切单和撕纸时白签都排在正面',()=>{
+ const scene=new T.Scene()
+ const ctx={fillText(){},fillRect(){},createRadialGradient(){return {addColorStop(){}}}}
+ const pos=printer(scene,draw=>{draw(ctx);return new T.Texture({getContext:()=>ctx})})
+ pos.mute(true);pos.start()
+ const queue=['037','038','039'].map(number=>({number,items:[1],count:0,stage:'waiting'}))
+ const blue=scene.getObjectByName('Blue release liner')
+ function check(order){
+  const normal=new T.Vector3(0,0,1).applyQuaternion(pos.take(order[0]).rotation)
+  const along=new T.Vector3(0,-1,0).applyQuaternion(pos.take(order[0]).rotation)
+  const origin=blue.getWorldPosition(new T.Vector3())
+  let edge=0
+  for(const o of order.toReversed()){
+   const delta=pos.take(o).position.sub(origin)
+   const height=scene.getObjectByName('Thermal printer').children.find(c=>c.userData.number===o.number).userData.exposed
+   assert.ok(delta.dot(normal)>0)
+   assert.ok(Math.abs(delta.dot(along)-edge-height/2)<1e-6)
+   assert.ok(Math.abs(delta.dot(new T.Vector3().crossVectors(normal,along)))<1e-6)
+   edge+=height
+  }
+ }
+ const [first,second,third]=queue
+ pos.frame([first],0);pos.frame(queue,600);pos.frame(queue,845)
+ check(queue)
+ pos.frame(queue,1200,third)
+ check([third,first,second])
+ assert.ok(pos.tear(1200))
+ pos.frame(queue,1650,third)
+ check([third,first,second])
+ third.stage='working'
+ pos.frame(queue,1700)
+ check([first,second])
+})
+
 test('蓝底纸积长后越过台沿并回卷，撕底纸不动待贴签或已贴杯',()=>{
  const scene=new T.Scene()
  const ctx={fillText(){},fillRect(){},createRadialGradient(){return {addColorStop(){}}}}
