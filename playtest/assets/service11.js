@@ -1,3 +1,4 @@
+import {wrapGeometry} from './printer11.js'
 import {frontShift} from './aisle11.js'
 import * as T from 'three'
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js'
@@ -158,7 +159,7 @@ export function dress(s,paint,art,names){
   for(let j=0;j<6;j++)box(x,1.09+j*.028,-1.896,j%2?.026:.046,.003,.003,paper)
  }
  for(let j=0;j<3;j++)box(.724,1.059+j*.021,-2.211,.226,.023,.168,ink,.011).rotation.y=.08*j
- show.pickup=(items,num)=>{
+ show.pickup=(items,num,labels)=>{
   show(-1)
   const signCtx=pickupSign.image.getContext('2d')
   pickupSign.original??=signCtx.getImageData(0,0,768,320)
@@ -169,14 +170,19 @@ export function dress(s,paint,art,names){
   items.forEach((id,j)=>{
    const {parts,ticket}=products[id]
    for(const o of parts){
-    if(o.material===ticket)o.rotation.y=Math.PI
+    if(o.material===ticket){
+     if(!o.userData.wrapped){
+      o.geometry.dispose()
+      o.geometry=wrapGeometry(.0408,.094)
+      o.scale.setScalar(1)
+      o.userData.wrapped=true
+      ticket.map.dispose()
+     }
+     ticket.map=labels[j]
+     o.rotation.y=Math.PI
+    }
     o.visible=true;o.position.x=1.52+.18*(j-(items.length-1)/2);o.position.z=.66
    }
-   const g=ticket.map.image.getContext('2d')
-   g.fillStyle='#fffaf2';g.fillRect(0,0,384,75);g.fillRect(0,139,384,49)
-   g.fillStyle='#132f46';g.font='bold 61px Arial';g.fillText('# '+num,16,64)
-   g.font='bold 38px Arial';g.fillText((j+1)+'/'+items.length,278,58)
-   g.font='34px Microsoft YaHei';g.fillText('外带 · 已封口',16,176);ticket.map.needsUpdate=true
   })
  }
  // Keep completed cups of a parked multi-cup order visible while the pad is reused.
@@ -188,8 +194,7 @@ export function dress(s,paint,art,names){
    for(const part of parts){
     const copy=part.clone()
     if(part.material===ticket){
-     const canvas=ticket.map.image
-     copy.material=print(g=>g.drawImage(canvas,0,0),canvas.width,canvas.height)
+     copy.material=ticket.clone()
      copy.userData.heldLabel=true
     }
     copy.position.x-=.36
@@ -203,7 +208,7 @@ export function dress(s,paint,art,names){
    if(o.stage==='stored')continue
    front.remove(group)
    for(const part of group.children)if(part.userData.heldLabel){
-    part.material.map.dispose();part.material.dispose()
+    part.material.dispose()
    }
    held.delete(o)
   }

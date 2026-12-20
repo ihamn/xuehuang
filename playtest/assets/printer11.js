@@ -5,11 +5,12 @@ import {recipes} from './day11.js'
 
 // One strip per order, one detachable label per cup. Parked cups already have labels.
 const firstPending=o=>o.count+Number(o.stage!=='waiting'&&o.stage!=='next')
+function cupLabel(o,i){
+ return {number:o.number,part:(i+1)+'/'+o.items.length,name:recipes[o.items[i]][0]}
+}
 export function pendingLabels(o){
  const first=firstPending(o)
- return o.items.slice(first).map((id,i)=>({
-  number:o.number,part:(first+i+1)+'/'+o.items.length,name:recipes[id][0]
- }))
+ return o.items.slice(first).map((_,i)=>cupLabel(o,first+i))
 }
 
 function sound(){
@@ -42,28 +43,29 @@ function sound(){
  }
 }
 
-function printStrip(g,labels){
- for(const [i,line] of labels.entries()){
-  g.save();g.translate(0,i*640)
-  g.fillStyle='#fffcf2';g.fillRect(0,0,512,640)
-  g.fillStyle='#172f42';g.font='bold 34px Microsoft YaHei';g.fillText('霜 夜 茶 饮',30,58)
-  g.font='28px Consolas';g.textAlign='right';g.fillText('TAKE AWAY',480,56)
-  g.fillRect(28,80,456,4)
-  g.textAlign='left';g.font='bold 142px Arial';g.fillText('#'+line.number,22,226)
-  g.font='bold 48px Arial';g.textAlign='right';g.fillText(line.part,482,224)
-  g.textAlign='left';g.font='bold 56px Microsoft YaHei';g.fillText(line.name,27,324,462)
-  g.font='34px Microsoft YaHei';g.fillText(line.name==='白芝麻火麒麟'?'甜筒  /  交棒':'外带  /  封口',30,390)
-  g.fillRect(28,425,456,4)
-  const digits=line.number+line.part[0]
-  for(let j=0,x=35;x<471;j++){
-   const width=3+3*((Number(digits[j%4])+j*7)%4)
-   g.fillRect(x,465,width,80);x+=width+4+j%3
-  }
-  for(let x=0;x<512;x+=22)g.fillRect(x,619,11,2)
-  const shade=g.createLinearGradient(0,0,0,640)
-  shade.addColorStop(0,'#fffbef00');shade.addColorStop(.65,'#5a719610');shade.addColorStop(1,'#24334c49')
-  g.fillStyle=shade;g.fillRect(0,0,512,640);g.restore()
+// A single thermal sticker master, shared by the feed, cup, stand and pickup mat.
+export const labelWidth=.078, labelHeight=.035
+export function labelArt(g,line){
+ g.fillStyle='#fffef7';g.fillRect(0,0,780,350)
+ g.fillStyle='#121921';g.font='bold 124px Arial'
+ g.fillText('#'+line.number,31,124,305)
+ g.font='bold 69px Microsoft YaHei';g.fillText(line.name,342,83,411)
+ g.font='bold 61px Arial';g.fillText(line.part,344,150)
+ g.font='36px Microsoft YaHei';g.fillText('霜夜茶饮',584,144)
+ // Decorative thermal bars, keyed by order and cup sequence.
+ const digits=line.number+line.part[0]
+ for(let j=0,x=40;x<728;j++){
+  const digit=Number(digits[j%4])
+  const width=6*(1+(digit+j*7+Math.floor(j/4))%3)
+  g.fillRect(x,171,width,117);x+=width+6*(1+(digit+j)%2)
  }
+ g.font='bold 41px Consolas';g.textAlign='center'
+ g.fillText('0 0   '+line.number.split('').join(' ')+'   0 '+line.part[0],390,332)
+}
+
+export function wrapGeometry(radius=.0393,taper=.10625){
+ const arc=labelWidth/radius
+ return new T.CylinderGeometry(radius+taper*labelHeight/2,radius-taper*labelHeight/2,labelHeight,40,1,true,-arc/2,arc)
 }
 
 export function printer(scene,paint){
@@ -93,9 +95,9 @@ export function printer(scene,paint){
  box(0,.162,-.012,.274,.056,.258,ink,.016)
  box(0,.189,-.046,.246,.007,.156,deep)
  box(0,.193,-.046,.236,.006,.145,rim)
- box(0,.19,.068,.211,.012,.038,deep)
- box(0,.195,.047,.209,.009,.007,rim)
- box(0,.197,.088,.21,.008,.008,gold)
+ box(0,.19,.068,.118,.012,.038,deep)
+ box(0,.195,.047,.119,.009,.007,rim)
+ box(0,.197,.088,.12,.008,.008,gold)
  const led=new T.MeshBasicMaterial({color:0x71e9cc,toneMapped:false})
  box(0,.091,.14,.242,.073,.014,deep,.007)
  const display=paint(()=>{},768,208)
@@ -118,79 +120,93 @@ export function printer(scene,paint){
   display.needsUpdate=true
  }
  screen('----')
- const audio=sound(),stack=new Map()
+ const audio=sound(),stack=new Map(),masters=new Map()
  let audible=true
- function remove(strip){
-  root.remove(strip);strip.geometry.dispose();strip.material.map.dispose();strip.material.dispose()
+ function label(o,i=o.count){
+  if(!masters.has(o))masters.set(o,[])
+  const set=masters.get(o)
+  if(!set[i]){
+   const line=cupLabel(o,i)
+   set[i]=paint(g=>labelArt(g,line),780,350)
+   set[i].name='Ticket '+o.number+' '+line.part
+  }
+  return set[i]
  }
- function add(labels,time){
-  const geo=new T.PlaneGeometry(.16,.2,1,32)
-  const m=flat(paint(g=>printStrip(g,labels),512,640*labels.length))
-  m.side=T.DoubleSide
-  const strip=mesh(geo,m,0,.198,.067)
-  strip.frustumCulled=false
-  strip.userData={labels,time}
+ function remove(strip){
+  root.remove(strip)
+  for(const child of strip.children){child.geometry.dispose();child.material.dispose()}
+ }
+ const pitch=labelHeight
+ function add(o,time){
+  const strip=new T.Group()
+  strip.position.set(0,.198,.067);root.add(strip)
+  const first=firstPending(o)
+  strip.userData={first,time,number:o.number}
+  for(let i=first;i<o.items.length;i++){
+   const paper=new T.Mesh(new T.PlaneGeometry(labelWidth,labelHeight),flat(label(o,i)))
+   paper.material.side=T.DoubleSide;strip.add(paper)
+  }
   return strip
  }
- // Feed the leading edge first. Only reveal the printed part of the UV strip.
- function bend(strip,now,index){
-  const {labels,time}=strip.userData
-  const age=now-time
-  const progress=Math.min(1,age/(490*labels.length))
+ // Expose the leading edge without scaling the printed content.
+ function feed(strip,now,index){
+  const {time}=strip.userData
+  const progress=Math.min(1,(now-time)/(490*strip.children.length))
   if(strip.userData.index===index&&strip.userData.done)return false
-  strip.userData.index=index
-  strip.userData.done=progress===1
-  const length=.193*labels.length*progress
-  const {position,uv}=strip.geometry.attributes
-  strip.rotation.z=.20*index
+  strip.userData.index=index;strip.userData.done=progress===1
+  strip.rotation.z=.14*index;strip.position.x=-.012*index
   strip.position.z=.067-index*.006
-  for(let j=0;j<position.count;j+=2){
-   const u=j/(position.count-2),s=(1-u)*length
-   const curve=labels.length===1?3:1.75,theta=s*curve
-   const y=Math.sin(theta)/curve
-   const z=(1-Math.cos(theta))/curve+.012*s*Math.sin(14*age/1000)*(1-progress)
-   for(const i of [j,j+1]){
-    position.setY(i,y);position.setZ(i,z);uv.setY(i,1-u*progress)
+  strip.children.forEach((paper,i)=>{
+   const edge=pitch*(progress*strip.children.length-i)
+   const height=Math.min(labelHeight,Math.max(0,edge))
+   paper.visible=height>0
+   paper.position.y=.002+edge-height/2
+   const {position,uv}=paper.geometry.attributes
+   for(let j=0;j<4;j++){
+    position.setY(j,(j<2 ? .5 : -.5)*height)
+    uv.setY(j,j<2?1:1-height/labelHeight)
    }
-  }
-  position.needsUpdate=uv.needsUpdate=true
+   position.needsUpdate=uv.needsUpdate=true
+  })
   return progress<1
  }
  return {
+  label,
   start(){if(audible)audio.enable();this.clear()},
   pause(){audio.pause()},
   resume(){if(audible)audio.enable()},
   mute(value){audible=!value;if(value)audio.pause()},
   take(o){
-   const strip=stack.get(o)
-   if(!strip)return null
-   return strip.localToWorld(new T.Vector3(0,.09,.015))
+   const paper=stack.get(o)?.children[0]
+   return paper?{position:paper.getWorldPosition(new T.Vector3()),rotation:paper.getWorldQuaternion(new T.Quaternion())}:null
   },
   clear(){
-   for(const o of stack.values())remove(o)
-   stack.clear();screen('----');led.color.setHex(0x71e9cc)
+   for(const strip of stack.values())remove(strip)
+   for(const set of masters.values())set.forEach(map=>map.dispose())
+   masters.clear();stack.clear();screen('----');led.color.setHex(0x71e9cc)
   },
   frame(queue,now,preferred){
+   for(const [o,set] of masters)if(!queue.includes(o)){
+    set.forEach(map=>map.dispose());masters.delete(o)
+   }
    for(const [o,strip] of stack){
-    if(queue.includes(o)&&o.items.length-firstPending(o)===strip.userData.labels.length)continue
+    if(queue.includes(o)&&firstPending(o)===strip.userData.first)continue
     remove(strip);stack.delete(o)
     if(!queue.includes(o))continue
-    const left=pendingLabels(o)
-    if(left.length)stack.set(o,add(left,now-1000))
+    if(firstPending(o)<o.items.length)stack.set(o,add(o,now-1000))
     if(audible)audio.play(0)
    }
    for(const o of queue){
     if(stack.has(o)||firstPending(o)>=o.items.length)continue
-    const labels=pendingLabels(o)
-    if(!labels.length)continue
-    stack.set(o,add(labels,now));if(audible)audio.play(labels.length)
+    const strip=add(o,now)
+    stack.set(o,strip);if(audible)audio.play(strip.children.length)
    }
    const papers=queue.map(o=>stack.get(o)).filter(Boolean)
    const top=stack.get(preferred)
    if(top)papers.unshift(...papers.splice(papers.indexOf(top),1))
-   screen(papers.length?'#'+papers[0].userData.labels[0].number:'----')
+   screen(papers.length?'#'+papers[0].userData.number:'----')
    let feeding=false
-   papers.forEach((strip,i)=>{if(bend(strip,now,i))feeding=true})
+   papers.forEach((strip,i)=>{if(feed(strip,now,i))feeding=true})
    led.color.setHex(feeding&&Math.floor(now/75)%2?0xffb852:0x71e9cc)
   }
  }

@@ -1,3 +1,4 @@
+import {wrapGeometry,labelWidth} from './printer11.js'
 import {pickupZ} from './aisle11.js'
 import {bromKit,brewSteps,labText,labSlip,labNext,labCarry} from './brom11.js'
 import {newtonKit,appleSteps,appleNext,appleText,receipt,pushProfile,chargeTime,pressTime} from './newton11.js'
@@ -149,7 +150,8 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
   g.fillStyle='#fff9ed';g.fillRect(0,0,384,168);g.fillStyle='#192943';g.font='bold 56px Arial';g.fillText('# 032',16,62)
   g.font='bold 40px Microsoft YaHei';g.fillText('现萃速溶咖啡',16,126)
  },384,168)
- const ticket=mesh(cup,new T.CylinderGeometry(.0406,.0375,.029,40,1,true,-.69,1.38),print(label),0,.118,0)
+ const ticket=mesh(cup,wrapGeometry(),print(label),0,.118,0)
+ const wrapped=ticket.geometry.attributes.position.clone()
  const liquid=cylinder(cup,0,0,0,.040,1,brown,.025)
  const foam=cylinder(cup,0,0,0,.040,.003,cream)
  // Keep the unattended extraction visible when the player takes another order.
@@ -157,7 +159,8 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
  const parkedLiquid=parked.children[cup.children.indexOf(liquid)]
  const parkedFoam=parked.children[cup.children.indexOf(foam)]
  const parkedTicket=parked.children[cup.children.indexOf(ticket)]
- parkedTicket.material=print(paint(()=>{},384,168))
+ parkedTicket.geometry=wrapGeometry()
+ parkedTicket.material=print(label)
  parked.position.set(1.243,1.14,-2.088)
  parked.visible=false;scene.add(parked)
  const lidMap=paint(g=>{
@@ -195,24 +198,54 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
  const orchard=peachKit(scene,cup,paint,haze,moving,springTap)
  const newton=newtonKit(scene,cup,paint,greenTap),slip=$('slip')
  const lab=bromKit(scene,cup,paint)
- let order=null,shiftLabel=null
+ let order=null
+ const shiftLabel=print(label)
+ const coneTag=mesh(torch.product,wrapGeometry(.0336,.2656),shiftLabel,0,.086,0)
+ coneTag.visible=false
+ const sleeveShape=coneTag.geometry.attributes.position.clone()
+ const turn=new T.Quaternion(),offset=new T.Vector3(),worldTurn=new T.Quaternion()
+ function stick(tag,shape,now){
+  const t=ease(now-peel.start,0,415),arc=Math.sin(t*Math.PI)
+  const bend=ease(t,.53,1)
+  const pos=tag.geometry.attributes.position,uv=tag.geometry.attributes.uv
+  const center=tag===ticket ? .0393 : .0336
+  for(let i=0;i<pos.count;i++){
+   pos.setX(i,T.MathUtils.lerp((uv.getX(i)-.5)*labelWidth,shape.getX(i),bend))
+   pos.setZ(i,T.MathUtils.lerp(0,shape.getZ(i)-center,bend))
+  }
+  pos.needsUpdate=true
+  // Move the flat sticker from the slot, then wrap the edges around the cup.
+  const parent=tag.parent
+  parent.getWorldQuaternion(worldTurn).invert()
+  turn.copy(tag.quaternion)
+  tag.quaternion.copy(worldTurn).multiply(peel.origin.rotation).slerp(turn,t)
+  offset.set(0,0,center).applyQuaternion(turn).add(tag.position)
+  tag.position.copy(peel.origin.position).sub(parent.position).applyQuaternion(worldTurn).lerp(offset,t)
+  tag.position.y+=.083*arc
+  if(t===1){
+   pos.copyArray(shape.array)
+   tag.position.set(0,tag===ticket ? .118 : .086,0)
+   tag.quaternion.copy(turn)
+   peel=null
+  }
+ }
  let peel=null
  function begin(job,resume=false,origin=null){
-  peel=origin&&job.name!=='白芝麻火麒麟'?{origin,start:clock()}:null
-  ticket.position.set(0,.118,0);ticket.rotation.set(0,0,0);ticket.scale.setScalar(1)
+  peel=origin?{origin,start:clock()}:null
+  for(const [tag,shape] of [[ticket,wrapped],[coneTag,sleeveShape]]){
+   tag.geometry.attributes.position.copyArray(shape.array)
+   tag.geometry.attributes.position.needsUpdate=true
+   tag.position.set(0,tag===ticket ? .118 : .086,0)
+   tag.rotation.set(0,0,0)
+  }
+  coneTag.visible=!!job?.label&&job.name==='白芝麻火麒麟'
   reset();torch.control.reset()
   order=job
-  if(shiftLabel){shiftLabel.map.dispose();shiftLabel.dispose();shiftLabel=null}
+  shiftLabel.map=job?.label??label
   const num=job?.number??'032'
   ctx.fillStyle='#101f30';ctx.fillRect(0,0,365,128)
   ctx.fillStyle='#b7f5ee';ctx.font='bold 74px Consolas';ctx.fillText(num,42,105);screen.needsUpdate=true
   if(!job)return
-  shiftLabel=print(paint(g=>{
-   g.fillStyle='#fff9ed';g.fillRect(0,0,384,168);g.fillStyle='#192943'
-   g.font='bold 59px Arial';g.fillText('# '+num,16,62)
-   g.font='bold 39px Arial';g.fillText(job.part,274,59)
-   g.font='bold 40px Microsoft YaHei';g.fillText(job.name,16,131)
-  },384,168))
   if(station===10||job.name==='白芝麻火麒麟')torch.number(num)
   if(resume)set('full')
  }
@@ -376,8 +409,8 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
   if(brom)focus=labFocus
   if(station===10)cup.visible=false
   else if(!peach)cup.visible=true
-  ticket.material=shiftLabel??(brom?lab.label:apple?newton.label:peach?orchard.label:lemon?lemonLabel:coffeeLabel)
-  ticket.rotation.y=brom?-.21+.78*transfer:apple?-.16+.73*transfer:peach?-.88+1.46*transfer:lemon?1.68*(1-transfer):0
+  ticket.material=order?.label?shiftLabel:(brom?lab.label:apple?newton.label:peach?orchard.label:lemon?lemonLabel:coffeeLabel)
+  ticket.rotation.set(0,brom?-.21+.78*transfer:apple?-.16+.73*transfer:peach?-.88+1.46*transfer:lemon?1.68*(1-transfer):0,0)
   const ageOf=start=>start?(now-start)/1000:-1
   kit({active:lemon,count,hit:ageOf(hit),age:ageOf(ice),drop:ageOf(slice),water:ageOf(water),move:transfer,now})
   const fill=brom||lemon||peach||apple?0:brew?progress:state==='carry'||transfer>0||state==='full'?1:0
@@ -394,12 +427,7 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
   const seconds=background?.elapsed??t
   const level=background?ease(seconds,0,30):fill
   if(background){
-   if(parkedTicket.name!==background.number){
-    parkedTicket.name=background.number
-    const map=parkedTicket.material.map,g=map.image.getContext('2d')
-    g.fillStyle='#fff9ed';g.fillRect(0,0,384,168);g.fillStyle='#192943';g.font='bold 56px Arial';g.fillText('# '+background.number,16,62)
-    g.font='bold 40px Microsoft YaHei';g.fillText('现萃速溶咖啡',16,126);map.needsUpdate=true
-   }
+   parkedTicket.material.map=background.label
    parkedLiquid.scale.set(.65+.35*level,.143*level,.65+.35*level)
    parkedLiquid.position.y=.0715*level
    parkedFoam.position.y=.143*level;parkedFoam.scale.set(.65+.35*level,1,.65+.35*level)
@@ -420,17 +448,17 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
   })
   if(order&&station===10)phase.textContent=phase.textContent.replace('032',order.number)
   if(order&&(station===8||station===11))cup.visible=false
+  if(peel&&hand?.kind==='cone'){
+   coneTag.position.set(0,.086,0);coneTag.rotation.set(0,-.27,0)
+   stick(coneTag,sleeveShape,now)
+  }
   if(hand&&hand.kind!=='lit'&&hand.kind!=='cone'){
    cup.visible=true
    cup.position.copy(hand.position)
-   ticket.rotation.y=hand.yaw-.32
+   ticket.rotation.set(0,hand.yaw-.32,0)
    if(peel){
-    const t=ease(now-peel.start,0,385),arc=Math.sin(t*Math.PI)
-    ticket.position.copy(peel.origin).sub(cup.position).multiplyScalar(1-t)
-    ticket.position.y+=.118*t+.063*arc
-    ticket.rotation.z=-.25*arc
-    ticket.scale.setScalar(1+.95*(1-t))
-    if(t===1)peel=null
+    ticket.position.set(0,.118,0)
+    stick(ticket,wrapped,now)
    }
    if(hand.kind==='sealed'){
     discs[0].position.copy(cup.position);discs[0].position.y+=height+.0015
@@ -440,31 +468,28 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
  }
  // Park a visual copy on the staff edge of the mat. Keep the number independent of the active ticket.
  const stored=new Map()
- function storeCup(o,empty=false){
+ function storeCup(o,empty,map){
   const cone=o.items[o.count]===1
   const model=(cone?torch.product:cup).clone()
   model.visible=true
   const slot=[0,1,2].find(j=>![...stored.values()].some(v=>v.slot===j))
   model.position.set(1.16+.15*slot,1.06,pickupZ-.21)
   model.rotation.set(0,Math.PI,0)
-  if(!cone){
-   const index=cup.children.indexOf(ticket)
-   if(empty)model.children.forEach((child,i)=>child.visible=i<=index)
-   model.children[index].visible=false
-  }
-  const label=print(paint(g=>{
-   g.fillStyle='#fff7e8';g.fillRect(0,0,384,168);g.fillStyle='#142a3e'
-   g.font='bold 100px Arial';g.textAlign='center';g.fillText('#'+o.number,192,120)
-  },384,168))
-  const tag=mesh(model,new T.PlaneGeometry(.069,.032),label,0,.109,.043)
-  tag.rotation.x=-.12
+  const index=cone?torch.product.children.indexOf(coneTag):cup.children.indexOf(ticket)
+  if(empty)model.children.forEach((child,i)=>child.visible=i<=index)
+  const tag=model.children[index]
+  tag.visible=true
+  tag.geometry=cone?wrapGeometry(.0336,.2656):wrapGeometry()
+  tag.material=print(map)
+  tag.position.set(0,cone ? .086 : .118,0)
+  tag.rotation.set(0,0,0)
   scene.add(model)
-  stored.set(o,{model,label,tag,slot})
+  stored.set(o,{model,tag,slot})
  }
  function clearStored(){
-  for(const [o,{model,label,tag}] of stored){
+  for(const [o,{model,tag}] of stored){
    if(o.stage==='stored')continue
-   scene.remove(model);tag.geometry.dispose();label.map.dispose();label.dispose()
+   scene.remove(model);tag.geometry.dispose();tag.material.dispose()
    stored.delete(o)
   }
  }

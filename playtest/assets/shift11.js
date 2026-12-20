@@ -86,16 +86,20 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav,printer){
   spot(8);machine.begin({number:'—',name:'待接单',part:''})
   showBatch(-1);mode='queue';selected=null;nav.exit()
  }
+ function present(o){
+  const items=o.items.slice(0,o.count)
+  showBatch.pickup(items,o.number,items.map((_,i)=>printer.label(o,i)))
+ }
  function work(o,resume=false,saved=null){
   selected=o
   const i=o.items[o.count]
-  const job={name:name(i),number:o.number,part:(o.count+1)+'/'+o.items.length}
+  const job={name:name(i),number:o.number,part:(o.count+1)+'/'+o.items.length,label:printer.label(o)}
   // Carry an empty labelled cup before docking. No remote activation of the machine.
   const filled=saved===12||saved===13
   spot(filled?recipes[i][1]:resume?14:8)
   machine.begin(job,resume,!saved&&!resume?printer.take(o):null)
   if(filled)machine.restore(saved)
-  if(o.count)showBatch.pickup(o.items.slice(0,o.count),o.number)
+  if(o.count)present(o)
   leave(saved??(resume?13:recipes[i][1]))
  }
  function choose(o){
@@ -144,7 +148,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav,printer){
   const old=selected,next=priority,empty=mode==='pickup'
   const station=empty?recipes[old.items[old.count]][1]:target
   if(!day.store(next,station))return
-  machine.storeCup(old,empty)
+  machine.storeCup(old,empty,printer.label(old))
   if(old.count)showBatch.hold(old)
   front()
   if(desk(next)===8)choose(next)
@@ -170,7 +174,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav,printer){
     if(selected.items[0]===1)deliver()
     else{
      nav.enter();spot(11);machine.begin({number:selected.number,name:'取餐',part:''})
-     showBatch.pickup(selected.items.slice(0,selected.count),selected.number)
+     present(selected)
      mode='pickup'
      if(selected.stage==='ready')callAt=clock()+900
     }
@@ -289,7 +293,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav,printer){
  return {
   get background(){
    const o=day?.brewing
-   if(o)return {number:o.number,elapsed:30+day.time-o.until}
+   if(o)return {number:o.number,label:printer.label(o),elapsed:30+day.time-o.until}
    return null
   },
   get active(){return !paused&&mode!=='intro'&&mode!=='report'},
