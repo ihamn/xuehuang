@@ -5,12 +5,12 @@ const stamp=t=>[Math.floor(Math.ceil(t)/60),Math.ceil(t)%60].map(n=>String(n).pa
 const name=i=>recipes[i][0]
 const text=(el,value)=>{if(el.textContent!==value)el.textContent=value}
 
-export function shiftUI(machine,spot,light,showBatch,clock){
+export function shiftUI(machine,spot,light,showBatch,clock,returnToWork){
  const shell=document.createElement('main')
  shell.id='shift'
  shell.innerHTML=`
  <section id="ledger"><span class="flourish">✧</span> 雪皇的后厨 <em id="period">营业前</em><strong id="timer">05:00</strong>
- <span id="takings"></span><button id="pause">暂停</button></section>
+ <button id="recenter">WASD 走动 · R 看工位</button><span id="takings"></span><button id="pause">暂停</button></section>
  <section id="orders"></section>
  <div id="notice" role="status"></div>
  <section id="task"><span id="instruction"></span><button id="serve"></button></section>
@@ -19,6 +19,7 @@ export function shiftUI(machine,spot,light,showBatch,clock){
  document.body.classList.add('working')
  const card=$('card'),curtain=$('curtain'),task=$('task'),serve=$('serve'),panel=$('machine')
  let day,mode='intro',paused=false,previous=clock(),sky=-1,noticeUntil=0,selected=null
+ $('recenter').onclick=returnToWork
  const cards=new Map()
  const skyAt=i=>{if(i!==sky){sky=i;light(i)}}
  function message(value){
@@ -33,11 +34,11 @@ export function shiftUI(machine,spot,light,showBatch,clock){
   showBatch(-1);spot(0);skyAt(0)
   dialog(`<h1>今天，你当班</h1><p>接单贴杯，按提示调饮。封好后移到取餐垫，同单凑齐再叫号。火麒麟直接交棒。</p>
    <div class="rule"><span>营业 5 分钟</span><span>日租 ¥100</span><span>收尾 45 秒</span></div>
-   <p>按 <kbd>E</kbd> 或点金色按钮操作。萃取咖啡时可以先做下一单。<kbd>Esc</kbd> 暂停。</p>`,'开门营业　→',start)
+   <p>按 <kbd>E</kbd> 或点金色按钮操作。萃取时可先做下一单。<kbd>WASD</kbd> 走动，拖动环顾，<kbd>R</kbd> 回到当前工位。<kbd>Esc</kbd> 暂停。</p>`,'开门营业　→',start)
   card.insertAdjacentHTML('beforeend','<a href="?practice">先练习单杯</a>')
  }
  function start(){
-  day=new Day();previous=clock();paused=false;curtain.hidden=true
+  returnToWork();day=new Day();previous=clock();paused=false;curtain.hidden=true
   cards.clear();$('orders').replaceChildren();$('notice').textContent='';skyAt(0)
   front();render()
  }
@@ -89,7 +90,7 @@ export function shiftUI(machine,spot,light,showBatch,clock){
   render()
  }
  function finish(){
-  mode='report';skyAt(2);task.hidden=true;panel.hidden=true
+  returnToWork();mode='report';skyAt(2);task.hidden=true;panel.hidden=true
   $('orders').replaceChildren();$('notice').textContent=''
   spot(1);machine.begin({number:'—',name:'休息',part:''});showBatch(-1)
   const rate=day.served/Math.max(1,day.history.length)
@@ -171,12 +172,13 @@ export function shiftUI(machine,spot,light,showBatch,clock){
    return null
   },
   get paused(){return paused},
+  get canMove(){return mode!=='intro'&&mode!=='report'&&!paused},
   get walking(){return mode==='walk'},
   key(e){
    if(e.code==='Escape'){pause();return true}
    if(paused||mode==='report'||mode==='intro')return true
    if(e.code==='KeyE'&&mode!=='make'){if(!e.repeat&&mode!=='walk')click();return true}
-   return e.code==='KeyR'&&mode!=='walk'
+   return false
   },
   frame(now){
    const dt=(now-previous)/1000;previous=now

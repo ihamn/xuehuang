@@ -154,6 +154,26 @@ function time(i){
 }
 r.shadowMap.autoUpdate=false
 const views=[[3.65,4.78,-.62,.09],[4.22,1.83,.25,.21],[.65,2.18,-.8,-.14],[.27,-.82,.7,-.09],[-2.94,-.91,0,-.205],[-4.12,-.54,-.09,-.59],[3.37,-.59,.08,-.14],[3.32,1.61,-.18,-.18],[1.14,2.28,.18,-.24],[-2.98,1.49,0,.43],[-3.96,-.68,0,-.06],[1.51,-.55,3.14,-.29],[-.61,-.49,0,-.052],[3.47,-.94,-.575,-.226],[1.13,-.87,.06,-.135],[-.94,-.81,0,-.2]]
+// The recipe camera still animates the cup and torch while the player looks elsewhere.
+const player=c.clone()
+let manual=false
+function returnToWork(){
+ manual=false
+ document.body.classList.remove('roaming')
+}
+function walkAround(){
+ if(manual)return
+ manual=true
+ document.body.classList.add('roaming')
+ player.copy(c)
+ player.rotation.order='YXZ'
+ const p=player.position
+ p.y=1.55
+ p.z=T.MathUtils.clamp(p.z,-1.37,5.54)
+ if(Math.abs(p.x)<3.84&&p.z>-.46&&p.z<1.32)p.z=p.z<.43?-.46:1.32
+ player.fov=66
+ player.rotation.x=T.MathUtils.clamp(player.rotation.x,-.48,.48)
+}
 let yaw,pitch,drag,keys={},followRecipe=false
 function spot(i){followRecipe=i===6||i===5||i===15;machine.view(i);let [x,z,y,p]=views[i];c.position.set(x,i===7?1.42:i===13?1.95:1.55,z);yaw=y;pitch=p;c.fov=i===4?44:i===7?46:i===9?44:i===8?49:i===11?35:i===12?64:i===13?59:i===14?42:66;if(i===7&&version==='20'){
  c.position.set(3.18,1.351,1.93)
@@ -162,10 +182,20 @@ function spot(i){followRecipe=i===6||i===5||i===15;machine.view(i);let [x,z,y,p]
 c.updateProjectionMatrix();active('#spots',i)}
 document.querySelectorAll('#spots button').forEach((b,i)=>b.onclick=()=>spot(i))
 document.querySelectorAll('#hours button').forEach((b,i)=>b.onclick=()=>time(i))
-onkeydown=e=>{if(shift?.key(e))return;if(e.code==="KeyE"&&!e.repeat)machine.down();keys[e.code]=1;if(e.code==='KeyR')spot(0)};onkeyup=e=>{keys[e.code]=0;if(e.code==='KeyE')machine.up()};onblur=()=>{keys={};machine.up(undefined,true)}
+onkeydown=e=>{
+ if(e.code==='Escape')keys={}
+ if(shift?.key(e))return
+ if(shift&&e.code==='KeyR'){if(shift.walking)spot(1);else returnToWork();return}
+ if(e.code==="KeyE"&&!e.repeat)machine.down();keys[e.code]=1;if(e.code==='KeyR')spot(0)};onkeyup=e=>{keys[e.code]=0;if(e.code==='KeyE')machine.up()};onblur=()=>{keys={};machine.up(undefined,true)}
 el.onpointerdown=e=>{drag=e.pointerId;el.setPointerCapture(drag)};el.onlostpointercapture=()=>drag=null
-el.onpointermove=e=>{if(drag===e.pointerId){yaw+=e.movementX*.004;pitch=T.MathUtils.clamp(pitch-e.movementY*.004,-1.38,1.38)}}
-el.onwheel=e=>{c.fov=T.MathUtils.clamp(c.fov+e.deltaY*.035,20,83);c.updateProjectionMatrix()}
+el.onpointermove=e=>{if(drag===e.pointerId){
+ if(manual){
+  player.rotation.y-=e.movementX*.004
+  player.rotation.x=T.MathUtils.clamp(player.rotation.x-e.movementY*.004,-1.38,1.38)
+  return
+ }
+ yaw+=e.movementX*.004;pitch=T.MathUtils.clamp(pitch-e.movementY*.004,-1.38,1.38)}}
+el.onwheel=e=>{const lens=manual?player:c;lens.fov=T.MathUtils.clamp(lens.fov+e.deltaY*.035,20,83);lens.updateProjectionMatrix()}
 let batch=0
 const change=document.querySelector('#batch')
 change.onclick=()=>{
@@ -179,7 +209,7 @@ const clock=()=>running?gameTime:performance.now()
 const machine=cycle(s,paint,moving,hardware,spot,haze,gauge,clock)
 const initial=Number(new URLSearchParams(location.search).get('view'))
 spot(views[initial]?initial:0);time(2)
-if(running)shift=shiftUI(machine,spot,time,showBatch,clock)
+if(running)shift=shiftUI(machine,spot,time,showBatch,clock,returnToWork)
 let last=performance.now()
 function free(x,z){return Math.abs(x)<5.12&&z<5.55&&z> -1.37&&!(Math.abs(x)<3.84&&z>-.46&&z<1.32)&&!(Math.abs(x)>4.23&&z>3.12)}
 function draw(now){
@@ -187,12 +217,21 @@ function draw(now){
  if(shift?.paused){last=real;requestAnimationFrame(draw);return}
  if(shift){gameTime+=Math.max(0,real-last);now=gameTime}
  let dt=Math.max(0,Math.min(.06,(real-last)/1000));last=real
- let f=(keys.KeyW||0)-(keys.KeyS||0),a=(keys.KeyD||0)-(keys.KeyA||0),p=c.position
- if((f||a)&&(!shift||shift.walking)){active('#spots',-1);let k=dt*2/Math.hypot(f,a),x=p.x+k*(f*Math.sin(yaw)+a*Math.cos(yaw)),z=p.z+k*(-f*Math.cos(yaw)+a*Math.sin(yaw));if(free(x,p.z))p.x=x;if(free(p.x,z))p.z=z}
+ const f=(keys.KeyW||0)-(keys.KeyS||0),a=(keys.KeyD||0)-(keys.KeyA||0)
+ if((f||a)&&(!shift||shift.canMove)){
+  if(shift&&!shift.walking)walkAround()
+  active('#spots',-1)
+  const p=manual?player.position:c.position,heading=manual?-player.rotation.y:yaw
+  const k=dt*2/Math.hypot(f,a)
+  const x=p.x+k*(f*Math.sin(heading)+a*Math.cos(heading))
+  const z=p.z+k*(-f*Math.cos(heading)+a*Math.sin(heading))
+  if(free(x,p.z))p.x=x
+  if(free(p.x,z))p.z=z
+ }
  c.rotation.set(pitch,-yaw,0,'YXZ')
  if(flakes.visible){for(let i=1;i<points.length;i+=3)points[i]=(points[i]+9-dt*.55)%9;snow.attributes.position.needsUpdate=true}
  const transfer=machine.update(now,c,shift?.background)
- if(transfer!==null&&!drag){
+ if(transfer!==null&&(!drag||manual)){
   const l=machine.lemon()
   c.position.set(l?-2.94+6.41*transfer:1.13+2.34*transfer,1.55+.4*transfer,l?-.91-.03*transfer:-.87-.07*transfer)
   yaw=l?-.575*transfer:.06-.635*transfer
@@ -202,7 +241,7 @@ function draw(now){
   if(transfer>.98){active('#spots',13);machine.view(13)}
  }
  const focus=machine.focus()
- if(focus&&!drag&&(focus.track||followRecipe)){
+ if(focus&&(!drag||manual)&&(focus.track||followRecipe)){
   followRecipe=focus.track
   c.position.copy(focus.camera)
   c.rotation.order='YXZ';c.lookAt(focus.target)
@@ -211,7 +250,10 @@ function draw(now){
  }
  shift?.frame(now)
  const detail=machine.detail()
- if(detail&&!drag){
+ if(manual){
+  player.aspect=c.aspect;player.updateProjectionMatrix()
+  r.render(s,player)
+ }else if(detail&&!drag){
   const base=c.fov
   c.fov=base*(1-.44*detail);c.updateProjectionMatrix()
   c.rotation.x-=.127*detail

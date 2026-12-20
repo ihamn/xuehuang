@@ -44,3 +44,7 @@ body.working header,body.working footer,body.working #resetRun,body.working #spe
  #card{padding:22px}#card h1{font-size:25px}#serve{padding:9px}
 }
 @media(max-width:550px){#ledger em{display:none}#takings{font-size:10px}#orders{width:115px}#task{flex-wrap:wrap;justify-content:center}#orders small{font-size:10px}}
+#recenter{font-size:12px;color:#cce1ed;padding:6px 10px;border-radius:8px}
+body.roaming #recenter{background:var(--warm);color:var(--ink)}
+#shift[data-mode=walk] #recenter{display:none}
+@media(max-width:760px){#recenter{position:absolute;top:100%;right:0;background:var(--ink)}}
