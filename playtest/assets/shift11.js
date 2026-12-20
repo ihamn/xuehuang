@@ -11,7 +11,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
  shell.id='shift'
  shell.innerHTML=`
  <section id="ledger"><span class="flourish">✧</span> 雪皇的后厨 <em id="period">营业前</em><strong id="timer">05:00</strong>
- <span id="recenter">WASD 移动　F 交互　E 操作　1–3 选单　C 光标</span><span id="takings"></span><button id="pause">暂停</button></section>
+ <span id="recenter"></span><span id="takings"></span><button id="pause">暂停</button></section>
  <section id="orders"></section>
  <div id="waypoint" hidden></div><div id="notice" role="status"></div>
  <section id="task"><span id="instruction"></span><button id="serve"></button></section>
@@ -62,7 +62,8 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   showBatch(-1);spot(0);skyAt(0)
   dialog(`<h1>今天，你当班</h1><p>接单贴杯，按提示调饮。封好后放上取餐垫，同单凑齐自动叫号。火麒麟直接交棒。</p>
    <div class="rule"><span>营业 5 分钟</span><span>日租 ¥100</span><span>收尾 45 秒</span></div>
-   <p><kbd>WASD</kbd> 走动，移动鼠标环顾。靠近并面向工位，按 <kbd>F</kbd> 直接执行提示动作。后续手动步骤按提示用 <kbd>E</kbd>。按 <kbd>1–3</kbd> 选单，或按 <kbd>C</kbd> 点小票。端杯时可回取餐垫暂存。<kbd>Esc</kbd> 暂停。</p>`,'开门营业　→',start)
+   <p><kbd>WASD</kbd> 走动，移动鼠标环顾。面向工位按 <kbd>F</kbd> 交互，按提示用 <kbd>E</kbd> 操作。<kbd>Esc</kbd> 暂停。</p>
+   <p>按小票上的 <kbd>1 / 2 / 3</kbd>，或按 <kbd>C</kbd> 后点小票。在取餐垫前直接接单或换杯，离开前台可预选下一单。</p>`,'开门营业　→',start)
   card.insertAdjacentHTML('beforeend','<a href="?practice">先练习单杯</a>')
  }
  function start(){
@@ -96,16 +97,31 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   work(o,resume,saved)
   render()
  }
+ function canPark(){
+  return (mode==='route'&&target!==8)||(mode==='pickup'&&selected.stage==='next')
+ }
  function switching(){
-  return priority&&day.canStart(priority)&&
-   ((mode==='route'&&target!==8)||(mode==='pickup'&&selected.stage==='next'))
+  return priority&&day.canStart(priority)&&canPark()
+ }
+ // The ticket and its shortcut share the same range and facing checks as F.
+ function directAction(o){
+  if(mode==='queue'&&available(desk(o)))return o.stage==='brewed'?'取咖啡':o.stage==='stored'?'取回续做':'接单'
+  if(canPark()&&available(8))return desk(o)===14?'暂存，去取咖啡':'暂存并换单'
+  return ''
  }
  function pick(o){
   if(!o||paused||day.finished)return
-  if(o===selected||o===priority){
-   priority=null;message('已取消优先单')
+  if(o===selected){
+   message(priority?'已取消优先单':'正在制作 #'+o.number)
+   priority=null
   }else if(!day.canStart(o)){
    message(o.stage==='brewing'?'萃取还没结束，完成后可取杯':'咖啡机正在使用中')
+  }else if(directAction(o)){
+   priority=o
+   click()
+   return
+  }else if(o===priority){
+   priority=null;message('已取消优先单')
   }else{
    priority=o
    const hint=mode==='make'?'先完成当前工位':switching()?'回取餐垫按 F 暂存换单':selected?'交付后优先制作':desk(o)===14?'到咖啡机按 F 取杯':'到取餐垫按 F 确认'
@@ -193,6 +209,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
    serve.disabled=false;text(serve,'回到拱窗');return
   }
   text($('pause'),'暂停')
+  text($('recenter'),mode==='make'?'E 操作　1–3 预选下一单　C 光标':'WASD 移动　F 交互　E 操作　1–3 切单　C 光标')
   text($('period'),day.finished?'已打烊':day.closing?'清场 · 耐心冻结':['午班','日暮','晚班'][sky])
   text($('timer'),stamp(day.left));text($('takings'),'¥'+day.cash+'　'+day.cups+' 份　连单 ×'+day.combo)
   if(day.finished)return
@@ -210,7 +227,9 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
    text(node.querySelector('kbd'),String(day.queue.indexOf(o)+1))
    node.disabled=!pickable&&!(o===selected&&priority)
    node.classList.toggle('priority',priority===o)
-   text(node.querySelector('b'),priority===o?'优先 · 再按取消':pickable?(o.stage==='stored'?'选中续做':selected?'选为下一单':'选择此单'):o.stage==='waiting'?'等待咖啡机':'')
+   const direct=pickable&&directAction(o)
+   const hint=direct||(priority===o?'已预选 · 再按取消':pickable?'预选':o.stage==='waiting'?'等待咖啡机':'')
+   text(node.querySelector('b'),hint)
    node.classList.toggle('current',day.active===o)
    node.classList.toggle('urgent',o.left/o.max<.25)
    node.querySelector('u').style.width=(100*o.left/o.max).toFixed(1)+'%'
@@ -273,7 +292,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   key(e){
    if(e.code==='Escape'){if(!e.repeat)pause();return true}
    if(paused||mode==='report'||mode==='intro')return true
-   if(/^(Digit|Numpad)[123]$/.test(e.code)&&mode!=='walk'){
+   if(/^(Digit|Numpad)[123]$/.test(e.code)&&mode!=='walk'&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!e.shiftKey){
     if(!e.repeat)pick(day.queue[Number(e.code.at(-1))-1])
     return true
    }
