@@ -59,7 +59,10 @@ export function wrapGeometry(radius=.0393,taper=.10625){
 
 // The slot is on the right, clear of the display. The roll bends over the
 // employee side of the island (world Z = .90, top Y = 1.045).
-const slotX=.078,slotZ=.1
+const slotX=.078,slotZ=.111,slotY=.208
+// Feed towards the employee, print side up. Local -Y on the sticker
+// follows the stock, local +Z points away from the outside of the roll.
+const slope=.26,feedY=-Math.sin(slope),feedZ=Math.cos(slope)
 // The opening roll has a short blank leader left from aligning the stock.
 const leader=.34
 function releaseLiner(root){
@@ -69,7 +72,7 @@ function releaseLiner(root){
   color:0x569dd7,roughness:.72,side:T.DoubleSide
  }))
  paper.name='Blue release liner'
- paper.position.set(slotX,.2,slotZ-.001)
+ paper.position.set(slotX,slotY,slotZ)
  paper.visible=false
  root.add(paper)
  const scrap=paper.clone()
@@ -125,9 +128,9 @@ function releaseLiner(root){
    for(let i=0;i<=segments;i++){
     if(i){
      const s=Math.max(0,(i-.5)*step-feed)
-     const bend=Math.min(Math.PI,s/.06)
-     const curl=Math.max(0,s-Math.max(.19,tail-.13))
-     const angle=bend-curl*(27+55*curl)+sway*T.MathUtils.smoothstep(s,.17,.29)
+     const bend=Math.min(Math.PI,Math.PI/2+slope+Math.max(0,s-.105)/.095)
+     const curl=Math.max(0,s-Math.max(.23,tail-.13))
+     const angle=bend+curl*(27+55*curl)+sway*T.MathUtils.smoothstep(s,.2,.32)
      y+=step*Math.cos(angle)
      z+=step*Math.sin(angle)
     }
@@ -167,9 +170,9 @@ export function printer(scene,paint){
  box(0,.162,-.012,.274,.056,.258,ink,.016)
  box(0,.189,-.046,.246,.007,.156,deep)
  box(0,.193,-.046,.236,.006,.145,rim)
- box(slotX,.19,slotZ,.098,.012,.038,deep)
- box(slotX,.195,slotZ-.021,.099,.009,.007,rim)
- box(slotX,.197,slotZ+.02,.1,.008,.008,gold)
+ box(slotX,.196,slotZ-.018,.098,.022,.034,deep)
+ box(slotX,.208,slotZ-.015,.099,.009,.017,rim)
+ box(slotX,.197,slotZ+.009,.1,.008,.008,gold)
  const led=new T.MeshBasicMaterial({color:0x71e9cc,toneMapped:false})
  box(0,.091,.14,.242,.073,.014,deep,.007)
  const display=paint(()=>{},768,208)
@@ -212,12 +215,13 @@ export function printer(scene,paint){
  const pitch=labelHeight
  function add(o,time){
   const strip=new T.Group()
-  strip.position.set(slotX,.198,slotZ);root.add(strip)
+  strip.rotation.x=slope-Math.PI/2
+  root.add(strip)
   const first=firstPending(o)
   strip.userData={first,time,number:o.number}
   for(let i=first;i<o.items.length;i++){
    const paper=new T.Mesh(new T.PlaneGeometry(labelWidth,labelHeight),flat(label(o,i)))
-   paper.material.side=T.DoubleSide;strip.add(paper)
+   strip.add(paper)
   }
   return strip
  }
@@ -229,16 +233,18 @@ export function printer(scene,paint){
   strip.userData.exposed=progress*pitch*strip.children.length
   strip.userData.index=index;strip.userData.done=progress===1
   strip.rotation.z=.14*index;strip.position.x=slotX-.012*index
-  strip.position.z=slotZ-index*.006
+  const lift=.001-index*.002
+  strip.position.y=slotY+feedZ*lift
+  strip.position.z=slotZ-feedY*lift
   strip.children.forEach((paper,i)=>{
    const edge=pitch*(progress*strip.children.length-i)
    const height=Math.min(labelHeight,Math.max(0,edge))
    paper.visible=height>0
-   paper.position.y=.002+edge-height/2
+   paper.position.y=-edge+height/2
    const {position,uv}=paper.geometry.attributes
    for(let j=0;j<4;j++){
     position.setY(j,(j<2 ? .5 : -.5)*height)
-    uv.setY(j,j<2?1:1-height/labelHeight)
+    uv.setY(j,j<2?height/labelHeight:0)
    }
    position.needsUpdate=uv.needsUpdate=true
   })

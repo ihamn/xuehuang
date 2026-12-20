@@ -14,6 +14,11 @@ test('蓝底纸积长后越过台沿并回卷，撕底纸不动待贴签或已�
  const o={number:'036',count:0,items:[4,0],stage:'waiting'}
  pos.frame([o],0);pos.frame([o],1000)
  const first=pos.label(o),second=pos.label(o,1)
+ // The printed face is on top of the backing, pointing towards the employee.
+ const face=new T.Vector3(0,0,1).applyQuaternion(pos.take(o).rotation)
+ assert.ok(face.y>0&&face.z<0)
+ const normal=new T.Vector3().fromBufferAttribute(blue.geometry.attributes.normal,0)
+ assert.ok(normal.applyQuaternion(blue.getWorldQuaternion(new T.Quaternion())).dot(face)>.99)
  o.stage='working';pos.frame([o],1001);pos.frame([o],1600)
  const a=blue.geometry.attributes.position
  const tip=i=>blue.localToWorld(new T.Vector3().fromBufferAttribute(a,i))
@@ -40,6 +45,8 @@ test('蓝底纸积长后越过台沿并回卷，撕底纸不动待贴签或已�
  }
  pos.frame([],14000)
  assert.ok(tip(a.count-1).y<1.045)
+ // The loose end turns back towards the cabinet (+Z), away from the aisle.
+ assert.ok(tip(a.count-1).z>tip(Math.floor(a.count*.75)).z+.03)
  for(let i=0;i<a.count;i++)if(tip(i).y<1.045)assert.ok(tip(i).z<.9)
  pos.clear()
  assert.ok(!blue.visible&&!pos.canTear(15000))
