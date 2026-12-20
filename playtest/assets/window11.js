@@ -4,6 +4,7 @@ import {shiftUI} from './shift11.js'
 import {styleRegent} from './regent11.js'
 import {separate,cycle} from './cycle11.js'
 import {dress} from './service11.js'
+import {printer} from './printer11.js'
 import {worktop} from './worktop11.js'
 const previous=new URLSearchParams(location.search).get('legacy')
 import * as T from 'three'
@@ -112,6 +113,7 @@ for(let [m,gs] of groups){
 groups.clear()
 const hardware=worktop(s,paint)
 const showBatch=dress(s,paint,tea.image,names)
+const pos=printer(s,paint)
 const snow=new T.BufferGeometry(),points=new Float32Array(1800*3)
 for(let i=0;i<points.length;i+=3){points[i]=Math.random()*14-6;points[i+1]=Math.random()*9;points[i+2]=-3.3-Math.random()*4}
 snow.setAttribute('position',new T.BufferAttribute(points,3))
@@ -314,7 +316,7 @@ const clock=()=>running?gameTime:performance.now()
 const machine=cycle(s,paint,moving,hardware,spot,haze,gauge,clock)
 const initial=Number(new URLSearchParams(location.search).get('view'))
 spot(views[initial]?initial:0);time(2)
-if(running)shift=shiftUI(machine,spot,time,showBatch,clock,nav)
+if(running)shift=shiftUI(machine,spot,time,showBatch,clock,nav,pos)
 else looking=true
 let last=performance.now()
 function free(x,z){return Math.abs(x)<5.12&&z<5.55&&z> -1.37&&!(Math.abs(x)<3.84&&z>-.46+frontShift&&z<1.32+frontShift)&&!(Math.abs(x)>4.23&&z>3.12)}

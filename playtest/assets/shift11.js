@@ -6,7 +6,7 @@ const stamp=t=>[Math.floor(Math.ceil(t)/60),Math.ceil(t)%60].map(n=>String(n).pa
 const name=i=>recipes[i][0]
 const text=(el,value)=>{if(el.textContent!==value)el.textContent=value}
 
-export function shiftUI(machine,spot,light,showBatch,clock,nav){
+export function shiftUI(machine,spot,light,showBatch,clock,nav,printer){
  const shell=document.createElement('main')
  shell.id='shift'
  shell.innerHTML=`
@@ -20,6 +20,9 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
  document.body.classList.add('working')
  const card=$('card'),curtain=$('curtain'),task=$('task'),serve=$('serve'),panel=$('machine')
  let day,mode='intro',paused=false,previous=clock(),sky=-1,noticeUntil=0,selected=null
+ let muted=false
+ try{muted=localStorage.getItem('shop11.silentPrinter')==='1'}catch{}
+ printer.mute(muted)
  const stations={
   4:[-2.94,'干冰机'],5:[-4.13,'桃柜与切台'],6:[3.7,'滴定台'],8:[1.52,'取餐垫'],
   10:[-3.96,'火麒麟机'],12:[-.28,'03 号四季春'],13:[2.66,'封口机'],14:[1.24,'咖啡机'],15:[-.94,'绿茶与苹果台']
@@ -56,6 +59,13 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
    slider.value=nav.sensitivity
    out.value=slider.value+'×'
    slider.oninput=()=>{nav.sensitivity=slider.value;out.value=slider.value+'×'}
+   $('primary').insertAdjacentHTML('afterend','<label id="soundOption"><input type="checkbox"> 小票机音效</label>')
+   const audio=$('soundOption').querySelector('input')
+   audio.checked=!muted
+   audio.onchange=()=>{
+    muted=!audio.checked;printer.mute(muted)
+    try{localStorage.setItem('shop11.silentPrinter',muted?'1':'0')}catch{}
+   }
   }
  }
  function intro(){
@@ -68,6 +78,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
  }
  function start(){
   priority=null;nav.capture();nav.start();day=new Day();previous=clock();paused=false;curtain.hidden=true
+  printer.start()
   cards.clear();$('orders').replaceChildren();$('notice').textContent='';skyAt(0)
   front();render()
  }
@@ -82,7 +93,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   // Carry an empty labelled cup before docking. No remote activation of the machine.
   const filled=saved===12||saved===13
   spot(filled?recipes[i][1]:resume?14:8)
-  machine.begin(job,resume)
+  machine.begin(job,resume,!saved&&!resume?printer.take(o):null)
   if(filled)machine.restore(saved)
   if(o.count)showBatch.pickup(o.items.slice(0,o.count),o.number)
   leave(saved??(resume?13:recipes[i][1]))
@@ -174,6 +185,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   if(day.finished)finish()
  }
  function finish(){
+  printer.clear()
   nav.release();nav.enter();mode='report';skyAt(2);task.hidden=true;panel.hidden=true
   $('orders').replaceChildren();$('notice').textContent=''
   spot(1);machine.begin({number:'—',name:'休息',part:''});showBatch(-1)
@@ -193,10 +205,10 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   if(!day||day.finished)return
   if(!paused){
    machine.up(clock(),true)
-   paused=true;nav.release()
+   paused=true;nav.release();printer.pause()
    dialog('<h1>休息一下</h1><p>计时、顾客耐心和机器都已暂停。</p>','继续营业',pause)
    card.insertAdjacentHTML('beforeend','<a href="?shift">重新开店</a>')
-  }else{paused=false;previous=clock();curtain.hidden=true;nav.capture()}
+  }else{paused=false;previous=clock();curtain.hidden=true;nav.capture();printer.resume()}
  }
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&!paused)pause()})
  function render(){
@@ -213,6 +225,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   text($('period'),day.finished?'已打烊':day.closing?'清场 · 耐心冻结':['午班','日暮','晚班'][sky])
   text($('timer'),stamp(day.left));text($('takings'),'¥'+day.cash+'　'+day.cups+' 份　连单 ×'+day.combo)
   if(day.finished)return
+  printer.frame(day.queue,clock(),priority??(mode==='queue'?defaultOrder():selected))
   for(const [o,node] of cards)if(!day.queue.includes(o)){node.remove();cards.delete(o)}
   for(const o of day.queue){
    if(!cards.has(o)){

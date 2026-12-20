@@ -196,7 +196,10 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
  const newton=newtonKit(scene,cup,paint,greenTap),slip=$('slip')
  const lab=bromKit(scene,cup,paint)
  let order=null,shiftLabel=null
- function begin(job,resume=false){
+ let peel=null
+ function begin(job,resume=false,origin=null){
+  peel=origin&&job.name!=='白芝麻火麒麟'?{origin,start:clock()}:null
+  ticket.position.set(0,.118,0);ticket.rotation.set(0,0,0);ticket.scale.setScalar(1)
   reset();torch.control.reset()
   order=job
   if(shiftLabel){shiftLabel.map.dispose();shiftLabel.dispose();shiftLabel=null}
@@ -421,6 +424,14 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
    cup.visible=true
    cup.position.copy(hand.position)
    ticket.rotation.y=hand.yaw-.32
+   if(peel){
+    const t=ease(now-peel.start,0,385),arc=Math.sin(t*Math.PI)
+    ticket.position.copy(peel.origin).sub(cup.position).multiplyScalar(1-t)
+    ticket.position.y+=.118*t+.063*arc
+    ticket.rotation.z=-.25*arc
+    ticket.scale.setScalar(1+.95*(1-t))
+    if(t===1)peel=null
+   }
    if(hand.kind==='sealed'){
     discs[0].position.copy(cup.position);discs[0].position.y+=height+.0015
    }

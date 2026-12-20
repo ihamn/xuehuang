@@ -37,6 +37,8 @@ body.working header,body.working footer,body.working #resetRun,body.working #spe
 .bill,.rule{border-block:1px solid #eee0c248;padding:14px 0;color:var(--warm)}
 .bill div:last-child{font-size:20px;padding-top:6px}
 #primary{margin-right:10px}
+#soundOption{display:inline-flex;align-items:center;gap:4px;margin-right:12px;color:#d8e5ed;cursor:pointer;font-size:13px}
+#soundOption input{accent-color:#f5d59a}
 @media(max-width:860px){
  #orders{width:145px;gap:4px;top:68px}#orders button{font-size:12px;padding:5px 8px}#orders strong{font-size:14px}
  #ledger{gap:6px;padding:5px;font-size:12px;top:8px}#ledger strong{font-size:16px}.flourish{display:none}
