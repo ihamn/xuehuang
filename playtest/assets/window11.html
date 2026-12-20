@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>雪皇的后厨 · Shop 11 · 霜夜</title>
+<link rel="stylesheet" href="./shift11.css"><style>
+*{box-sizing:border-box}body{margin:0;background:#142338;color:#fff;font:14px "Microsoft YaHei",sans-serif;overflow:hidden}canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}header,footer{position:fixed;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:22px 3vw;pointer-events:none;gap:10px;flex-wrap:wrap}header{top:0;background:linear-gradient(#102035aa,transparent)}footer{bottom:0;background:linear-gradient(transparent,#102035b0)}b{letter-spacing:.14em;font-size:19px;text-shadow:0 2px 6px #123}b i{color:#ffe1a7}nav{pointer-events:auto;border:1px solid #ffe8bc55;background:#101f34cc;padding:4px;border-radius:28px;backdrop-filter:blur(14px)}button{background:none;color:#faf5eb;border:0;font:inherit;padding:8px 9px;cursor:pointer;border-radius:24px}button:hover{background:#ffffff24}button.on{background:#f8e4bd;color:#26374c}small{font-size:13px;text-shadow:0 1px 4px #123}#load{position:absolute;inset:46% 0 auto;text-align:center;letter-spacing:.15em} @media(max-width:700px){button{padding:6px;font-size:12px}small{display:none}footer{justify-content:center}}
+nav{display:flex;flex-wrap:wrap;justify-content:center}@media(max-width:1140px){footer small{display:none}}
+#machine{position:fixed;bottom:84px;left:50%;transform:translateX(-50%);background:#0c2036ed;color:#fff5df;border:1px solid #e4bf7880;border-radius:14px;max-width:95vw;width:max-content;padding:6px 10px;display:flex;align-items:center;gap:8px;font-size:13px}
+#machine[hidden]{display:none}#machine button{border-radius:9px;background:#ffffff12}#machine #action{touch-action:none;user-select:none;background:#f6d89c;color:#192438}#machine button:disabled{opacity:.72}#machine span{padding:0 6px}
+@media(max-width:760px){#machine{bottom:135px;flex-wrap:wrap;justify-content:center}#machine span{width:100%;text-align:center}}
+#slip{position:fixed;pointer-events:none;top:100px;right:3vw;width:226px;padding:16px 17px 21px;color:#243944;background:#fffaeafd;border-top:4px solid #379082;box-shadow:0 5px 22px #0e1e3433;font:13px/1.8 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;clip-path:polygon(0 0,100% 0,100% 98%,95% 100%,90% 98%,85% 100%,80% 98%,75% 100%,70% 98%,65% 100%,60% 98%,55% 100%,50% 98%,45% 100%,40% 98%,35% 100%,30% 98%,25% 100%,20% 98%,15% 100%,10% 98%,5% 100%,0 98%)}
+#slip::before{content:'后厨力学  /  游戏测算';font-size:11px;color:#607777;letter-spacing:2px}
+#slip strong{display:block;color:#14675b;font-size:17px;border-bottom:1px dashed #acb2a3;padding:1px 0 6px;margin-bottom:5px}
+#slip div{white-space:pre-line}
+@media(max-width:1200px){footer small{display:none}}
+@media(max-width:850px),(max-height:600px){#slip{transform:scale(.78);transform-origin:top right;top:76px;right:1vw}}
+@media(max-width:560px){#slip{top:100px;transform:scale(.69)}}
+#slip.lab::before{content:'后厨化学  /  虚构果茶'}#slip.lab{border-color:#c57938}#slip.lab strong{color:#a55225}
+</style><script type="importmap">{"imports":{"three":"/vendor/build/three.module.js","three/addons/":"/vendor/examples/jsm/"}}</script>
+<div id="load">正在点亮冬夜门店…</div>
+<header><b><i>✧</i> 雪皇的后厨</b><nav><a href="?shift" class="openDay">上一天班</a><button id="batch">换杯 · 01 / 02</button></nav><nav id="hours"><button>晴昼</button><button>日暮</button><button>雪夜</button></nav></header>
+<footer><nav id="spots"><button>门口</button><button>拱窗</button><button>吧台</button><button>后厨</button><button>干冰</button><button>桃柜</button><button>千溴水</button><button>雪皇</button><button>取餐</button><button>菜单</button><button>火麒麟</button><button>杯贴</button><button>茶桶</button><button>封口</button><button>萃取</button><button>苹果</button></nav><small>WASD 走动　拖动环顾　滚轮变焦　R 复位</small></footer>
+<aside id="slip" hidden><strong></strong><div></div></aside>
+<div id="machine" hidden><span id="phase"></span><button id="action"></button><button id="speed">快览 ×6</button><button id="resetRun">重置</button></div>
+<script type="module" src="./window11.js"></script></html>

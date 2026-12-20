@@ -5,7 +5,7 @@ import {createGame} from './lua-bridge.mjs';
 const root = import.meta.dirname;
 const game = createGame();
 const port = Number(process.env.XUEHUANG_PLAYTEST_PORT || 4178);
-const types = {'.html':'text/html; charset=utf-8','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.json':'application/json','.glb':'model/gltf-binary'};
+const types = {'.html':'text/html; charset=utf-8','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.json':'application/json','.glb':'model/gltf-binary','.png':'image/png'};
 const sessions = new Set();
 // One local playtest session, and business advances only while the view ticks.
 const server = http.createServer(async (req,res) => {

@@ -1,0 +1,46 @@
+.openDay,#card a{display:inline-block;color:#ffe2a6;text-decoration:none;padding:8px 13px}
+body.working header,body.working footer,body.working #resetRun,body.working #speed,#shift [hidden],body.working #machine[hidden]{display:none}
+#shift{--ink:#0a2131;--warm:#f5d59a;--mint:#84daca;position:fixed;inset:0;pointer-events:none;z-index:3;font-variant-numeric:tabular-nums}
+#shift button,#card{pointer-events:auto}
+#shift button{transition:background .16s ease}
+#ledger,#orders button,#task,#notice,#card{background:#0b2234ed;backdrop-filter:blur(14px);box-shadow:0 5px 26px #09182633;border:1px solid #f4d59c4d}
+#ledger{position:absolute;left:2vw;right:2vw;top:16px;padding:9px 15px;display:flex;align-items:center;gap:16px;border-radius:14px;letter-spacing:.05em}
+#ledger em{font-style:normal;border-left:1px solid #ffffff48;padding-left:17px;color:var(--mint)}
+#ledger strong{font: bold 22px Consolas,monospace;color:var(--warm)}
+#takings{margin-left:auto}
+.flourish{color:var(--warm);font-size:22px}
+#pause,#again{background:#ffffff12;padding:7px 15px}
+#orders{position:absolute;left:2vw;top:90px;display:grid;gap:9px;width:183px}
+#orders button{border-radius:12px;padding:12px 15px;text-align:left;color:#fff9ed;line-height:1.6}
+#orders button:disabled{cursor:default}
+#orders button:not(:disabled):hover{background:#1d5360}
+#orders button.current{background:#fff9edee;color:#122b40;border-color:#ffd280}
+#orders div,.bill div,.rule{display:flex;align-items:center;justify-content:space-between}
+#orders strong{font:bold 18px Consolas}
+#orders small{display:block;color:var(--mint);font-size:12px;text-shadow:none}
+#orders .current small{color:#106457}
+#orders i,#orders u{display:block;background:#7897974f;border-radius:8px;height:4px}
+#orders i{margin-top:9px}
+#orders u{background:#50bbaa}
+#orders .urgent u{background:#ef7657}
+#task,body.working #machine{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:16px;width:max-content;max-width:94vw;padding:9px 11px 9px 18px;border-radius:14px;font-size:15px}
+#serve,#primary,body.working #machine #action{background:#f7d799;color:#132837;font-weight:bold;padding:12px 19px;border-radius:9px}
+#shift #serve:hover,#shift #primary:hover{background:#ffe9bf}
+#notice{position:absolute;bottom:108px;left:50%;transform:translateX(-50%);padding:10px 20px;border-radius:28px;color:var(--warm)}
+#notice:empty,#shift:is([data-mode=intro],[data-mode=report]) :is(#ledger,#orders,#task,#notice){display:none}
+#curtain{position:absolute;inset:0;background:linear-gradient(90deg,#07192899,transparent);display:flex;align-items:center;padding:6vw;pointer-events:auto;overflow:auto}
+#card{padding:34px 38px;width:min(455px,92vw);border-radius:20px;margin:auto 0;color:#fff9ed;line-height:1.8}
+.eyebrow{letter-spacing:.18em;color:var(--warm);font-size:12px}
+#card h1{font:600 34px/1.3 "Microsoft YaHei",sans-serif;margin:14px 0}
+#card p{color:#d8e5ed}
+#card kbd{font:inherit;color:var(--warm)}
+.bill,.rule{border-block:1px solid #eee0c248;padding:14px 0;color:var(--warm)}
+.bill div:last-child{font-size:20px;padding-top:6px}
+#primary{margin-right:10px}
+@media(max-width:860px){
+ #orders{width:145px;gap:4px;top:68px}#orders button{font-size:12px;padding:5px 8px}#orders strong{font-size:14px}
+ #ledger{gap:6px;padding:5px;font-size:12px;top:8px}#ledger strong{font-size:16px}.flourish{display:none}
+ #task,body.working #machine{font-size:12px;gap:5px;padding:6px;bottom:12px}
+ #card{padding:22px}#card h1{font-size:25px}#serve{padding:9px}
+}
+@media(max-width:550px){#ledger em{display:none}#takings{font-size:10px}#orders{width:115px}#task{flex-wrap:wrap;justify-content:center}#orders small{font-size:10px}}

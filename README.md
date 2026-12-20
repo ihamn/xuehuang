@@ -1,8 +1,12 @@
 # 雪皇的后厨 · 游戏原型与场景制作
 
-**[当前门店外部复审 · Shop 09 网页 Demo](docs/shop09.md)** · 4 个机位 × 3 种光照 · [可编辑工程](blender/scenes/shop09.blend)
+**[Shop 11 · 六款饮品，上一天班 · 试玩说明和复审图](docs/shift11.md)**
 
-[![当前网页实拍 · 门口雪夜](docs/shop09/view2.jpg)](docs/shop09.md)
+[![同一张单的两杯饮品等候叫号](docs/shift11/pair.jpg)](docs/shift11.md)
+
+**[历史版本 · Shop 09 网页 Demo](docs/shop09.md)** · 4 个机位 × 3 种光照 · [可编辑工程](blender/scenes/shop09.blend)
+
+[![Shop 09 网页实拍 · 门口雪夜](docs/shop09/view2.jpg)](docs/shop09.md)
 
 2026-11-08 开始新建三维门店关卡的千星接入，见 [首轮校准交接](docs/千星三维接入-2026-11-08.md)。原生 GIA 校准包已生成并放入导入目录，尚待游戏编辑器接受验证；旧关卡不动。
 
