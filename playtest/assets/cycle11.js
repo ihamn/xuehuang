@@ -305,7 +305,7 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
   if(held&&now-held>=750){held=0;set('pump')}
   if(apple&&state==='charge'&&elapsed>=chargeTime)sendCup(chargeTime)
   const duration=brom?labCarry:apple?profile.duration:peach?2.35:lemon?3:1.6
-  const next=brewSteps[state]??appleSteps[state]??peachSteps[state]??{burst:[6,'full'],take:[.7,'powder'],pour:[1.8,'loaded'],brew:[30,'full'],carry:[duration,'ready'],seal:[4.15,'done']}[state]
+  const next=brewSteps[state]??appleSteps[state]??peachSteps[state]??{steady:[.75,'pump'],burst:[6,'full'],take:[.7,'powder'],pour:[1.8,'loaded'],brew:[30,'full'],carry:[duration,'ready'],seal:[4.15,'done']}[state]
   if(next&&elapsed>=next[0]&&!(order&&state==='carry')){set(next[1]);if(state==='ready'){
    if([4,5,6,13,14,15].includes(station))spot(13)
   }}
@@ -313,6 +313,7 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
   const types={idle:standby?'演示封口':'取速溶咖啡粉',powder:'倒入粉碗',loaded:'按下萃取键',full:'移杯到封口机',ready:'启动封口',done:'重新练习'}
   const info={idle:standby?'已备样杯 · 032':'现萃速溶咖啡',take:'取粉 · 解锁手柄',powder:'粉碗已取出',pour:t<1?'倒入速溶粉':'旋紧手柄',loaded:'粉碗里是速溶粉',brew:'萃取中 · '+Math.ceil(30-t)+' 秒',full:'萃取完成',carry:'转移同一杯咖啡',ready:'032 · 杯托已就位',seal:t<.8?'杯托送入':t<2?'压合封膜':t<3.3?'放膜 · 回收废膜':'杯托送出',done:'032 · 已封杯'}
   if(lemon){
+   info.steady='固定杯身 · '+Math.floor(t/.75*100)+'%'
    Object.assign(info,{idle:held?'稳住杯子 · '+Math.min(100,Math.floor((now-held)/7.5))+'%':'干冰干柠檬水 · 虚构操作',pump:count<6?'快速压缩空气至 25000 千帕':'继续压缩至出现固态干冰',frost:'0.04% 也是本店的客人。',fruit:'干柠檬片已加入',burst:t<1.55?'加水中 · 七分满':t<4?'干冰遇水 · 白雾爆发':'等待白雾散去',full:'干冰干柠檬水 · 待封口',carry:'转移柠檬水',done:'032 · 干冰干柠檬水已出餐'})
    Object.assign(types,{idle:'长按稳杯',pump:'连按 '+(count%6)+'/6',frost:now>=ice+300?'放入干柠檬片':null,fruit:now>=slice+800?'加水至七分满':null})
   }
@@ -463,10 +464,24 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
    if(lemon){const now=clock();count=12;ice=now-9200;slice=now-8100;water=now-7000}
   }
  }
+ // In a shift the player has already confirmed the first action with F.
+ // Preserve the recipe at the sealer and tea tap, including its contents.
+ function startStation(target){
+  if(target===13){
+   set('seal')
+   spot(13)
+  }else if(target===12){
+   spot(5)
+   set('steeping');elapsed=2.76
+  }else{
+   spot(target)
+   begin(order)
+   if(lemon)set('steady')
+   else act()
+  }
+ }
  return {update,act,view,down,up,begin,storeCup,clearStored,restore,
-  prepare(){begin(order)},
-  tea(){set('steeping');elapsed=2.76},
-  dock(){set('ready')},
+  startStation,
   get lit(){return station===10&&torch.lifted},
   get stage(){return station===10?torch.control.state:state},focus:()=>station===6||station===5||station===15?focus:null,lemon:()=>lemon,detail:()=>station===13&&state==='seal'?ease(elapsed,0,.9)-ease(elapsed,2.03,2.82):0}
 }

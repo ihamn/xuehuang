@@ -24,6 +24,11 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   4:[-2.94,'干冰机'],5:[-4.13,'桃柜与切台'],6:[3.7,'滴定台'],8:[1.52,'取餐垫'],
   10:[-3.96,'火麒麟机'],12:[-.28,'03 号四季春'],13:[2.66,'封口机'],14:[1.24,'咖啡机'],15:[-.94,'绿茶与苹果台']
  }
+ const firstAction={
+  4:'固定杯身',5:'打开蟠桃冷柜',6:'量取果浆',10:'将甜筒对准喷嘴',
+  12:'接四季春',13:'放杯并封口',14:'取粉并解锁手柄',15:'接绿茶'
+ }
+ let callAt=0
  let target=8,priority=null
  const near=i=>inReach(nav.position,stations[i][0],i)
  const turn=i=>nav.turn(stations[i][0],i===8)
@@ -34,10 +39,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
  }
  function enter(){
   mode='make';nav.enter();task.hidden=true
-  if(target===13){machine.dock();spot(13)}
-  else if(target===12){spot(5);machine.tea()}
-  else {spot(target);machine.prepare()}
-  panel.hidden=false
+  machine.startStation(target)
  }
  const cards=new Map()
  const skyAt=i=>{if(i!==sky){sky=i;light(i)}}
@@ -58,9 +60,9 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
  }
  function intro(){
   showBatch(-1);spot(0);skyAt(0)
-  dialog(`<h1>今天，你当班</h1><p>接单贴杯，按提示调饮。封好后移到取餐垫，同单凑齐再叫号。火麒麟直接交棒。</p>
+  dialog(`<h1>今天，你当班</h1><p>接单贴杯，按提示调饮。封好后放上取餐垫，同单凑齐自动叫号。火麒麟直接交棒。</p>
    <div class="rule"><span>营业 5 分钟</span><span>日租 ¥100</span><span>收尾 45 秒</span></div>
-   <p><kbd>WASD</kbd> 走动，移动鼠标环顾。靠近并面向标记按 <kbd>F</kbd> 交互，工位内按 <kbd>E</kbd> 操作，完成后自动退出。按 <kbd>1–3</kbd> 选单，或按 <kbd>C</kbd> 点小票。端杯时可回取餐垫暂存。<kbd>Esc</kbd> 暂停。</p>`,'开门营业　→',start)
+   <p><kbd>WASD</kbd> 走动，移动鼠标环顾。靠近并面向工位，按 <kbd>F</kbd> 直接执行提示动作。后续手动步骤按提示用 <kbd>E</kbd>。按 <kbd>1–3</kbd> 选单，或按 <kbd>C</kbd> 点小票。端杯时可回取餐垫暂存。<kbd>Esc</kbd> 暂停。</p>`,'开门营业　→',start)
   card.insertAdjacentHTML('beforeend','<a href="?practice">先练习单杯</a>')
  }
  function start(){
@@ -143,12 +145,10 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
      nav.enter();spot(11);machine.begin({number:selected.number,name:'取餐',part:''})
      showBatch.pickup(selected.items.slice(0,selected.count),selected.number)
      mode='pickup'
+     if(selected.stage==='ready')callAt=clock()+900
     }
    }
-  }else if(mode==='pickup'&&available(8)){
-   if(day.nextCup())work(selected)
-   else deliver()
-  }
+  }else if(mode==='pickup'&&available(8)&&day.nextCup())work(selected)
   render()
  }
  function deliver(){
@@ -230,10 +230,12 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   }else if(mode==='route'){
    const fire=selected.items[0]===1
    info='#'+selected.number+'　'+(fire&&target===8?'奥林匹克火炬接力 · 最后一棒':name(selected.items[selected.count]))
-   button=target===8?(fire?'交棒出餐':'放上取餐垫'):target===13?'放入杯托':target===12?'接四季春':'开始制作'
+   button=firstAction[target]
+   if(target===8)button=fire?'交棒出餐':selected.count+1===selected.items.length?'放杯并叫号':'放上取餐垫'
   }else if(mode==='pickup'){
    info='#'+selected.number+'　已备 '+selected.count+'/'+selected.items.length
-   button=selected.stage==='next'?'贴杯 · '+name(selected.items[selected.count]):'叫号交付'
+   if(selected.stage==='next')button='贴杯 · '+name(selected.items[selected.count])
+   else info+='　正在叫号'
   }
   const destination=switching()?8:target
   if(switching()){
@@ -247,7 +249,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   if(!marker.hidden)nav.mark(marker,x,destination===8,title,close,direction,distance)
   text($('instruction'),info)
   serve.hidden=!button;serve.disabled=!ok
-  text(serve,ok?'F · '+button:close?direction+' · 对准'+title:'前往'+title+'　'+distance.toFixed(1)+' m')
+  if(button)text(serve,ok?'F · '+button:close?direction+' · 对准'+title:'前往'+title+'　'+distance.toFixed(1)+' m')
  }
  $('pause').onclick=()=>mode==='walk'?start():pause()
  serve.onclick=()=>mode==='walk'?spot(1):click()
@@ -285,6 +287,10 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
    const dt=(now-previous)/1000;previous=now
    if(!day||day.finished||paused)return
    const lost=day.lost
+   if(mode==='pickup'&&selected.stage==='ready'&&now>=callAt){
+    deliver()
+    if(day.finished){render();return}
+   }
    day.advance(Math.max(0,dt))
    skyAt(day.time<135?0:day.time<225?1:2)
    if(priority&&!day.canStart(priority))priority=null

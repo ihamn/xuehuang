@@ -322,13 +322,13 @@ function draw(now){
  const real=now
  if(shift?.paused){last=real;requestAnimationFrame(draw);return}
  if(shift){gameTime+=Math.max(0,real-last);now=gameTime}
- let dt=Math.max(0,Math.min(.06,(real-last)/1000));last=real
+ const dt=Math.max(0,Math.min(manual ? .1 : .06,(real-last)/1000));last=real
  const f=(keys.KeyW||0)-(keys.KeyS||0),a=(keys.KeyD||0)-(keys.KeyA||0)
  if((f||a)&&(!shift||shift.canMove)){
 
   active('#spots',-1)
   const p=manual?player.position:c.position,heading=manual?-player.rotation.y:yaw
-  const k=dt*2/Math.hypot(f,a)
+  const k=dt*(manual?3.4:2)/Math.hypot(f,a)
   const x=p.x+k*(f*Math.sin(heading)+a*Math.cos(heading))
   const z=p.z+k*(-f*Math.cos(heading)+a*Math.sin(heading))
   if(manual){
@@ -368,7 +368,7 @@ function draw(now){
   const base=c.fov
   c.fov=base*(1-.44*detail);c.updateProjectionMatrix()
   c.rotation.x-=.127*detail
-  r.render(s,c)
+  r.render(s,shift?frameView(c,now):c)
   c.rotation.x+=.127*detail;c.fov=base;c.updateProjectionMatrix()
  }else r.render(s,shift?frameView(c,now):c)
  load.hidden=true;requestAnimationFrame(draw)
