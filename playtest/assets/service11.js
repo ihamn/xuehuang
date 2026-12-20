@@ -1,3 +1,4 @@
+import {frontShift} from './aisle11.js'
 import * as T from 'three'
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js'
 export function dress(s,paint,art,names){
@@ -8,6 +9,8 @@ export function dress(s,paint,art,names){
  const lat=(x,y,z,r,b,h,m)=>mesh(new T.CylinderGeometry(r,b,h,48),m,x,y,z)
  const print=(fn,w,h)=>new T.MeshBasicMaterial({map:paint(fn,w,h),transparent:true,toneMapped:false,depthWrite:false})
  const decal=(x,y,z,w,h,m)=>mesh(new T.PlaneGeometry(w,h),m,x,y,z)
+ const front=new T.Group();front.position.z=frontShift;s.add(front)
+ const frontStart=s.children.length
  const pad=box(1.55,1.052,.65,1.15,.014,.53,ink)
  box(1.55,1.061,.897,1.10,.002,.004,gold)
  const glass=new T.MeshPhysicalMaterial({color:0xf3ffff,transparent:true,opacity:.15,depthWrite:false,roughness:.27,clearcoat:.65})
@@ -132,6 +135,7 @@ export function dress(s,paint,art,names){
   const board=decal(x,y,z+.024,w-.012,w*.41,sign(n,k))
   if(x>0)pickupSign=board.material.map
  }
+ front.add(...s.children.slice(frontStart))
  // Recessed framed artwork on the former shelf wall
  box(-5.83,1.79,1.49,.09,2.25,1.81,gold)
  const poster=print(g=>{
@@ -146,8 +150,8 @@ export function dress(s,paint,art,names){
   g.fillStyle=a;g.fillRect(0,0,w,h)
  },16,256)
  const strip=decal(0,.72,1.045,7.06,.41,glow)
- strip.castShadow=false
- box(0,.934,1.047,7.1,.018,.015,new T.MeshBasicMaterial({color:0xffe2a1}))
+ strip.castShadow=false;front.add(strip)
+ front.add(box(0,.934,1.047,7.1,.018,.015,new T.MeshBasicMaterial({color:0xffe2a1})))
  for(const x of [-.08,.16]){
   lat(x,1.16,-1.98,.085,.074,.23,glass)
   lat(x,1.105,-1.98,.076,.072,.117,mat(0xe09a47))

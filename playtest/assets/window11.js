@@ -1,3 +1,5 @@
+import {frontShift,aisle,pickupZ,employeeZ,onIsland} from './aisle11.js'
+import {aim,defaultSpeed,speedValue} from './aim11.js'
 import {shiftUI} from './shift11.js'
 import {styleRegent} from './regent11.js'
 import {separate,cycle} from './cycle11.js'
@@ -16,7 +18,7 @@ r.shadowMap.enabled=true;r.shadowMap.type=T.PCFShadowMap
 onresize=()=>{c.aspect=innerWidth/innerHeight;c.updateProjectionMatrix();r.setSize(innerWidth,innerHeight)};onresize()
 s.environment=new T.PMREMGenerator(r).fromScene(new RoomEnvironment(),.04).texture
 const hemi=new T.HemisphereLight(),sun=new T.DirectionalLight(),warm=new T.PointLight(0xffce88,20,7)
-s.add(hemi,sun,warm);warm.position.set(0,3.38,.45)
+s.add(hemi,sun,warm);warm.position.set(0,3.38,.45+frontShift)
 sun.castShadow=true;sun.shadow.mapSize.set(2048,2048)
 Object.assign(sun.shadow.camera,{left:-9,right:9,top:9,bottom:-9,near:.1,far:38});sun.shadow.camera.updateProjectionMatrix();sun.shadow.normalBias=.012;sun.shadow.bias=-.00025
 for(const x of [-.58,3,5.65]){
@@ -76,6 +78,7 @@ obj.scene.traverse(o=>{
  const v=g.boundingBox.getCenter(new T.Vector3())
  if(Math.abs(v.x+2.94)<.01&&Math.abs(v.z+2)<.01&&Math.abs(v.y-1.28)<.01)return
  if(separate(o,g,v,moving))return
+ if(onIsland(v))g.translate(0,0,frontShift)
  if(v.x < -5.31 && v.z>.24 && v.z<2.74 && v.y>.24 && v.y<3.04 && v.x> -5.84)return
  if(Math.abs(v.x-2.66)<.065 && Math.abs(v.z+1.982)<.066 && v.y>1.21 && v.y<1.36 && g.boundingBox.max.x-g.boundingBox.min.x<.124)return
  if(['red','green','spring','water'].includes(m.name))return
@@ -154,6 +157,8 @@ function time(i){
 }
 r.shadowMap.autoUpdate=false
 const views=[[3.65,4.78,-.62,.09],[4.22,1.83,.25,.21],[.65,2.18,-.8,-.14],[.27,-.82,.7,-.09],[-2.94,-.91,0,-.205],[-4.12,-.54,-.09,-.59],[3.37,-.59,.08,-.14],[3.32,1.61,-.18,-.18],[1.14,2.28,.18,-.24],[-2.98,1.49,0,.43],[-3.96,-.68,0,-.06],[1.51,-.55,3.14,-.29],[-.61,-.49,0,-.052],[3.47,-.94,-.575,-.226],[1.13,-.87,.06,-.135],[-.94,-.81,0,-.2]]
+for(const id of [1,2,7,8,11])views[id][1]+=frontShift
+views[0][1]+=.65
 // Work close-ups never advance the player's aisle position.
 const viewCamera=c.clone(),fromCamera=c.clone()
 viewCamera.rotation.order='YXZ'
@@ -177,30 +182,38 @@ function frameView(lens,now){
 const player=c.clone()
 let manual=false
 const hand={position:new T.Vector3()},markPoint=new T.Vector3()
-let stride=0
+let stride=0,sensitivity=defaultSpeed
+try{sensitivity=speedValue(localStorage.getItem('shop11.look'))}catch{}
 const nav={
- get x(){return player.position.x},
+ get position(){return player.position},
+ get sensitivity(){return sensitivity},
+ set sensitivity(value){
+  sensitivity=speedValue(value)
+  try{localStorage.setItem('shop11.look',String(sensitivity))}catch{}
+ },
+ turn(x,front){return aim(manual?player:c,x,front)},
  start(){
-  player.position.set(1.5,1.57,-.88)
-  player.rotation.set(-.15,0,0,'YXZ');player.fov=68
+  player.position.set(1.5,1.57,employeeZ(true))
+  player.rotation.set(-.29,Math.PI,0,'YXZ');player.fov=68
   this.exit();blendStart=-Infinity
  },
  enter(){switchView(false)},
  exit(){switchView(true)},
- mark(node,x,front,title,near){
-  const dx=x-this.x
-  markPoint.set(x,front?1.23:1.64,front?.48:-1.89)
+ mark(node,x,front,title,near,turn,distance){
+  const ready=near&&!turn
+  markPoint.set(x,front?1.23:1.64,front ? pickupZ : -1.89)
   player.updateMatrixWorld()
   player.worldToLocal(markPoint)
-  const right=markPoint.x>=0
   const behind=markPoint.z>=0
-  markPoint.applyMatrix4(player.projectionMatrix)
-  const off=behind||Math.abs(markPoint.x)>.82||!Number.isFinite(markPoint.x)
-  const u=behind&&near?50:off?(right?89:11):50+markPoint.x*50
+  const right=turn==='向右转'||(turn!=='向左转'&&markPoint.x>=0)
+  if(!behind)markPoint.applyMatrix4(player.projectionMatrix)
+  const off=behind||Math.abs(markPoint.x)>.82
+  const u=off?(right?89:11):50+markPoint.x*50
   node.style.left=u+'%'
-  node.style.top=(behind&&near?28:off?53:T.MathUtils.clamp(44-markPoint.y*50,24,68))+'%'
-  node.classList.toggle('near',near)
-  const label=near?title+'  ·  F':(off&&!right?'◀  ':'')+title+'  ·  '+Math.abs(dx).toFixed(1)+' m'+(off&&right?'  ▶':'')
+  node.style.top=(off?53:T.MathUtils.clamp(44-markPoint.y*50,24,68))+'%'
+  node.classList.toggle('near',ready)
+  const prompt=near?(turn||'F'):distance.toFixed(1)+' m'
+  const label=(off&&!right?'◀  ':'')+title+'  ·  '+prompt+(off&&right?'  ▶':'')
   if(node.textContent!==label)node.textContent=label
  }
 }
@@ -218,7 +231,7 @@ function carry(kind,dt,moving,now){
 }
 let yaw,pitch,drag,keys={},followRecipe=false
 function spot(i){followRecipe=i===6||i===5||i===15;machine.view(i);let [x,z,y,p]=views[i];c.position.set(x,i===7?1.42:i===13?1.95:1.55,z);yaw=y;pitch=p;c.fov=i===4?44:i===7?46:i===9?44:i===8?49:i===11?35:i===12?64:i===13?59:i===14?42:66;if(i===7&&version==='20'){
- c.position.set(3.18,1.351,1.93)
+ c.position.set(3.18,1.351,1.93+frontShift)
  yaw=0;pitch=-.081;c.fov=31
 }
 c.updateProjectionMatrix();active('#spots',i)}
@@ -229,14 +242,25 @@ onkeydown=e=>{
  if(shift?.key(e))return
  if(shift&&e.code==='KeyR'){if(shift.walking)spot(1);return}
  if(e.code==="KeyE"&&!e.repeat)machine.down();keys[e.code]=1;if(e.code==='KeyR')spot(0)};onkeyup=e=>{keys[e.code]=0;if(e.code==='KeyE')machine.up()};onblur=()=>{keys={};machine.up(undefined,true)}
-el.onpointerdown=e=>{drag=e.pointerId;el.setPointerCapture(drag)};el.onlostpointercapture=()=>drag=null
-el.onpointermove=e=>{if(drag===e.pointerId){
+let dragX,dragY
+el.onpointerdown=e=>{
+ drag=e.pointerId;dragX=e.clientX;dragY=e.clientY;el.setPointerCapture(drag)
+}
+el.onlostpointercapture=()=>drag=null
+el.onpointermove=e=>{
+ if(drag!==e.pointerId)return
+ const dx=e.clientX-dragX,dy=e.clientY-dragY
+ dragX=e.clientX;dragY=e.clientY
+ const gain=.004*sensitivity
  if(manual){
-  player.rotation.y-=e.movementX*.004
-  player.rotation.x=T.MathUtils.clamp(player.rotation.x-e.movementY*.004,-.95,.65)
-  return
+  player.rotation.y-=dx*gain
+  player.rotation.x=T.MathUtils.clamp(player.rotation.x-dy*gain*.65,-.95,.65)
+ }else{
+  const speed=gain*Math.min(1,c.fov/66)
+  yaw+=dx*speed;pitch=T.MathUtils.clamp(pitch-dy*speed*.65,-1.38,1.38)
+  c.rotation.set(pitch,-yaw,0,'YXZ')
  }
- yaw+=e.movementX*.004;pitch=T.MathUtils.clamp(pitch-e.movementY*.004,-1.38,1.38)}}
+}
 el.onwheel=e=>{const lens=manual?player:c;lens.fov=T.MathUtils.clamp(lens.fov+e.deltaY*.035,manual?58:20,manual?74:83);lens.updateProjectionMatrix()}
 let batch=0
 const change=document.querySelector('#batch')
@@ -253,7 +277,7 @@ const initial=Number(new URLSearchParams(location.search).get('view'))
 spot(views[initial]?initial:0);time(2)
 if(running)shift=shiftUI(machine,spot,time,showBatch,clock,nav)
 let last=performance.now()
-function free(x,z){return Math.abs(x)<5.12&&z<5.55&&z> -1.37&&!(Math.abs(x)<3.84&&z>-.46&&z<1.32)&&!(Math.abs(x)>4.23&&z>3.12)}
+function free(x,z){return Math.abs(x)<5.12&&z<5.55&&z> -1.37&&!(Math.abs(x)<3.84&&z>-.46+frontShift&&z<1.32+frontShift)&&!(Math.abs(x)>4.23&&z>3.12)}
 function draw(now){
  const real=now
  if(shift?.paused){last=real;requestAnimationFrame(draw);return}
@@ -268,8 +292,8 @@ function draw(now){
   const x=p.x+k*(f*Math.sin(heading)+a*Math.cos(heading))
   const z=p.z+k*(-f*Math.cos(heading)+a*Math.sin(heading))
   if(manual){
-   p.x=T.MathUtils.clamp(x,-4.75,4.55)
-   p.z=T.MathUtils.clamp(z,-.95,-.52)
+   p.x=T.MathUtils.clamp(x,aisle.left,aisle.right)
+   p.z=T.MathUtils.clamp(z,aisle.back,aisle.front)
   }else{
    if(free(x,p.z))p.x=x
    if(free(p.x,z))p.z=z

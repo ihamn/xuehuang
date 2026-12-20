@@ -1,3 +1,4 @@
+import {frontShift} from './aisle11.js'
 import * as T from 'three'
 import {RoastingFire} from './roasting-fire.js'
 
@@ -7,7 +8,7 @@ export const socket=new T.Vector3(-3.96,1.595,-1.75)
 const dock=new T.Vector3(-3.96,1.164,-1.75)
 const lipHeight=.18
 const flameRoot=lipHeight-.019
-const finish=new T.Vector3(.98,1.094,.59)
+const finish=new T.Vector3(.98,1.094,.59+frontShift)
 const holdTime=1.35
 
 // Start below the rolled edge so the flame rises out of the hollow wafer.
@@ -96,7 +97,7 @@ export function qilinKit(scene,moving,paint){
   g.fillStyle='#fff7df';g.font='bold 66px Microsoft YaHei';g.fillText('请接棒',413,155)
   g.fillStyle='#dda85f';g.font='30px Georgia';g.fillText('F I N A L    L E G',416,220)
  },800,320)
- const caller=mesh(scene,new T.PlaneGeometry(.449,.177),badge(callboard),.71,1.162,.685)
+ const caller=mesh(scene,new T.PlaneGeometry(.449,.177),badge(callboard),.71,1.162,.685+frontShift)
  caller.rotation.y=Math.PI
  const nozzle=group(scene,...socket.toArray())
  cyl(nozzle,.049,.046,.033,blue,0,.01,0)
@@ -220,7 +221,7 @@ export function qilinKit(scene,moving,paint){
    pilot.color.setHex(jet>.01?0xffa43b:0x9fe7ff)
    const lift=smooth(run,.24,1.37),turn=smooth(run,1.32,3.51),travel=smooth(run,1.56,5.02),pass=smooth(run,5.02,6.18)
    const step=Math.sin(run*10)*Math.sin(travel*Math.PI)
-   camera.position.set(-3.96+4.94*travel,1.644+.022*step,-.47)
+   camera.position.set(-3.96+4.94*travel,1.644+.022*step,-.47+frontShift*travel)
    camera.rotation.set(-.018-.17*pass,-Math.PI*turn,0,'YXZ')
    camera.fov=64;camera.updateProjectionMatrix();camera.updateMatrixWorld()
    local.set(.106+.014*step,-.199+.015*step,-.607)

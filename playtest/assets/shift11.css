@@ -54,3 +54,6 @@ body.working header,body.working footer,body.working #resetRun,body.working #spe
 #waypoint:after{content:'';position:absolute;top:100%;left:50%;border:6px solid transparent;border-top-color:#ffdf9e}
 #serve:disabled{background:#26465c;color:#ffe0a4;cursor:default}
 #shift[data-mode=make] #recenter{visibility:hidden}
+#lookSpeed{display:flex;align-items:center;gap:14px;color:#d8e5ed;margin:14px 0 20px}
+#lookSpeed input{min-width:60px;flex:1;accent-color:var(--warm);cursor:pointer}
+#lookSpeed output{color:var(--warm);min-width:4em;text-align:right}
