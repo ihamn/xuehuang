@@ -86,3 +86,46 @@ test('grace expiry accounts for unfinished tickets once',()=>{
  assert.equal(d.profit,-rent)
  assert.equal(d.queue.length,0)
 })
+
+test('切单保留半成品工位，咖啡萃取独立运行，反复暂存不能刷耐心',()=>{
+ const d=new Day(()=>.5)
+ const fruit=d.queue[0]
+ d.start(fruit)
+ d.advance(12)
+ const coffee=d.queue[1]
+ assert.equal(d.store(coffee,8),false)
+ assert.equal(d.store(coffee,12),true)
+ assert.equal(fruit.resumeAt,12)
+ assert.equal(fruit.left,48)
+ d.start(coffee);d.extract()
+ d.advance(8)
+ assert.equal(d.store(fruit,13),false)
+ assert.ok(d.start(fruit))
+ const patience=fruit.left
+ assert.equal(d.store(coffee,13),false)
+ assert.equal(d.active,fruit)
+ assert.equal(d.store(d.queue[2],13),true)
+ assert.equal(fruit.left,patience)
+ assert.equal(fruit.resumeAt,13)
+ d.advance(22)
+ assert.equal(coffee.stage,'brewed')
+ assert.equal(d.cups,0)
+ serve(d,fruit)
+ assert.equal(d.cups,1)
+})
+
+test('双杯单换单保留已完成杯数，暂存单超时不能复活',()=>{
+ const d=new Day()
+ d.sequence=[[4,0],[1]]
+ serve(d,d.queue[0])
+ d.advance(12)
+ const pair=d.queue[0]
+ d.start(pair);d.place()
+ d.advance(30)
+ assert.equal(d.store(d.queue[1],4),true)
+ assert.equal(pair.count,1)
+ assert.equal(d.cups,1)
+ d.advance(90)
+ assert.equal(pair.stage,'lost')
+ assert.equal(d.start(pair),false)
+})

@@ -23,11 +23,23 @@ export class Day {
   const order={number,items,at:this.time,max,left:max,stage:'waiting',count:0}
   this.queue.push(order);this.history.push(order)
   const slowdown=1+Math.max(0,(this.time/hours-.65)/.35)*3
-  this.next=this.time+(number==='033'?8:(19+this.random()*8)*slowdown)
+  const interval=number==='032'?12:number==='033'?8:(19+this.random()*8)*slowdown
+  this.next=this.time+interval
+ }
+ canStart(o){
+  if(!this.queue.includes(o)||!['waiting','brewed','stored'].includes(o.stage))return false
+  return !this.brewing||this.brewing===o||o.items[o.count]!==3||o.resumeAt===13
+ }
+ store(next,station){
+  const o=this.active
+  if(!o||!this.canStart(next)||!['working','next'].includes(o.stage))return false
+  if(![4,5,6,10,12,13,14,15].includes(station))return false
+  if(!o.storedOnce){o.left=Math.min(o.max,o.left+10);o.storedOnce=true}
+  o.resumeAt=station;o.stage='stored';this.active=null
+  return true
  }
  start(o){
-  if(this.active||!this.queue.includes(o)||!['waiting','brewed'].includes(o.stage))return false
-  if(this.brewing&&o.items[o.count]===3&&this.brewing!==o)return false
+  if(this.active||!this.canStart(o))return false
   this.active=o;o.stage='working'
   if(this.brewing===o)this.brewing=null
   return true
@@ -79,7 +91,7 @@ export class Day {
   if(this.brewing&&this.time>=this.brewing.until)this.brewing.stage='brewed'
   const drain=Math.max(0,Math.min(hours,this.time)-old)
   for(const o of this.queue){
-   o.left-=drain*(o.stage==='waiting'?.6:o.stage==='ready'?.35:1)
+   o.left-=drain*(['waiting','stored'].includes(o.stage)?.6:o.stage==='ready'?.35:1)
    if(o.left<=0)this.leave(o)
   }
   this.queue=this.queue.filter(o=>o.stage!=='lost')

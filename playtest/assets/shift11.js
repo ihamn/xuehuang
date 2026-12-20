@@ -11,7 +11,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
  shell.id='shift'
  shell.innerHTML=`
  <section id="ledger"><span class="flourish">✧</span> 雪皇的后厨 <em id="period">营业前</em><strong id="timer">05:00</strong>
- <span id="recenter">WASD 移动　F 交互　E 操作　C 光标</span><span id="takings"></span><button id="pause">暂停</button></section>
+ <span id="recenter">WASD 移动　F 交互　E 操作　1–3 选单　C 光标</span><span id="takings"></span><button id="pause">暂停</button></section>
  <section id="orders"></section>
  <div id="waypoint" hidden></div><div id="notice" role="status"></div>
  <section id="task"><span id="instruction"></span><button id="serve"></button></section>
@@ -24,7 +24,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   4:[-2.94,'干冰机'],5:[-4.13,'桃柜与切台'],6:[3.7,'滴定台'],8:[1.52,'取餐垫'],
   10:[-3.96,'火麒麟机'],12:[-.28,'03 号四季春'],13:[2.66,'封口机'],14:[1.24,'咖啡机'],15:[-.94,'绿茶与苹果台']
  }
- let target=8
+ let target=8,priority=null
  const near=i=>inReach(nav.position,stations[i][0],i)
  const turn=i=>nav.turn(stations[i][0],i===8)
  const available=i=>near(i)&&!turn(i)
@@ -60,11 +60,11 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   showBatch(-1);spot(0);skyAt(0)
   dialog(`<h1>今天，你当班</h1><p>接单贴杯，按提示调饮。封好后移到取餐垫，同单凑齐再叫号。火麒麟直接交棒。</p>
    <div class="rule"><span>营业 5 分钟</span><span>日租 ¥100</span><span>收尾 45 秒</span></div>
-   <p><kbd>WASD</kbd> 走动，移动鼠标环顾。靠近并面向标记按 <kbd>F</kbd> 交互，工位内按 <kbd>E</kbd> 操作，完成后自动退出。按 <kbd>C</kbd> 切换光标选单。<kbd>Esc</kbd> 暂停。</p>`,'开门营业　→',start)
+   <p><kbd>WASD</kbd> 走动，移动鼠标环顾。靠近并面向标记按 <kbd>F</kbd> 交互，工位内按 <kbd>E</kbd> 操作，完成后自动退出。按 <kbd>1–3</kbd> 选单，或按 <kbd>C</kbd> 点小票。端杯时可回取餐垫暂存。<kbd>Esc</kbd> 暂停。</p>`,'开门营业　→',start)
   card.insertAdjacentHTML('beforeend','<a href="?practice">先练习单杯</a>')
  }
  function start(){
-  nav.capture();nav.start();day=new Day();previous=clock();paused=false;curtain.hidden=true
+  priority=null;nav.capture();nav.start();day=new Day();previous=clock();paused=false;curtain.hidden=true
   cards.clear();$('orders').replaceChildren();$('notice').textContent='';skyAt(0)
   front();render()
  }
@@ -72,22 +72,59 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   spot(8);machine.begin({number:'—',name:'待接单',part:''})
   showBatch(-1);mode='queue';selected=null;nav.exit()
  }
- function work(o,resume=false){
+ function work(o,resume=false,saved=null){
   selected=o
   const i=o.items[o.count]
   const job={name:name(i),number:o.number,part:(o.count+1)+'/'+o.items.length}
   // Carry an empty labelled cup before docking. No remote activation of the machine.
-  spot(resume?14:8)
+  const filled=saved===12||saved===13
+  spot(filled?recipes[i][1]:resume?14:8)
   machine.begin(job,resume)
-  leave(resume?13:recipes[i][1])
+  if(filled)machine.restore(saved)
+  if(o.count)showBatch.pickup(o.items.slice(0,o.count),o.number)
+  leave(saved??(resume?13:recipes[i][1]))
  }
  function choose(o){
   if(mode!=='queue'||!o||paused||!available(desk(o)))return
-  const resume=o.stage==='brewed'
-  if(day.start(o))work(o,resume)
+  const resume=o.stage==='brewed',saved=o.resumeAt
+  if(!day.start(o))return
+  priority=null;delete o.resumeAt
+  message(saved?'#'+o.number+' 已取回 · 接着做':'#'+o.number+' 已接单')
+  machine.clearStored();showBatch.clearHeld()
+  work(o,resume,saved)
   render()
  }
+ function switching(){
+  return priority&&day.canStart(priority)&&
+   ((mode==='route'&&target!==8)||(mode==='pickup'&&selected.stage==='next'))
+ }
+ function pick(o){
+  if(!o||paused||day.finished)return
+  if(o===selected||o===priority){
+   priority=null;message('已取消优先单')
+  }else if(!day.canStart(o)){
+   message(o.stage==='brewing'?'萃取还没结束，完成后可取杯':'咖啡机正在使用中')
+  }else{
+   priority=o
+   const hint=mode==='make'?'先完成当前工位':switching()?'回取餐垫按 F 暂存换单':selected?'交付后优先制作':desk(o)===14?'到咖啡机按 F 取杯':'到取餐垫按 F 确认'
+   message('已选 #'+o.number+' · '+hint)
+  }
+  render()
+ }
+ function exchange(){
+  const old=selected,next=priority,empty=mode==='pickup'
+  const station=empty?recipes[old.items[old.count]][1]:target
+  if(!day.store(next,station))return
+  machine.storeCup(old,empty)
+  if(old.count)showBatch.hold(old)
+  front()
+  if(desk(next)===8)choose(next)
+  message('#'+old.number+' 已暂存 · '+(desk(next)===14?'请到咖啡机取杯':'已换至 #'+next.number))
+ }
  function defaultOrder(){
+  if(priority&&day.canStart(priority))return priority
+  const saved=day.queue.find(o=>o.stage==='stored'&&day.canStart(o))
+  if(saved)return saved
   const ready=day.queue.find(o=>o.stage==='brewed')
   const waiting=day.queue.find(o=>o.stage==='waiting'&&(!day.brewing||o.items[0]!==3))
   if(waiting&&available(8))return waiting
@@ -96,6 +133,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
  function click(){
   if(paused||!day||day.finished)return
   if(mode==='queue')choose(defaultOrder())
+  else if(switching()){if(available(8))exchange()}
   else if(mode==='route'&&available(target)){
    if(target!==8)enter()
    else{
@@ -147,6 +185,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&!paused)pause()})
  function render(){
   shell.dataset.mode=mode; $('waypoint').hidden=true
+  machine.clearStored();showBatch.clearHeld()
   if(!day)return
   if(mode==='walk'){
    text($('period'),'已下班');text($('timer'),'雪夜');text($('pause'),'再上一班')
@@ -161,13 +200,17 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   for(const o of day.queue){
    if(!cards.has(o)){
     const node=document.createElement('button')
-    node.innerHTML='<div><strong>#'+o.number+'</strong><small></small></div><span>'+o.items.map(name).join('<br>')+'</span><i><u></u></i>'
-    node.onclick=()=>choose(o);$('orders').append(node);cards.set(o,node)
+    node.innerHTML='<div><kbd></kbd><strong>#'+o.number+'</strong><small></small></div><span>'+o.items.map(name).join('<br>')+'</span><i><u></u></i><b></b>'
+    node.onclick=()=>{pick(o);nav.capture()};$('orders').append(node);cards.set(o,node)
    }
    const node=cards.get(o)
-   const label={waiting:'待接单',working:'制作 '+(o.count+1)+'/'+o.items.length,next:'待凑单',ready:'待叫号',brewing:'萃取 '+Math.ceil(o.until-day.time)+'s',brewed:'萃取完成'}
+   const label={stored:'已暂存',waiting:'待接单',working:'制作 '+(o.count+1)+'/'+o.items.length,next:'待凑单',ready:'待叫号',brewing:'萃取 '+Math.ceil(o.until-day.time)+'s',brewed:'萃取完成'}
    text(node.querySelector('small'),label[o.stage])
-   node.disabled=mode!=='queue'||!available(desk(o))||!['waiting','brewed'].includes(o.stage)||!!(o.stage==='waiting'&&day.brewing&&o.items[0]===3)
+   const pickable=day.canStart(o)
+   text(node.querySelector('kbd'),String(day.queue.indexOf(o)+1))
+   node.disabled=!pickable&&!(o===selected&&priority)
+   node.classList.toggle('priority',priority===o)
+   text(node.querySelector('b'),priority===o?'优先 · 再按取消':pickable?(o.stage==='stored'?'选中续做':selected?'选为下一单':'选择此单'):o.stage==='waiting'?'等待咖啡机':'')
    node.classList.toggle('current',day.active===o)
    node.classList.toggle('urgent',o.left/o.max<.25)
    node.querySelector('u').style.width=(100*o.left/o.max).toFixed(1)+'%'
@@ -181,7 +224,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
    target=desk(o??day.brewing)
    if(o){
     info='#'+o.number+'　'+o.items.map(name).join(' ＋ ')
-    button=o.stage==='brewed'?'取回咖啡':o.items[0]===1?'接单取筒':'接单贴杯'
+    button=o.stage==='stored'?'取回暂存杯':o.stage==='brewed'?'取回咖啡':o.items[0]===1?'接单取筒':'接单贴杯'
    }else if(day.brewing){target=14;info='自动萃取中 · 可先接别单'}
    else info='等待下一位顾客'
   }else if(mode==='route'){
@@ -192,11 +235,16 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
    info='#'+selected.number+'　已备 '+selected.count+'/'+selected.items.length
    button=selected.stage==='next'?'贴杯 · '+name(selected.items[selected.count]):'叫号交付'
   }
-  const [x,title]=stations[target],close=near(target),direction=turn(target),ok=close&&!direction
-  const distance=distanceToStation(nav.position,x,target===8)
+  const destination=switching()?8:target
+  if(switching()){
+   info='#'+selected.number+' → #'+priority.number
+   button=desk(priority)===14?'暂存当前杯，去取咖啡':'暂存并换单'
+  }
+  const [x,title]=stations[destination],close=near(destination),direction=turn(destination),ok=close&&!direction
+  const distance=distanceToStation(nav.position,x,destination===8)
   const marker=$('waypoint')
   marker.hidden=mode==='pickup'||(!button&&!day.brewing)
-  if(!marker.hidden)nav.mark(marker,x,target===8,title,close,direction,distance)
+  if(!marker.hidden)nav.mark(marker,x,destination===8,title,close,direction,distance)
   text($('instruction'),info)
   serve.hidden=!button;serve.disabled=!ok
   text(serve,ok?'F · '+button:close?direction+' · 对准'+title:'前往'+title+'　'+distance.toFixed(1)+' m')
@@ -223,6 +271,10 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
   key(e){
    if(e.code==='Escape'){if(!e.repeat)pause();return true}
    if(paused||mode==='report'||mode==='intro')return true
+   if(/^(Digit|Numpad)[123]$/.test(e.code)&&mode!=='walk'){
+    if(!e.repeat)pick(day.queue[Number(e.code.at(-1))-1])
+    return true
+   }
    if(e.code==='KeyF'){if(!e.repeat&&mode!=='walk')click();return true}
    if(e.code==='KeyE'&&mode!=='make')return true
    if(e.code==='KeyR'&&mode!=='walk')return true
@@ -235,6 +287,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav){
    const lost=day.lost
    day.advance(Math.max(0,dt))
    skyAt(day.time<135?0:day.time<225?1:2)
+   if(priority&&!day.canStart(priority))priority=null
    if(day.lost>lost)message('顾客离开了 · 连单中断')
    if(selected?.stage==='lost')front()
    if(day.finished){finish();render();return}

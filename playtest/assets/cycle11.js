@@ -1,3 +1,4 @@
+import {pickupZ} from './aisle11.js'
 import {bromKit,brewSteps,labText,labSlip,labNext,labCarry} from './brom11.js'
 import {newtonKit,appleSteps,appleNext,appleText,receipt,pushProfile,chargeTime,pressTime} from './newton11.js'
 import {bindQilin,qilinKit} from './qilin11.js'
@@ -425,7 +426,44 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
   }
   return !order&&!brom&&!apple&&!peach&&state==='carry'?transfer:null
  }
- return {update,act,view,down,up,begin,
+ // Park a visual copy on the staff edge of the mat. Keep the number independent of the active ticket.
+ const stored=new Map()
+ function storeCup(o,empty=false){
+  const cone=o.items[o.count]===1
+  const model=(cone?torch.product:cup).clone()
+  model.visible=true
+  const slot=[0,1,2].find(j=>![...stored.values()].some(v=>v.slot===j))
+  model.position.set(1.16+.15*slot,1.06,pickupZ-.21)
+  model.rotation.set(0,Math.PI,0)
+  if(!cone){
+   const index=cup.children.indexOf(ticket)
+   if(empty)model.children.forEach((child,i)=>child.visible=i<=index)
+   model.children[index].visible=false
+  }
+  const label=print(paint(g=>{
+   g.fillStyle='#fff7e8';g.fillRect(0,0,384,168);g.fillStyle='#142a3e'
+   g.font='bold 100px Arial';g.textAlign='center';g.fillText('#'+o.number,192,120)
+  },384,168))
+  const tag=mesh(model,new T.PlaneGeometry(.069,.032),label,0,.109,.043)
+  tag.rotation.x=-.12
+  scene.add(model)
+  stored.set(o,{model,label,tag,slot})
+ }
+ function clearStored(){
+  for(const [o,{model,label,tag}] of stored){
+   if(o.stage==='stored')continue
+   scene.remove(model);tag.geometry.dispose();label.map.dispose();label.dispose()
+   stored.delete(o)
+  }
+ }
+ function restore(target){
+  if(target===12)set('sliced')
+  if(target===13){
+   set('full')
+   if(lemon){const now=clock();count=12;ice=now-9200;slice=now-8100;water=now-7000}
+  }
+ }
+ return {update,act,view,down,up,begin,storeCup,clearStored,restore,
   prepare(){begin(order)},
   tea(){set('steeping');elapsed=2.76},
   dock(){set('ready')},

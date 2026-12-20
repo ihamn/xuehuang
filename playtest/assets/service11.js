@@ -179,5 +179,34 @@ export function dress(s,paint,art,names){
    g.font='34px Microsoft YaHei';g.fillText('外带 · 已封口',16,176);ticket.map.needsUpdate=true
   })
  }
+ // Keep completed cups of a parked multi-cup order visible while the pad is reused.
+ const held=new Map()
+ show.hold=o=>{
+  const group=new T.Group()
+  for(const id of o.items.slice(0,o.count)){
+   const {parts,ticket}=products[id]
+   for(const part of parts){
+    const copy=part.clone()
+    if(part.material===ticket){
+     const canvas=ticket.map.image
+     copy.material=print(g=>g.drawImage(canvas,0,0),canvas.width,canvas.height)
+     copy.userData.heldLabel=true
+    }
+    copy.position.x-=.36
+    group.add(copy)
+   }
+  }
+  front.add(group);held.set(o,group)
+ }
+ show.clearHeld=()=>{
+  for(const [o,group] of held){
+   if(o.stage==='stored')continue
+   front.remove(group)
+   for(const part of group.children)if(part.userData.heldLabel){
+    part.material.map.dispose();part.material.dispose()
+   }
+   held.delete(o)
+  }
+ }
  return show
 }
