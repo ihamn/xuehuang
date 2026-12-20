@@ -60,6 +60,8 @@ export function wrapGeometry(radius=.0393,taper=.10625){
 // The slot is on the right, clear of the display. The roll bends over the
 // employee side of the island (world Z = .90, top Y = 1.045).
 const slotX=.078,slotZ=.111,slotY=.208,stickerLift=.0006
+// Feed a narrow strip of bare liner ahead of each die-cut label.
+const labelGap=.0025,pitch=labelHeight+labelGap
 // Feed towards the employee, print side up. Local -Y on the sticker
 // follows the stock, local +Z points away from the outside of the roll.
 const slope=.26,feedY=-Math.sin(slope),feedZ=Math.cos(slope)
@@ -103,7 +105,7 @@ function releaseLiner(root){
    return true
   },
   peel(now){
-   tail+=labelHeight
+   tail+=pitch
    change=now
   },
   frame(now,feed){
@@ -212,7 +214,6 @@ export function printer(scene,paint){
   root.remove(strip)
   for(const child of strip.children){child.geometry.dispose();child.material.dispose()}
  }
- const pitch=labelHeight
  function add(o,time){
   const strip=new T.Group()
   strip.rotation.x=slope-Math.PI/2
@@ -235,10 +236,10 @@ export function printer(scene,paint){
   strip.userData.offset=offset;strip.userData.done=progress===1
   strip.position.set(slotX,slotY+feedY*offset+feedZ*stickerLift,slotZ+feedZ*offset-feedY*stickerLift)
   strip.children.forEach((paper,i)=>{
-   const edge=pitch*(progress*strip.children.length-i)
+   const edge=pitch*(progress*strip.children.length-i)-labelGap
    const height=Math.min(labelHeight,Math.max(0,edge))
    paper.visible=height>0
-   paper.position.y=-edge+height/2
+   paper.position.y=-Math.max(0,edge)+height/2
    const {position,uv}=paper.geometry.attributes
    for(let j=0;j<4;j++){
     position.setY(j,(j<2 ? .5 : -.5)*height)

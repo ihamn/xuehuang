@@ -18,11 +18,12 @@ test('多单共用一条蓝底纸，进纸、切单和撕纸时白签都排在�
   let edge=0
   for(const o of order.toReversed()){
    const delta=pos.take(o).position.sub(origin)
-   const height=scene.getObjectByName('Thermal printer').children.find(c=>c.userData.number===o.number).userData.exposed
+   const paper=scene.getObjectByName('Thermal printer').children.find(c=>c.userData.number===o.number).children[0]
+   const height=paper.geometry.attributes.position.getY(0)*2
    assert.ok(delta.dot(normal)>0)
    assert.ok(Math.abs(delta.dot(along)-edge-height/2)<1e-6)
    assert.ok(Math.abs(delta.dot(new T.Vector3().crossVectors(normal,along)))<1e-6)
-   edge+=height
+   edge+=height+.0025
   }
  }
  const [first,second,third]=queue
@@ -97,6 +98,8 @@ test('出纸与贴杯共用同一张横签，取走后不重绘第二杯，订�
  const paper=()=>scene.getObjectByName('Thermal printer').children.find(c=>c.isGroup)
  pos.frame([o],0)
  pos.frame([o],1000)
+ const [front,back]=paper().children
+ assert.ok(Math.abs(back.position.y-front.position.y-labelHeight-.0025)<1e-6)
  const [first,second]=paper().children.map(child=>child.material.map)
  assert.notEqual(first,second)
  assert.equal(pos.label(o),first)
