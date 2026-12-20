@@ -4,6 +4,47 @@ import {Day} from '../assets/day11.js'
 import * as T from 'three'
 import {pendingLabels,printer,labelWidth,labelHeight,wrapGeometry} from '../assets/printer11.js'
 
+test('蓝底纸积长后越过台沿并回卷，撕底纸不动待贴签或已贴杯',()=>{
+ const scene=new T.Scene()
+ const ctx={fillText(){},fillRect(){},createRadialGradient(){return {addColorStop(){}}}}
+ const pos=printer(scene,draw=>{draw(ctx);return new T.Texture({getContext:()=>ctx})})
+ pos.mute(true);pos.start()
+ const blue=scene.getObjectByName('Blue release liner')
+ const scrap=scene.getObjectByName('Torn liner')
+ const o={number:'036',count:0,items:[4,0],stage:'waiting'}
+ pos.frame([o],0);pos.frame([o],1000)
+ const first=pos.label(o),second=pos.label(o,1)
+ o.stage='working';pos.frame([o],1001);pos.frame([o],1600)
+ const a=blue.geometry.attributes.position
+ const tip=i=>blue.localToWorld(new T.Vector3().fromBufferAttribute(a,i))
+ const low=Math.min(...Array.from({length:a.count},(_,i)=>tip(i).y))
+ assert.ok(tip(a.count-1).y>low+.025)
+ assert.ok(pos.tear(1600))
+ pos.frame([o],1601)
+ assert.ok(scrap.visible&&blue.visible)
+ assert.equal(pos.label(o),first)
+ assert.equal(pos.label(o,1),second)
+ assert.ok(pos.take(o))
+ assert.ok(!pos.tear(2000))
+ o.stage='stored'; pos.frame([o],2100)
+ assert.ok(!scrap.visible&&!pos.canTear(2100))
+ o.count=1;o.stage='working';pos.frame([o],2200);pos.frame([o],2700)
+ assert.ok(pos.canTear(2700))
+ assert.ok(pos.tear(2700));pos.frame([o],3200)
+ assert.ok(!blue.visible&&!scrap.visible)
+ pos.start()
+ for(let i=0;i<10;i++){
+  const single={number:'040',count:0,items:[0],stage:'waiting'}
+  pos.frame([single],4000+i*1000)
+  single.stage='working';pos.frame([single],4500+i*1000)
+ }
+ pos.frame([],14000)
+ assert.ok(tip(a.count-1).y<1.045)
+ for(let i=0;i<a.count;i++)if(tip(i).y<1.045)assert.ok(tip(i).z<.9)
+ pos.clear()
+ assert.ok(!blue.visible&&!pos.canTear(15000))
+})
+
 test('出纸与贴杯共用同一张横签，取走后不重绘第二杯，订单结束释放材质贴图',()=>{
  const scene=new T.Scene()
  const ctx={fillText(){},fillRect(){},createRadialGradient(){return {addColorStop(){}}}}

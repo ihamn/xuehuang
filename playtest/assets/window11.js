@@ -1,5 +1,5 @@
 import {frontShift,aisle,pickupZ,employeeZ,onIsland} from './aisle11.js'
-import {aim,defaultSpeed,speedValue} from './aim11.js'
+import {aim,defaultSpeed,speedValue,facingPrinter} from './aim11.js'
 import {shiftUI} from './shift11.js'
 import {styleRegent} from './regent11.js'
 import {separate,cycle} from './cycle11.js'
@@ -196,6 +196,7 @@ const nav={
   try{localStorage.setItem('shop11.look',String(sensitivity))}catch{}
  },
  turn(x,front){return aim(manual?player:c,x,front)},
+ facingPrinter:position=>manual&&facingPrinter(player,position),
  start(){
   player.position.set(1.5,1.57,employeeZ(true))
   player.rotation.set(-.29,Math.PI,0,'YXZ');player.fov=68

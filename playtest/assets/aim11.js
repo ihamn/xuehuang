@@ -6,6 +6,13 @@ export function speedValue(value){
  const n=Number(value)
  return n>=.75&&n<=4?n:defaultSpeed
 }
+export function facingPrinter({position:p,rotation:r},printer){
+ const x=printer.x-p.x,z=printer.z-p.z
+ const distance=Math.hypot(x,z)
+ const yaw=Math.atan2(x,-z)+r.y
+ const pitch=Math.atan2(printer.y+.15-p.y,distance)
+ return distance<1.04&&Math.cos(yaw)>Math.cos(26*radians)&&Math.abs(pitch-r.x)<30*radians
+}
 export function aim(camera,x,front){
  const {position:p,rotation:r}=camera
  const dx=x-p.x,dz=(front ? pickupZ : -1.89)-p.z

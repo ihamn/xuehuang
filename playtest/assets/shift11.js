@@ -14,7 +14,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav,printer){
  <span id="recenter"></span><span id="takings"></span><button id="pause">暂停</button></section>
  <section id="orders"></section>
  <div id="waypoint" hidden></div><div id="notice" role="status"></div>
- <section id="task"><span id="instruction"></span><button id="serve"></button></section>
+ <section id="task"><span id="instruction"></span><button id="serve"></button><button id="tearLiner" hidden>E · 撕底纸</button></section>
  <section id="curtain"><article id="card"></article></section>`
  document.body.append(shell)
  document.body.classList.add('working')
@@ -36,6 +36,10 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav,printer){
  const near=i=>inReach(nav.position,stations[i][0],i)
  const turn=i=>nav.turn(stations[i][0],i===8)
  const available=i=>near(i)&&!turn(i)
+ const canTear=()=>!paused&&(mode==='route'||mode==='queue')&&printer.canTear(clock())&&nav.facingPrinter(printer.position)
+ function tear(){
+  if(canTear()&&printer.tear(clock()))render()
+ }
  const desk=o=>o?.stage==='brewed'?14:8
  function leave(next){
   mode='route';target=next;panel.hidden=true;nav.exit()
@@ -217,6 +221,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav,printer){
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&!paused)pause()})
  function render(){
   shell.dataset.mode=mode; $('waypoint').hidden=true
+  $('tearLiner').hidden=true
   machine.clearStored();showBatch.clearHeld()
   if(!day)return
   if(mode==='walk'){
@@ -230,6 +235,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav,printer){
   text($('timer'),stamp(day.left));text($('takings'),'¥'+day.cash+'　'+day.cups+' 份　连单 ×'+day.combo)
   if(day.finished)return
   printer.frame(day.queue,clock(),priority??(mode==='queue'?defaultOrder():selected))
+  $('tearLiner').hidden=!canTear()
   for(const [o,node] of cards)if(!day.queue.includes(o)){node.remove();cards.delete(o)}
   for(const o of day.queue){
    if(!cards.has(o)){
@@ -288,6 +294,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav,printer){
   if(button)text(serve,ok?'F · '+button:close?direction+' · 对准'+title:'前往'+title+'　'+distance.toFixed(1)+' m')
  }
  $('pause').onclick=()=>mode==='walk'?start():pause()
+ $('tearLiner').onclick=tear
  serve.onclick=()=>mode==='walk'?spot(1):click()
  intro();render()
  return {
@@ -314,7 +321,7 @@ export function shiftUI(machine,spot,light,showBatch,clock,nav,printer){
     return true
    }
    if(e.code==='KeyF'){if(!e.repeat&&mode!=='walk')click();return true}
-   if(e.code==='KeyE'&&mode!=='make')return true
+   if(e.code==='KeyE'&&mode!=='make'){if(!e.repeat)tear();return true}
    if(e.code==='KeyR'&&mode!=='walk')return true
    if(mode==='make'&&['KeyW','KeyA','KeyS','KeyD'].includes(e.code))return true
    return false

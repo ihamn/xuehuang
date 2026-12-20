@@ -26,6 +26,8 @@ body.working header,body.working footer,body.working #resetRun,body.working #spe
 #task,body.working #machine{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:16px;width:max-content;max-width:94vw;padding:9px 11px 9px 18px;border-radius:14px;font-size:15px}
 #serve,#primary,body.working #machine #action{background:#f7d799;color:#132837;font-weight:bold;padding:12px 19px;border-radius:9px}
 #shift #serve:hover,#shift #primary:hover{background:#ffe9bf}
+#tearLiner{background:#284966;color:#d4efff;padding:10px 13px;white-space:nowrap;border-radius:9px}
+#shift #tearLiner:hover{background:#396589}
 #notice{position:absolute;bottom:108px;left:50%;transform:translateX(-50%);padding:10px 20px;border-radius:28px;color:var(--warm)}
 #notice:empty,#shift:is([data-mode=intro],[data-mode=report]) :is(#ledger,#orders,#task,#notice){display:none}
 #curtain{position:absolute;inset:0;background:linear-gradient(90deg,#07192899,transparent);display:flex;align-items:center;padding:6vw;pointer-events:auto;overflow:auto}

@@ -44,23 +44,12 @@ function sound(){
 }
 
 // A single thermal sticker master, shared by the feed, cup, stand and pickup mat.
-export const labelWidth=.078, labelHeight=.035
+export const labelWidth=.064, labelHeight=.028
 export function labelArt(g,line){
- g.fillStyle='#fffef7';g.fillRect(0,0,780,350)
- g.fillStyle='#121921';g.font='bold 124px Arial'
- g.fillText('#'+line.number,31,124,305)
- g.font='bold 69px Microsoft YaHei';g.fillText(line.name,342,83,411)
- g.font='bold 61px Arial';g.fillText(line.part,344,150)
- g.font='36px Microsoft YaHei';g.fillText('霜夜茶饮',584,144)
- // Decorative thermal bars, keyed by order and cup sequence.
- const digits=line.number+line.part[0]
- for(let j=0,x=40;x<728;j++){
-  const digit=Number(digits[j%4])
-  const width=6*(1+(digit+j*7+Math.floor(j/4))%3)
-  g.fillRect(x,171,width,117);x+=width+6*(1+(digit+j)%2)
- }
- g.font='bold 41px Consolas';g.textAlign='center'
- g.fillText('0 0   '+line.number.split('').join(' ')+'   0 '+line.part[0],390,332)
+ g.fillStyle='#fff9ed';g.fillRect(0,0,384,168)
+ g.fillStyle='#192943';g.font='bold 59px Arial';g.fillText('# '+line.number,16,62)
+ g.font='bold 39px Arial';g.fillText(line.part,274,59)
+ g.font='bold 40px Microsoft YaHei';g.fillText(line.name,16,131)
 }
 
 export function wrapGeometry(radius=.0393,taper=.10625){
@@ -68,10 +57,93 @@ export function wrapGeometry(radius=.0393,taper=.10625){
  return new T.CylinderGeometry(radius+taper*labelHeight/2,radius-taper*labelHeight/2,labelHeight,40,1,true,-arc/2,arc)
 }
 
+// The slot is on the right, clear of the display. The roll bends over the
+// employee side of the island (world Z = .90, top Y = 1.045).
+const slotX=.078,slotZ=.1
+// The opening roll has a short blank leader left from aligning the stock.
+const leader=.34
+function releaseLiner(root){
+ const segments=128,width=labelWidth+.006
+ const geo=new T.PlaneGeometry(width,1,1,segments)
+ const paper=new T.Mesh(geo,new T.MeshStandardMaterial({
+  color:0x569dd7,roughness:.72,side:T.DoubleSide
+ }))
+ paper.name='Blue release liner'
+ paper.position.set(slotX,.2,slotZ-.001)
+ paper.visible=false
+ root.add(paper)
+ const scrap=paper.clone()
+ scrap.geometry=geo.clone()
+ scrap.material=paper.material.clone()
+ scrap.material.transparent=true; scrap.material.depthWrite=false
+ scrap.name='Torn liner'
+ root.add(scrap)
+ const pos=geo.attributes.position
+ let tail=0,change=-Infinity,previous=-1,previousFeed=-1,tornAt=0,settled=false
+ const ready=now=>tail>0&&now-change>=310
+ return {
+  ready,
+  reset(length=0){
+   change=-Infinity;tail=length;previous=previousFeed=-1
+   paper.visible=scrap.visible=false
+  },
+  tear(now){
+   if(!ready(now))return false
+   // Copy only the exposed backing. The next printed sticker stays on the roll.
+   const a=scrap.geometry.attributes.position
+   const from=Math.ceil(segments*previousFeed/(previousFeed+tail+.002))
+   for(let i=0;i<a.count;i++)a.copyAt(i,pos,Math.max(from*2+i%2,i))
+   a.needsUpdate=true
+   scrap.geometry.computeVertexNormals();scrap.geometry.computeBoundingSphere()
+   tornAt=now; scrap.visible=true
+   tail=0
+   return true
+  },
+  peel(now){
+   tail+=labelHeight
+   change=now
+  },
+  frame(now,feed){
+   if(scrap.visible){
+    const t=T.MathUtils.clamp((now-tornAt)/390,0,1)
+    scrap.position.copy(paper.position)
+    scrap.position.z+=.22*t; scrap.position.y+=.055*Math.sin(t*Math.PI)-.24*t*t
+    scrap.rotation.z=-.34*t
+    scrap.material.opacity=1-T.MathUtils.smoothstep(t,.38,1)
+    scrap.visible=t<1
+   }
+   const age=now-change
+   if(settled&&tail===previous&&feed===previousFeed)return
+   previous=tail;previousFeed=feed;settled=age>=480
+   paper.visible=tail+feed>0
+   if(!paper.visible)return
+   // Integrate tangent angles at fixed arc length. The roll remembers its
+   // curvature at the free end while gravity straightens the hanging section.
+   const step=(feed+tail+.002)/segments
+   const sway=settled?0:.18*Math.sin(age*.018)*(1-age/480)**2
+   let y=0,z=0
+   for(let i=0;i<=segments;i++){
+    if(i){
+     const s=Math.max(0,(i-.5)*step-feed)
+     const bend=Math.min(Math.PI,s/.06)
+     const curl=Math.max(0,s-Math.max(.19,tail-.13))
+     const angle=bend-curl*(27+55*curl)+sway*T.MathUtils.smoothstep(s,.17,.29)
+     y+=step*Math.cos(angle)
+     z+=step*Math.sin(angle)
+    }
+    pos.setXYZ(i*2,-width*.5,y,z)
+    pos.setXYZ(i*2+1,width*.5,y,z)
+   }
+   pos.needsUpdate=true
+   geo.computeVertexNormals();geo.computeBoundingSphere()
+  }
+ }
+}
+
 export function printer(scene,paint){
  const root=new T.Group()
- root.name='Thermal printer';root.position.set(.827,1.046,pickupZ-.37)
- root.rotation.y=Math.PI-.47;scene.add(root)
+ root.name='Thermal printer';root.position.set(.99,1.046,pickupZ-.68)
+ root.rotation.y=Math.PI-.13;scene.add(root)
  const mat=(color,metalness=.1,roughness=.53)=>new T.MeshStandardMaterial({color,metalness,roughness})
  const ink=mat(0x132c40),deep=mat(0x091823),rim=mat(0xb2c7d1,.68,.32),ivory=mat(0xe2e7e6,.27),gold=mat(0xdfaf6e,.66,.35)
  const mesh=(geo,m,x,y,z)=>{
@@ -88,20 +160,20 @@ export function printer(scene,paint){
   g.fillStyle=a;g.fillRect(0,0,128,128)
  },128,128))
  shade.transparent=true;shade.depthWrite=false
- mesh(new T.PlaneGeometry(.48,.48),shade,0,.002,0).rotation.x=-Math.PI/2
+ mesh(new T.PlaneGeometry(.39,.39),shade,0,.002,0).rotation.x=-Math.PI/2
  box(0,.018,0,.258,.035,.265,deep,.013)
  box(0,.08,0,.276,.125,.285,ivory,.018)
  box(0,.132,0,.275,.018,.281,ink,.007)
  box(0,.162,-.012,.274,.056,.258,ink,.016)
  box(0,.189,-.046,.246,.007,.156,deep)
  box(0,.193,-.046,.236,.006,.145,rim)
- box(0,.19,.068,.118,.012,.038,deep)
- box(0,.195,.047,.119,.009,.007,rim)
- box(0,.197,.088,.12,.008,.008,gold)
+ box(slotX,.19,slotZ,.098,.012,.038,deep)
+ box(slotX,.195,slotZ-.021,.099,.009,.007,rim)
+ box(slotX,.197,slotZ+.02,.1,.008,.008,gold)
  const led=new T.MeshBasicMaterial({color:0x71e9cc,toneMapped:false})
  box(0,.091,.14,.242,.073,.014,deep,.007)
  const display=paint(()=>{},768,208)
- mesh(new T.PlaneGeometry(.18,.052),flat(display),-.019,.091,.1475)
+ mesh(new T.PlaneGeometry(.146,.045),flat(display),-.036,.091,.1475)
  box(.095,.091,.149,.03,.043,.008,rim)
  box(.095,.096,.154,.018,.008,.003,led)
  for(const side of [-1,1]){
@@ -121,13 +193,14 @@ export function printer(scene,paint){
  }
  screen('----')
  const audio=sound(),stack=new Map(),masters=new Map()
+ const liner=releaseLiner(root)
  let audible=true
  function label(o,i=o.count){
   if(!masters.has(o))masters.set(o,[])
   const set=masters.get(o)
   if(!set[i]){
    const line=cupLabel(o,i)
-   set[i]=paint(g=>labelArt(g,line),780,350)
+   set[i]=paint(g=>labelArt(g,line),384,168)
    set[i].name='Ticket '+o.number+' '+line.part
   }
   return set[i]
@@ -139,7 +212,7 @@ export function printer(scene,paint){
  const pitch=labelHeight
  function add(o,time){
   const strip=new T.Group()
-  strip.position.set(0,.198,.067);root.add(strip)
+  strip.position.set(slotX,.198,slotZ);root.add(strip)
   const first=firstPending(o)
   strip.userData={first,time,number:o.number}
   for(let i=first;i<o.items.length;i++){
@@ -153,9 +226,10 @@ export function printer(scene,paint){
   const {time}=strip.userData
   const progress=Math.min(1,(now-time)/(490*strip.children.length))
   if(strip.userData.index===index&&strip.userData.done)return false
+  strip.userData.exposed=progress*pitch*strip.children.length
   strip.userData.index=index;strip.userData.done=progress===1
-  strip.rotation.z=.14*index;strip.position.x=-.012*index
-  strip.position.z=.067-index*.006
+  strip.rotation.z=.14*index;strip.position.x=slotX-.012*index
+  strip.position.z=slotZ-index*.006
   strip.children.forEach((paper,i)=>{
    const edge=pitch*(progress*strip.children.length-i)
    const height=Math.min(labelHeight,Math.max(0,edge))
@@ -172,7 +246,14 @@ export function printer(scene,paint){
  }
  return {
   label,
-  start(){if(audible)audio.enable();this.clear()},
+  position:root.position,
+  canTear:liner.ready,
+  tear(now){
+   if(!liner.tear(now))return false
+   if(audible)audio.play(0)
+   return true
+  },
+  start(){if(audible)audio.enable();this.clear();liner.reset(leader)},
   pause(){audio.pause()},
   resume(){if(audible)audio.enable()},
   mute(value){audible=!value;if(value)audio.pause()},
@@ -181,6 +262,7 @@ export function printer(scene,paint){
    return paper?{position:paper.getWorldPosition(new T.Vector3()),rotation:paper.getWorldQuaternion(new T.Quaternion())}:null
   },
   clear(){
+   liner.reset()
    for(const strip of stack.values())remove(strip)
    for(const set of masters.values())set.forEach(map=>map.dispose())
    masters.clear();stack.clear();screen('----');led.color.setHex(0x71e9cc)
@@ -193,6 +275,7 @@ export function printer(scene,paint){
     if(queue.includes(o)&&firstPending(o)===strip.userData.first)continue
     remove(strip);stack.delete(o)
     if(!queue.includes(o))continue
+    liner.peel(now)
     if(firstPending(o)<o.items.length)stack.set(o,add(o,now-1000))
     if(audible)audio.play(0)
    }
@@ -207,6 +290,7 @@ export function printer(scene,paint){
    screen(papers.length?'#'+papers[0].userData.number:'----')
    let feeding=false
    papers.forEach((strip,i)=>{if(feed(strip,now,i))feeding=true})
+   liner.frame(now,papers[0]?.userData.exposed??0)
    led.color.setHex(feeding&&Math.floor(now/75)%2?0xffb852:0x71e9cc)
   }
  }

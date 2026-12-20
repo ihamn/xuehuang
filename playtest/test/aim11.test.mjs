@@ -1,7 +1,19 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {aisle,employeeZ,inReach} from '../assets/aisle11.js'
-import {aim,defaultSpeed,speedValue} from '../assets/aim11.js'
+import {aim,defaultSpeed,speedValue,facingPrinter} from '../assets/aim11.js'
+
+test('撕底纸只在前台近距离看向小票机时可用',()=>{
+ const printer={x:.99,y:1.046,z:1.08}
+ const player=view(Math.PI,-.45,1)
+ assert.ok(!facingPrinter(player,printer))
+ player.position.z=employeeZ(true)
+ assert.ok(facingPrinter(player,printer))
+ player.rotation.x=.5
+ assert.ok(!facingPrinter(player,printer))
+ player.rotation.x=-.45;player.rotation.y=0
+ assert.ok(!facingPrinter(player,printer))
+})
 
 function view(yaw,pitch=-.22,x=1.5){
  return {position:{x,y:1.57,z:-.88},rotation:{x:pitch,y:yaw}}
