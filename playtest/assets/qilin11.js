@@ -174,7 +174,8 @@ export function qilinKit(scene,moving,paint){
  fire.root.add(flameGlow)
  flameGlow.scale.set(.18,.23,1)
  const control=relay(),mouth=new T.Vector3(),local=new T.Vector3()
- return {control,product,fire,lever,
+ let lifted=false
+ return {control,product,fire,lever,get lifted(){return lifted},
   number(num){
    for(const tex of [callboard,sleeve]){
     const g=tex.image.getContext('2d');g.save();g.resetTransform()
@@ -187,14 +188,22 @@ export function qilinKit(scene,moving,paint){
     g.restore();tex.needsUpdate=true
    }
   },
-  update(enabled,now,camera,phase,action){
+  update(enabled,now,camera,phase,action,hand,shift){
+   lifted=false
+   if(hand?.kind==='cone'){
+    caller.visible=stand.visible=false;product.visible=true;fire.hide()
+    product.position.copy(hand.position);product.rotation.set(0,hand.yaw,0)
+    return
+   }
    if(!enabled){
     caller.visible=stand.visible=product.visible=false;lever.rotation.x=0;fire.hide();pilot.color.setHex(0x9fe7ff)
     return
    }
-   const {state,t,pull,run,hot,jet,burn,lever:angle}=control.frame(now)
+   const {state,t,pull,run:elapsed,hot,jet,burn,lever:angle}=control.frame(now)
+   const run=shift?Math.min(elapsed,1.31):elapsed
+   lifted=shift&&elapsed>=1.3
    const text={
-    idle:['白芝麻火麒麟','掏出「枪筒」'],
+    idle:['白芝麻火麒麟',shift?'放到中间喷嘴下':'掏出「枪筒」'],
     present:['将甜筒放到中间喷嘴下'],
     aim:['枪筒就位','长按拉下手柄点火'],
     pull:['正在点火 · '+Math.floor(100*pull)+'%','按住手柄'],
@@ -206,7 +215,7 @@ export function qilinKit(scene,moving,paint){
    const line=text[1]?'E · '+text[1]:'进行中'
    if(action.textContent!==line)action.textContent=line
    caller.visible=hot;stand.visible=hot
-   product.visible=state!=='idle'
+   product.visible=shift||state!=='idle'
    lever.rotation.x=angle*1.28
    pilot.color.setHex(jet>.01?0xffa43b:0x9fe7ff)
    const lift=smooth(run,.24,1.37),turn=smooth(run,1.32,3.51),travel=smooth(run,1.56,5.02),pass=smooth(run,5.02,6.18)
@@ -217,8 +226,8 @@ export function qilinKit(scene,moving,paint){
    local.set(.106+.014*step,-.199+.015*step,-.607)
    camera.localToWorld(local)
    product.position.copy(dock)
-   if(state==='present'){
-    const k=smooth(t,0,.94)
+   if(state==='present'||(shift&&state==='idle')){
+    const k=state==='idle'?0:smooth(t,0,.94)
     product.position.x+=.148*(1-k)
     product.position.z+=.47*(1-k)
     product.position.y+=.042*Math.sin(k*Math.PI)-.058*(1-k)
@@ -230,6 +239,10 @@ export function qilinKit(scene,moving,paint){
     product.position.lerp(local,lift).lerp(finish,pass)
    }
    product.rotation.set(0,-Math.PI*turn,.08*lift*(1-pass)+.031*step,'YXZ')
+   if(hand?.kind==='lit'){
+    product.position.copy(hand.position)
+    product.rotation.set(0,hand.yaw,.035,'YXZ')
+   }
    product.updateMatrixWorld()
    product.localToWorld(mouth.copy(axis).multiplyScalar(flameRoot))
    if(jet||burn){

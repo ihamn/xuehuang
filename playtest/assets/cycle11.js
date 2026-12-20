@@ -209,7 +209,7 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
    g.font='bold 39px Arial';g.fillText(job.part,274,59)
    g.font='bold 40px Microsoft YaHei';g.fillText(job.name,16,131)
   },384,168))
-  if(station===10)torch.number(num)
+  if(station===10||job.name==='白芝麻火麒麟')torch.number(num)
   if(resume)set('full')
  }
  let brom=false
@@ -299,13 +299,13 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
  action.onkeyup=e=>{if(['Space','Enter'].includes(e.code))up()}
  $('resetRun').onclick=()=>{if(station===10)torch.control.reset();if(peach)spot(5);if(apple)spot(15);if(brom)spot(6);reset();view(station)}
  speed.onclick=()=>{fast=!fast;speed.textContent=fast?'恢复 ×1':'快览 ×6'}
- function update(now,camera,background=null){
+ function update(now,camera,background=null,hand=null){
   elapsed+=Math.max(0,now-last)/1000*(state==='brew'&&fast?6:1);last=now
   if(held&&now-held>=750){held=0;set('pump')}
   if(apple&&state==='charge'&&elapsed>=chargeTime)sendCup(chargeTime)
   const duration=brom?labCarry:apple?profile.duration:peach?2.35:lemon?3:1.6
   const next=brewSteps[state]??appleSteps[state]??peachSteps[state]??{burst:[6,'full'],take:[.7,'powder'],pour:[1.8,'loaded'],brew:[30,'full'],carry:[duration,'ready'],seal:[4.15,'done']}[state]
-  if(next&&elapsed>=next[0]){set(next[1]);if(state==='ready'){
+  if(next&&elapsed>=next[0]&&!(order&&state==='carry')){set(next[1]);if(state==='ready'){
    if([4,5,6,13,14,15].includes(station))spot(13)
   }}
   const t=elapsed,standby=state==='idle'&&station===13
@@ -329,12 +329,14 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
    const [text,button]=direction
    info[state]=text;types[state]=button
   }
+  if(order&&apple&&state==='full')types.full='长按蓄力，松开端杯'
+  if(order&&state==='done')info.done=order.number+' · 已封杯'
   if(order&&info[state])info[state]=info[state].replace('032',order.number)
   if(station!==10){
   if(phase.textContent!==info[state])phase.textContent=info[state]
   action.disabled=!types[state];const title=types[state]?'E · '+types[state]:'运行中';if(action.textContent!==title)action.textContent=title
   }
-  torch.update(station===10,now,camera,phase,action)
+  torch.update(station===10,now,camera,phase,action,hand,!!order)
   speed.hidden=!['brew','loaded'].includes(state)
   const out=state==='take'?ease(t,0,.7):state==='powder'?1:state==='pour'?1-ease(t,1,1.8):0
   filter.position.set(1.243-.17*out,1.39-.122*out,-2.088+.34*out)
@@ -359,7 +361,7 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
   press.position.y=-(1.463-rimY)*push
   feed(wind*pitch,stroke*push)
   status(packed?'DONE':closing?run<.78?'LOAD':run<2?'PRESS':run<3.3?'FEED':'OUT':'READY',run/4.15)
-  const transfer=state==='carry'?(apple?profile.progress(t):ease(t,0,duration)):standby||closing||packed||state==='ready'?1:0
+  const transfer=state==='carry'?(order?0:apple?profile.progress(t):ease(t,0,duration)):standby||closing||packed||state==='ready'?1:0
   cup.position.set(1.243+1.417*transfer,1.14+.069*transfer+.158*Math.sin(transfer*Math.PI),-2.088+.106*transfer+.42*Math.sin(transfer*Math.PI)+tray.position.z)
   if(lemon)cup.position.set(-2.94+5.6*transfer,1.155+.054*transfer+.16*Math.sin(transfer*Math.PI),-2+.018*transfer+.51*Math.sin(transfer*Math.PI)+tray.position.z)
   focus=orchard.update(peach,state,t,transfer,tray.position.z,now)
@@ -412,8 +414,21 @@ export function cycle(scene,paint,moving,{filter,needle,monitor,springTap,greenT
    o.scale.set(.055,.085,1);o.material.opacity=.21*Math.sin(k*Math.PI)
   })
   if(order&&station===10)phase.textContent=phase.textContent.replace('032',order.number)
-  if(order&&station===8)cup.visible=false
-  return !brom&&!apple&&!peach&&state==='carry'?transfer:null
+  if(order&&(station===8||station===11))cup.visible=false
+  if(hand&&hand.kind!=='lit'&&hand.kind!=='cone'){
+   cup.visible=true
+   cup.position.copy(hand.position)
+   ticket.rotation.y=hand.yaw-.32
+   if(hand.kind==='sealed'){
+    discs[0].position.copy(cup.position);discs[0].position.y+=height+.0015
+   }
+  }
+  return !order&&!brom&&!apple&&!peach&&state==='carry'?transfer:null
  }
- return {update,act,view,down,up,begin,get stage(){return station===10?torch.control.state:state},focus:()=>station===6||station===5||station===15?focus:null,lemon:()=>lemon,detail:()=>station===13&&state==='seal'?ease(elapsed,0,.9)-ease(elapsed,2.03,2.82):0}
+ return {update,act,view,down,up,begin,
+  prepare(){begin(order)},
+  tea(){set('steeping');elapsed=2.76},
+  dock(){set('ready')},
+  get lit(){return station===10&&torch.lifted},
+  get stage(){return station===10?torch.control.state:state},focus:()=>station===6||station===5||station===15?focus:null,lemon:()=>lemon,detail:()=>station===13&&state==='seal'?ease(elapsed,0,.9)-ease(elapsed,2.03,2.82):0}
 }

@@ -54,3 +54,25 @@ test('同一支枪筒从中间喷嘴到取餐架全程在画面内，离开机�
  assert.equal(fire.root.visible,false)
  assert.equal(product.visible,false)
 })
+
+test('营业时同一支火炬留在玩家手中，超过练习接力时长也不会自行交付',()=>{
+ const camera=new T.PerspectiveCamera(64,1.4,.025,60)
+ const kit=qilinKit(new T.Scene(),{trigger:[]},()=>new T.Texture())
+ const hand={kind:'cone',yaw:.5,position:new T.Vector3(-2,1.4,-1)}
+ const frame=t=>kit.update(true,t,camera,{}, {},hand,true)
+ frame(0)
+ assert.ok(kit.product.position.equals(hand.position))
+ kit.control.down(10)
+ kit.update(true,1100,camera,{}, {},null,true)
+ kit.control.down(1100)
+ kit.control.up(2500)
+ kit.update(true,3900,camera,{}, {},null,true)
+ assert.ok(kit.lifted)
+ hand.kind='lit'
+ for(const x of [-3.9,0,1.5]){
+  hand.position.x=x
+  frame(14000+1000*x)
+  assert.ok(kit.product.position.equals(hand.position))
+  assert.ok(kit.fire.burn.group.visible)
+ }
+})
